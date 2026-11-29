@@ -39,6 +39,9 @@ export function OrganizationJsonLd() {
           "email": "kavyamavaniweb@gmail.com",
         },
         "sameAs": [
+          "https://www.linkedin.com/company/technavia-technology/",
+          "https://www.crunchbase.com/organization/technavia-b25e",
+          "https://clutch.co/profile/technavia-technology",
           "https://www.instagram.com/technavia/",
           "https://www.pinterest.com/technaviatechnology/",
         ],

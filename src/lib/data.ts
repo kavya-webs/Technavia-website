@@ -19,6 +19,21 @@ export interface WorkflowItem {
   };
 }
 
+export interface ProofScreenshotSlot {
+  slotId: string;
+  toolLabel: string;
+  title: string;
+  dimensionHint: string;
+  src?: string;
+  caption: string;
+}
+
+export interface CaseStudyStrategyPhase {
+  phase: string;
+  title: string;
+  items: { label: string; detail: string }[];
+}
+
 export interface ResultItem {
   id: string;
   num: string;
@@ -42,6 +57,23 @@ export interface ResultItem {
     author: string;
     role: string;
   };
+  packageUsed: string;
+  timeframe: string;
+  locationScope: string;
+  overview: string;
+  challenges: { label: string; detail: string }[];
+  kpis: { metric: string; label: string }[];
+  baselineScreenshot: ProofScreenshotSlot;
+  auditInsights: { label: string; detail: string }[];
+  strategyPhases: CaseStudyStrategyPhase[];
+  outcomeScreenshot: ProofScreenshotSlot;
+  resultsAchieved: {
+    category: string;
+    items: { label: string; detail: string }[];
+  }[];
+  summaryText: string;
+  relatedArticleSlugs: string[];
+  relatedFaqIndices: number[];
 }
 
 export interface IndustryItem {
@@ -208,6 +240,133 @@ export const RESULTS: ResultItem[] = [
       author: "Sarah Al-Mansoor",
       role: "Founder & CEO, Seravolve",
     },
+    packageUsed: "Web Development + Conversion Architecture",
+    timeframe: "21-Day Engineering Sprint",
+    locationScope: "Global D2C E-Commerce",
+    overview:
+      "Seravolve is a direct-to-consumer skincare brand selling curated personal care routines to mobile-heavy paid social and organic shoppers. While ad click-through rates were healthy, their heavy generic storefront theme caused slow mobile loads and high pre-checkout abandonment.",
+    challenges: [
+      {
+        label: "Mobile Load Speed",
+        detail: "3.4s initial load time pushed paid clicks away before product pages finished rendering.",
+      },
+      {
+        label: "Catalog Drop-Off",
+        detail: "78% of mobile shoppers bounced on generic collection grids without picking a routine.",
+      },
+      {
+        label: "Low Guided AOV",
+        detail: "Shoppers lacked structured guidance to combine cleanser, serum, and moisturizer steps.",
+      },
+    ],
+    kpis: [
+      { metric: "+64%", label: "Quiz-to-Checkout Conversion" },
+      { metric: "< 1.0s", label: "Mobile Load Speed" },
+      { metric: "2.4x", label: "Checkout Conversion Lift" },
+      { metric: "-78%", label: "Catalog Bounce Eliminated" },
+    ],
+    baselineScreenshot: {
+      slotId: "01",
+      toolLabel: "DAY 0 BASELINE · PAGESPEED & FUNNEL DROP-OFF",
+      title: "Slot #01 — Old Storefront Speed / Analytics Baseline Screenshot",
+      dimensionHint: "Recommended: 1280 × 520 WebP/PNG (PageSpeed or GA4 Day-0 Funnel)",
+      caption:
+        "Baseline telemetry capture prior to migrating off the legacy 3.4s mobile storefront theme.",
+    },
+    auditInsights: [
+      {
+        label: "Render-Blocking Scripts",
+        detail: "Multiple legacy theme scripts delayed Largest Contentful Paint to 3.4s on 4G mobile.",
+      },
+      {
+        label: "Choice Paralysis on Collection Pages",
+        detail: "First-time buyers saw standalone SKUs with zero guided skincare regime matching.",
+      },
+      {
+        label: "Cart Friction on Mobile",
+        detail: "Full-page cart redirects forced extra page loads instead of an inline dynamic cart drawer.",
+      },
+      {
+        label: "Multi-Currency Clarity",
+        detail: "International visitors needed clean localized pricing cues before reaching checkout.",
+      },
+    ],
+    strategyPhases: [
+      {
+        phase: "Days 1–5",
+        title: "Conversion UX & Sub-Second Frontend Build",
+        items: [
+          {
+            label: "Edge Next.js Architecture",
+            detail: "Rebuilt critical shopping flows without bloated app scripts, pushing LCP under 1.0s.",
+          },
+          {
+            label: "3-Step Skin Quiz Engine",
+            detail: "Engineered a fast, tap-friendly skin profile quiz matching visitors directly to a tailored routine.",
+          },
+        ],
+      },
+      {
+        phase: "Days 6–14",
+        title: "Routine Builder, Schema & Search Readiness",
+        items: [
+          {
+            label: "Custom Routine Bundler",
+            detail: "Built a live routine drawer with bundle clarity and instant add-to-bag state updates.",
+          },
+          {
+            label: "Product & FAQ Structured Data",
+            detail: "Wired clean product entities, metadata, and mobile Core Web Vitals optimization.",
+          },
+        ],
+      },
+      {
+        phase: "Days 15–21",
+        title: "Speed Validation & 100% Ownership Handover",
+        items: [
+          {
+            label: "Multi-Currency & QA Pass",
+            detail: "Verified responsive layouts across mobile viewports and handed over full codebase ownership.",
+          },
+        ],
+      },
+    ],
+    outcomeScreenshot: {
+      slotId: "02",
+      toolLabel: "AFTER SPRINT · LIVE PAGESPEED / CONVERSION PROOF",
+      title: "Slot #02 — Live PageSpeed (95+) or Post-Launch Funnel Conversion Screenshot",
+      dimensionHint: "Recommended: 1280 × 520 WebP/PNG (PageSpeed / GA4 Outcome)",
+      caption:
+        "Post-launch mobile speed and quiz-to-checkout conversion benchmark on the live production storefront.",
+    },
+    resultsAchieved: [
+      {
+        category: "Speed & Storefront Performance",
+        items: [
+          {
+            label: "Sub-Second Mobile Load",
+            detail: "Cut initial load from 3.4s down to under 1.0s on mobile devices.",
+          },
+        ],
+      },
+      {
+        category: "Buyer Quiz & Checkout Conversion",
+        items: [
+          {
+            label: "64% Quiz-to-Checkout Completion",
+            detail: "Interactive 3-step routine guidance turned cold paid clicks into guided checkout sessions.",
+          },
+          {
+            label: "2.4x Checkout Conversion Rate",
+            detail: "Dynamic cart drawer and faster routing more than doubled checkout conversion over the prior store.",
+          },
+        ],
+      },
+    ],
+    summaryText:
+      "By replacing a heavy legacy theme with a custom under-1-second storefront, guided 3-step skincare quiz, and dynamic routine builder, Technavia Technology helped Seravolve achieve 64% quiz-to-checkout completion and a 2.4x checkout conversion lift.",
+    relatedArticleSlugs: ["core-web-vitals-100-guide", "nextjs-15-server-components-seo"],
+    relatedFaqIndices: [0, 3, 5],
   },
   {
     id: "tg-media",
@@ -236,6 +395,133 @@ export const RESULTS: ResultItem[] = [
       author: "Tyler Graham",
       role: "Creative Director, TG media",
     },
+    packageUsed: "Web Development + Custom AI Automations",
+    timeframe: "21-Day Sprint Architecture",
+    locationScope: "B2B Growth & Creative Agency",
+    overview:
+      "TG media is a social growth and creative agency pitching high-retainer brands. Before the rebuild, prospects reviewed static PDF decks and waited hours in an unmonitored inbox after submitting a contact form.",
+    challenges: [
+      {
+        label: "Unqualified Slow Inbox",
+        detail: "Warm inbound inquiries waited hours for manual email replies and had zero instant qualification.",
+      },
+      {
+        label: "Sluggish Media Showcase",
+        detail: "Uncompressed campaign videos stalled mobile scrolling when prospects inspected creative work.",
+      },
+      {
+        label: "Low Engagement Depth",
+        detail: "Prospective retainers bounced before viewing full campaign results or booking discovery calls.",
+      },
+    ],
+    kpis: [
+      { metric: "+310%", label: "Pipeline Engagement" },
+      { metric: "42 sec", label: "Automated Lead Triage" },
+      { metric: "95+", label: "Core Web Vitals Score" },
+      { metric: "0 Fees", label: "Per-Task Zapier Tax" },
+    ],
+    baselineScreenshot: {
+      slotId: "03",
+      toolLabel: "DAY 0 BASELINE · SPEED & MANUAL INBOX RESPONSE",
+      title: "Slot #03 — Pre-Rebuild Performance / Inbox Latency Screenshot",
+      dimensionHint: "Recommended: 1280 × 520 WebP/PNG (Old Site Speed or Inbox Delay Log)",
+      caption:
+        "Pre-upgrade performance baseline prior to rebuilding the reel showcase and lead routing pipeline.",
+    },
+    auditInsights: [
+      {
+        label: "Media Bottlenecks",
+        detail: "Large unoptimized reels blocked main-thread painting on mid-tier mobile devices.",
+      },
+      {
+        label: "Delayed Lead Follow-Up",
+        detail: "No webhook enrichment or instant routing connected form submissions to calendars.",
+      },
+      {
+        label: "Flat Offer Positioning",
+        detail: "Core retention proof and service deliverables lacked interactive visual hierarchy.",
+      },
+      {
+        label: "Manual CRM Copy-Paste",
+        detail: "Creative leadership spent hours sorting inquiries instead of taking qualified strategy calls.",
+      },
+    ],
+    strategyPhases: [
+      {
+        phase: "Days 1–7",
+        title: "Interactive Showcase & Motion UI Architecture",
+        items: [
+          {
+            label: "120Hz Reel Masonry & 3D Bento Grid",
+            detail: "Engineered hardware-accelerated video previews and tactile service bento cards at 95+ Core Web Vitals.",
+          },
+          {
+            label: "Retention Proof Visualization",
+            detail: "Structured animated campaign metrics directly alongside clear call-booking actions.",
+          },
+        ],
+      },
+      {
+        phase: "Days 8–15",
+        title: "42-Second Autonomous Lead Triage Wiring",
+        items: [
+          {
+            label: "Webhook Capture & Enrichment",
+            detail: "Connected site forms to instant lead enrichment and ICP scoring inside owned automation workflows.",
+          },
+          {
+            label: "Instant Calendar & CRM Dispatch",
+            detail: "Qualified leads receive tailored follow-up and booking links in 42 seconds with zero manual triage.",
+          },
+        ],
+      },
+      {
+        phase: "Days 16–21",
+        title: "Load Testing & Full Infrastructure Handover",
+        items: [
+          {
+            label: "Fail-Safe Queue QA",
+            detail: "Verified zero lost leads under concurrent bursts and transferred 100% ownership.",
+          },
+        ],
+      },
+    ],
+    outcomeScreenshot: {
+      slotId: "04",
+      toolLabel: "AFTER SPRINT · 42S AUTOMATION LOG & CORE WEB VITALS",
+      title: "Slot #04 — Live n8n Lead Triage Log (42s) or Core Web Vitals 95+ Screenshot",
+      dimensionHint: "Recommended: 1280 × 520 WebP/PNG (Masked Automation Execution / PSI)",
+      caption:
+        "Live webhook execution log proving sub-60s lead response alongside 95+ production speed scores.",
+    },
+    resultsAchieved: [
+      {
+        category: "Pipeline Speed & Automation",
+        items: [
+          {
+            label: "42-Second Lead Triage",
+            detail: "Cut manual multi-hour inbox lag down to a 42-second automated qualification & CRM sync flow.",
+          },
+          {
+            label: "+310% Pipeline Engagement",
+            detail: "Interactive reel masonry and frictionless call routing lifted prospect engagement across key offers.",
+          },
+        ],
+      },
+      {
+        category: "Technical Performance",
+        items: [
+          {
+            label: "95+ Core Web Vitals",
+            detail: "Smooth scroll performance even across media-heavy creative showcase grids.",
+          },
+        ],
+      },
+    ],
+    summaryText:
+      "Combining a 95+ Core Web Vitals creative showcase with a custom 42-second automated lead triage bus, Technavia Technology eliminated manual inbox bottlenecks and drove a +310% lift in pipeline engagement for TG media.",
+    relatedArticleSlugs: ["automating-b2b-lead-pipeline", "autonomous-crm-sync-agents"],
+    relatedFaqIndices: [2, 3, 5],
   },
   {
     id: "cosmo-solor",
@@ -264,6 +550,133 @@ export const RESULTS: ResultItem[] = [
       author: "Christian Cole",
       role: "VP of Operations, COSMO SOLOR",
     },
+    packageUsed: "SEO & AI Search Visibility + Fast Web Architecture",
+    timeframe: "21-Day Core Sprint + Search Rollout",
+    locationScope: "Commercial & Residential Solar",
+    overview:
+      "COSMO SOLOR engineers and installs commercial and residential renewable solar solutions. Despite strong field engineering credentials, their outdated website could not pass mobile usability checks or rank in high-intent search queries.",
+    challenges: [
+      {
+        label: "Low Search Visibility",
+        detail: "Key commercial solar queries went to legacy competitors due to missing heading & schema structure.",
+      },
+      {
+        label: "Mobile Usability Failure",
+        detail: "Outdated responsive layouts and slow load times turned commercial facility buyers away.",
+      },
+      {
+        label: "Weak Service Differentiation",
+        detail: "Six core solar offerings lacked dedicated structured landing blocks and clear quote capture.",
+      },
+    ],
+    kpis: [
+      { metric: "+185%", label: "Search Inquiry Surge" },
+      { metric: "0.58s", label: "Mobile LCP Speed" },
+      { metric: "Page 1", label: "Organic Rankings Won" },
+      { metric: "6 Services", label: "Schema-Indexed Hubs" },
+    ],
+    baselineScreenshot: {
+      slotId: "05",
+      toolLabel: "DAY 0 BASELINE · SEARCH CONSOLE / AHREFS REPORT",
+      title: "Slot #05 — Day-0 Google Search Console or Ahrefs Baseline Screenshot",
+      dimensionHint: "Recommended: 1280 × 520 WebP/PNG (GSC / Ahrefs Day-0 Capture)",
+      caption:
+        "Day-0 search indexation & performance baseline showing initial organic visibility before sprint deployment.",
+    },
+    auditInsights: [
+      {
+        label: "Slow Unresponsive Pages",
+        detail: "Legacy corporate templates failed mobile viewport sizing and slowed down search crawl rates.",
+      },
+      {
+        label: "Missing Organization & Service Schema",
+        detail: "Search engines and AI assistants had no structured entity graph connecting commercial solar offerings.",
+      },
+      {
+        label: "Thin Commercial Solution Copy",
+        detail: "Property managers had no clear comparison between rooftop commercial, industrial, and storage systems.",
+      },
+      {
+        label: "Unstructured Internal Linking",
+        detail: "Core solution offers sat fragmented with weak anchor context and no fast quote routing.",
+      },
+    ],
+    strategyPhases: [
+      {
+        phase: "Days 1–5",
+        title: "Technical SEO Audit & 0.58s Web Rebuild",
+        items: [
+          {
+            label: "Sub-0.6s Server-Rendered Pages",
+            detail: "Eliminated legacy bloat and engineered edge-cached pages achieving 0.58s mobile LCP.",
+          },
+          {
+            label: "6-Solution Conversion Architecture",
+            detail: "Built dedicated structured commercial and residential solar blocks with interactive story sliders.",
+          },
+        ],
+      },
+      {
+        phase: "Days 6–14",
+        title: "Schema Entity Graph & Buyer Search Signals",
+        items: [
+          {
+            label: "Organization & Service JSON-LD",
+            detail: "Injected structured solar service definitions and entity signals tailored for Google and AI search engines.",
+          },
+          {
+            label: "Commercial Buyer FAQ & Internal Links",
+            detail: "Mapped plain-English answers covering commercial ROI, permitting, and installation timelines.",
+          },
+        ],
+      },
+      {
+        phase: "Days 15–21",
+        title: "Search Console Indexing & Inquiry Funnel QA",
+        items: [
+          {
+            label: "Index Verification & Quote Routing",
+            detail: "Submitted clean XML sitemaps, verified mobile responsiveness, and connected quote inquiries cleanly.",
+          },
+        ],
+      },
+    ],
+    outcomeScreenshot: {
+      slotId: "06",
+      toolLabel: "AFTER ROLLOUT · GSC TRAFFIC / CHATGPT CITATION PROOF",
+      title: "Slot #06 — Live Google Search Console Growth / AI Citation Screenshot",
+      dimensionHint: "Recommended: 1280 × 520 WebP/PNG (GSC / Ahrefs / ChatGPT Answer)",
+      caption:
+        "Post-launch search performance, 0.58s Core Web Vitals, and page-one visibility driving commercial quote growth.",
+    },
+    resultsAchieved: [
+      {
+        category: "Organic Visibility & Leads",
+        items: [
+          {
+            label: "Page-One Organic Rankings",
+            detail: "Clean semantic HTML and structured service hubs moved core commercial queries onto page 1.",
+          },
+          {
+            label: "+185% Commercial Inquiry Surge",
+            detail: "Clearer institutional credibility and frictionless quote flows drove 185% more commercial leads.",
+          },
+        ],
+      },
+      {
+        category: "Technical Web Performance",
+        items: [
+          {
+            label: "0.58s Mobile LCP",
+            detail: "Sub-0.6s First-Paint delivery boosted mobile session retention and search crawl efficiency.",
+          },
+        ],
+      },
+    ],
+    summaryText:
+      "Through a 0.58s mobile web rebuild, 6-solution structured layout, and clean search schema graph, Technavia Technology positioned COSMO SOLOR on page one and fueled a 185% surge in commercial solar inquiries.",
+    relatedArticleSlugs: ["ranking-in-chatgpt-perplexity", "entity-graph-optimization-geo"],
+    relatedFaqIndices: [0, 1, 3],
   },
 ];
 

@@ -100,6 +100,23 @@ export default function ContactPage() {
               >
                 inquiry@technaviatechnology.com
               </a>
+              <div className="mt-3 flex flex-wrap items-center gap-4 text-sm font-mono">
+                <a
+                  href="tel:+917048617190"
+                  className="text-white/80 hover:text-[#D4F542] transition-colors whitespace-nowrap"
+                >
+                  +91 7048617190
+                </a>
+                <span className="text-white/25">·</span>
+                <a
+                  href="https://www.instagram.com/technavia/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-white/75 hover:text-[#D4F542] transition-colors whitespace-nowrap"
+                >
+                  Instagram @technavia
+                </a>
+              </div>
             </div>
 
             {/* Headquarters & Service Area */}

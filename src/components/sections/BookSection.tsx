@@ -6,10 +6,10 @@ import { SectionLabel } from "../ui/SectionLabel";
 import { ArrowRight, ArrowLeft, CheckCircle2, Loader2, AlertCircle } from "lucide-react";
 
 const SERVICE_OPTIONS = [
-  "SEO & AI Search Visibility (Basic / Advanced / Enterprise)",
+  "SEO & AI Search (Basic / Advanced / Enterprise)",
   "Web Development",
   "Custom AI Automations",
-  "Full Growth Engine (SEO + Website + AI)",
+  "Full Growth System",
 ] as const;
 
 type ServiceType = (typeof SERVICE_OPTIONS)[number];
@@ -20,7 +20,7 @@ export function BookSection({ defaultService }: { defaultService?: string }) {
       const match = SERVICE_OPTIONS.find((s) => s.toLowerCase().includes(defaultService.toLowerCase()));
       if (match) return match;
     }
-    return "SEO & AI Search Visibility (Basic / Advanced / Enterprise)";
+    return "SEO & AI Search (Basic / Advanced / Enterprise)";
   })();
 
   const [step, setStep] = useState<1 | 2>(1);

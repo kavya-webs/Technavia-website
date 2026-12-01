@@ -37,11 +37,11 @@ const isStaging =
 export const metadata: Metadata = {
   metadataBase: new URL("https://technaviatechnology.com"),
   title: {
-    default: "Technavia Technology | SEO, AI Search Visibility & Growth Studio",
+    default: "Technavia Technology | SEO & AI Search (LLM Visibility) Company",
     template: "%s | Technavia Technology",
   },
   description:
-    "Technavia Technology is an SEO & AI Search Visibility studio putting businesses #1 on Google and inside ChatGPT recommendations—plus fast Web Development and Custom AI Automations.",
+    "Technavia Technology is an SEO & AI Search Visibility company putting businesses #1 on Google and inside ChatGPT recommendations—plus fast Web Development and Custom AI Automations.",
   alternates: {
     canonical: "https://technaviatechnology.com",
   },
@@ -77,9 +77,9 @@ export const metadata: Metadata = {
     apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
   },
   openGraph: {
-    title: "Technavia Technology | Web Development, Technical SEO & AI Automation Studio",
+    title: "Technavia Technology | SEO & AI Search (LLM Visibility) Company",
     description:
-      "Technavia Technology is a B2B web engineering, Technical SEO, LLM Visibility (AEO/GEO), and Custom AI Automation studio at technaviatechnology.com.",
+      "Technavia Technology is an SEO & AI Search Visibility company in Surat, India serving global clients, backed by fast Web Development and Custom AI Automations.",
     url: "https://technaviatechnology.com",
     siteName: "Technavia Technology",
     type: "website",
@@ -88,15 +88,15 @@ export const metadata: Metadata = {
         url: "https://technaviatechnology.com/images/technavia/Banner-1.png",
         width: 1200,
         height: 630,
-        alt: "Technavia Technology | Web Development, Technical SEO & AI Automation Studio",
+        alt: "Technavia Technology | SEO & AI Search (LLM Visibility) Company",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Technavia Technology | Web Development, Technical SEO & AI Automation Studio",
+    title: "Technavia Technology | SEO & AI Search (LLM Visibility) Company",
     description:
-      "Technavia Technology is a B2B web engineering, Technical SEO, LLM Visibility (AEO/GEO), and Custom AI Automation studio at technaviatechnology.com.",
+      "Technavia Technology is an SEO & AI Search Visibility company putting businesses #1 on Google and inside ChatGPT recommendations.",
     images: ["https://technaviatechnology.com/images/technavia/Banner-1.png"],
   },
 };

@@ -57,17 +57,17 @@ const nextConfig = {
       {
         source: "/workflows/ai-automations",
         destination: "/services/ai-automations",
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: "/workflows",
         destination: "/services",
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: "/workflows/:slug*",
         destination: "/services/:slug*",
-        permanent: true,
+        statusCode: 301,
       },
     ];
   },

@@ -9,15 +9,15 @@ import { ProcessSection } from "@/components/sections/ProcessSection";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Technavia Technology | SEO, AI Search Visibility & Growth Studio",
+    absolute: "Technavia Technology | SEO & AI Search (LLM Visibility) Company",
   },
   description:
-    "Technavia Technology is an SEO & AI Search Visibility studio. Rank #1 on Google and get recommended by ChatGPT & Perplexity—plus fast websites & AI lead automations.",
+    "Technavia Technology is an SEO & AI Search Visibility company. Rank #1 on Google and get recommended by ChatGPT & Perplexity—plus fast websites & AI lead automations.",
   alternates: {
     canonical: "https://technaviatechnology.com",
   },
   openGraph: {
-    title: "Technavia Technology | SEO, AI Search Visibility & Growth Studio",
+    title: "Technavia Technology | SEO & AI Search (LLM Visibility) Company",
     description:
       "Rank #1 on Google and inside ChatGPT, Gemini & Perplexity recommendations—backed by fast conversion Web Development and Custom AI Automations.",
     url: "https://technaviatechnology.com",
@@ -28,13 +28,13 @@ export const metadata: Metadata = {
         url: "https://technaviatechnology.com/images/technavia/Banner-1.png",
         width: 1200,
         height: 630,
-        alt: "Technavia Technology | SEO & AI Search Visibility Studio",
+        alt: "Technavia Technology | SEO & AI Search (LLM Visibility) Company",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Technavia Technology | SEO, AI Search Visibility & Growth Studio",
+    title: "Technavia Technology | SEO & AI Search (LLM Visibility) Company",
     description:
       "SEO & AI Search Visibility packages (Basic, Advanced, Enterprise) plus fast conversion websites and Custom B2B AI Automations.",
     images: ["https://technaviatechnology.com/images/technavia/Banner-1.png"],

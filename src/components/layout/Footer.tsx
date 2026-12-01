@@ -162,8 +162,14 @@ export function Footer() {
                   >
                     inquiry@technaviatechnology.com
                   </a>
+                  <a
+                    href="tel:+917048617190"
+                    className="text-xs font-mono text-white/75 hover:text-[#D4F542] transition-colors whitespace-nowrap"
+                  >
+                    +91 7048617190
+                  </a>
                   <span className="text-xs font-mono text-white/50">
-                    Surat, India · Serving B2B Teams Globally
+                    Surat, Gujarat, India (IST / UTC+5:30)
                   </span>
                   <div className="flex items-center gap-3 pt-2 text-xs font-mono font-bold tracking-wider uppercase text-white/70">
                     <a

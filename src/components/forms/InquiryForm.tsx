@@ -6,10 +6,10 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ArrowRight, CheckCircle2, AlertCircle, Loader2, ArrowLeft } from "lucide-react";
 
 const SERVICE_OPTIONS = [
-  "SEO & AI Search Visibility (Basic / Advanced / Enterprise)",
-  "Web Development (Fast Conversion Site)",
-  "Custom AI Automations (Sub-60s Leads)",
-  "Full Growth Engine (SEO + Website + AI)",
+  "SEO & AI Search (Basic / Advanced / Enterprise)",
+  "Web Development",
+  "Custom AI Automations",
+  "Full Growth System",
 ] as const;
 
 type ServiceType = (typeof SERVICE_OPTIONS)[number];
@@ -30,16 +30,16 @@ export function InquiryForm({
   const initialService: ServiceType = (() => {
     if (paramService) {
       if (paramService.includes("seo") || paramService.includes("llm") || paramService.includes("aeo") || paramService.includes("geo")) {
-        return "SEO & AI Search Visibility (Basic / Advanced / Enterprise)";
+        return "SEO & AI Search (Basic / Advanced / Enterprise)";
       }
-      if (paramService.includes("web")) return "Web Development (Fast Conversion Site)";
-      if (paramService.includes("auto")) return "Custom AI Automations (Sub-60s Leads)";
+      if (paramService.includes("web")) return "Web Development";
+      if (paramService.includes("auto")) return "Custom AI Automations";
     }
     if (defaultService) {
       const match = SERVICE_OPTIONS.find((s) => s.toLowerCase().includes(defaultService.toLowerCase()));
       if (match) return match;
     }
-    return "SEO & AI Search Visibility (Basic / Advanced / Enterprise)";
+    return "SEO & AI Search (Basic / Advanced / Enterprise)";
   })();
 
   // 2-Step Form State

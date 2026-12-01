@@ -92,7 +92,7 @@ export function FloatingContactButton() {
             </a>
 
             <a
-              href="https://instagram.com/technavia.ai"
+              href="https://www.instagram.com/technavia/"
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setIsOpen(false)}

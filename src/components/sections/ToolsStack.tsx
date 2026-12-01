@@ -197,8 +197,8 @@ export function ToolsStack() {
       {/* Background Photography: team in glass meeting room with lighter tint */}
       <div className="absolute inset-0 z-0 pointer-events-none">
         <Image
-          src="/images/case-studies/night_pipeline.webp"
-          alt="A team talking in a glass-walled office at dusk, the city lit behind them"
+          src="/images/brand/hero-seo-ai.webp"
+          alt="Dark obsidian architectural environment"
           fill
           sizes="100vw"
           loading="lazy"

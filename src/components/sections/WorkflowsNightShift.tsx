@@ -19,45 +19,45 @@ interface WorkflowDetail {
 
 const WORKFLOW_DETAILS: WorkflowDetail[] = [
   {
-    id: "web-dev-seo",
+    id: "seo",
     num: "01",
-    title: "Web Development + Technical SEO",
-    tagline: "Fast, conversion-focused websites engineered with clean architecture to rank from day one.",
+    title: "SEO & AI Search Visibility",
+    tagline: "Flagship service with Basic, Advanced & Enterprise packages built for Google #1 & ChatGPT recommendations.",
     summary:
-      "Every website we engineer is built with modern Next.js 15, TypeScript, and server components for lightning-fast speeds and zero JavaScript bloat. We bake in semantic HTML, OpenGraph, JSON-LD structured data, clean URL hierarchies, and sub-second Core Web Vitals so Google and Bing index and reward your pages immediately.",
-    tools: ["Next.js 15", "TypeScript", "TailwindCSS", "Schema.org", "Google Search Console"],
-    time: "99/100",
-    action: "Core Web Vitals · 0.4s LCP",
-    img: "/images/tech/web_dev_seo.jpg",
+      "A great business hidden on page 3 is a showroom with no signboard on the highway. We optimize your local, e-commerce, and enterprise SEO alongside clear AI entity signals so buyers on Google Search, ChatGPT, Gemini, and Perplexity find and trust you first.",
+    tools: ["Google SEO", "ChatGPT Search", "Perplexity", "Google Business", "Live Tracking"],
+    time: "TOP 1",
+    action: "Google & AI Recommendations Active",
+    img: "/images/brand/seo-visibility-hud.webp",
   },
   {
-    id: "llm-visibility",
+    id: "web-development",
     num: "02",
-    title: "LLM Visibility (AEO / GEO)",
-    tagline: "Structured content and entity optimization so your brand gets recommended by ChatGPT, Gemini, and Perplexity.",
+    title: "Web Development",
+    tagline: "Fast, conversion-focused websites built to convert paid ad clicks and pair cleanly with SEO.",
     summary:
-      "As B2B buyers transition from traditional Google searches to AI answer engines, your digital footprint must be semantically legible to large language models. We build entity relationships, knowledge graph linkages, structured citation hubs, and authoritative content clusters that secure prominent citations in ChatGPT Search, Google Gemini, and Perplexity.",
-    tools: ["OpenAI", "Claude 3.5", "Perplexity API", "JSON-LD", "Knowledge Graph"],
-    time: "TOP 1",
-    action: "Answer Engine Citation Secured",
-    img: "/images/tech/llm_visibility.jpg",
+      "Don't send ready-to-buy ad clicks or SEO traffic to a slow website that loses half your mobile visitors. We design and launch sub-second websites and D2C storefronts in 21 days with 100% ownership.",
+    tools: ["Mobile Speed", "Conversion UI", "E-Commerce", "Zero Bloat", "100% Owned"],
+    time: "< 1.0s",
+    action: "Fast Mobile Load · Built to Convert",
+    img: "/images/brand/web-architecture-hud.webp",
   },
   {
     id: "ai-automations",
     num: "03",
     title: "Custom AI Automations",
-    tagline: "Tailored workflows that automate lead capture, follow-ups, reporting, and repetitive operations on autopilot.",
+    tagline: "Sub-60-second B2B lead follow-up, CRM sync, and automated booking workflows.",
     summary:
-      "Stop letting qualified inbound enquiries sit in unread inboxes. We wire custom AI agents and webhook pipelines directly into your forms, CRM, email, and messaging systems. Inbound leads are instantly scored, enriched with company metrics, entered into your CRM, and followed up with personalized context within seconds.",
-    tools: ["n8n", "Make", "OpenAI APIs", "Supabase", "Slack / CRM"],
-    time: "24/7",
-    action: "Lead qualified · CRM updated · Digest sent",
-    img: "/images/tech/ai_automations.jpg",
+      "Once your SEO and ads bring in inquiries, make sure none go cold waiting hours in an inbox. We wire automated qualification, personalized outreach, and CRM sync in under 60 seconds with zero per-task Zapier fees.",
+    tools: ["Lead Triage", "CRM Sync", "WhatsApp & Email", "Calendar Booking", "Zero Zapier Tax"],
+    time: "< 60s",
+    action: "Lead qualified · CRM updated · Call booked",
+    img: "/images/brand/ai-automation-bus.webp",
   },
 ];
 
 export function WorkflowsNightShift() {
-  const [activeTab, setActiveTab] = useState<string>("web-dev-seo");
+  const [activeTab, setActiveTab] = useState<string>("seo");
 
   // Track active section on scroll
   useEffect(() => {
@@ -268,7 +268,7 @@ export function WorkflowsNightShift() {
 
                     {/* See How It Runs CTA Link with arrow badge */}
                     <Link
-                      href={wf.id === "web-dev-seo" ? "/services/web-development-seo" : `/services/${wf.id}`}
+                      href={`/services/${wf.id}`}
                       className="group inline-flex items-center gap-3 text-sm font-tight font-semibold text-white hover:text-[#D4F542] transition-colors"
                     >
                       <span className="underline underline-offset-4 decoration-white/30 group-hover:decoration-[#D4F542]">

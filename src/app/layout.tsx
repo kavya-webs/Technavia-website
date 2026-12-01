@@ -7,6 +7,7 @@ import { SmoothScroll } from "@/components/layout/SmoothScroll";
 import { PageTransition } from "@/components/layout/PageTransition";
 import { OrganizationJsonLd } from "@/components/seo/JsonLd";
 import { MetaPixel } from "@/components/analytics/MetaPixel";
+import { FloatingContactButton } from "@/components/layout/FloatingContactButton";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -36,11 +37,11 @@ const isStaging =
 export const metadata: Metadata = {
   metadataBase: new URL("https://technaviatechnology.com"),
   title: {
-    default: "Technavia Technology | Web Development, Technical SEO & AI Automation Studio",
+    default: "Technavia Technology | SEO, AI Search Visibility & Growth Studio",
     template: "%s | Technavia Technology",
   },
   description:
-    "Technavia Technology is a B2B technology studio specializing in Web Development, Technical SEO, LLM Visibility (AEO/GEO), and Custom AI Automations at technaviatechnology.com.",
+    "Technavia Technology is an SEO & AI Search Visibility studio putting businesses #1 on Google and inside ChatGPT recommendations—plus fast Web Development and Custom AI Automations.",
   alternates: {
     canonical: "https://technaviatechnology.com",
   },
@@ -117,6 +118,7 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
+        <FloatingContactButton />
       </body>
     </html>
   );

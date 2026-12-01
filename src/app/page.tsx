@@ -9,17 +9,17 @@ import { ProcessSection } from "@/components/sections/ProcessSection";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Technavia Technology | Web Development, Technical SEO & AI Automation Studio",
+    absolute: "Technavia Technology | SEO, AI Search Visibility & Growth Studio",
   },
   description:
-    "Technavia Technology is a B2B technology studio specializing in Web Development, Technical SEO, LLM Visibility (AEO/GEO), and Custom AI Automations at technaviatechnology.com.",
+    "Technavia Technology is an SEO & AI Search Visibility studio. Rank #1 on Google and get recommended by ChatGPT & Perplexity—plus fast websites & AI lead automations.",
   alternates: {
     canonical: "https://technaviatechnology.com",
   },
   openGraph: {
-    title: "Technavia Technology | Web Development, Technical SEO & AI Automation Studio",
+    title: "Technavia Technology | SEO, AI Search Visibility & Growth Studio",
     description:
-      "Technavia Technology is a B2B web engineering, Technical SEO, LLM Visibility (AEO/GEO), and Custom AI Automation studio at technaviatechnology.com.",
+      "Rank #1 on Google and inside ChatGPT, Gemini & Perplexity recommendations—backed by fast conversion Web Development and Custom AI Automations.",
     url: "https://technaviatechnology.com",
     siteName: "Technavia Technology",
     type: "website",
@@ -28,15 +28,15 @@ export const metadata: Metadata = {
         url: "https://technaviatechnology.com/images/technavia/Banner-1.png",
         width: 1200,
         height: 630,
-        alt: "Technavia Technology | Web Development, Technical SEO & AI Automation Studio",
+        alt: "Technavia Technology | SEO & AI Search Visibility Studio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Technavia Technology | Web Development, Technical SEO & AI Automation Studio",
+    title: "Technavia Technology | SEO, AI Search Visibility & Growth Studio",
     description:
-      "Technavia Technology is a B2B web engineering, Technical SEO, LLM Visibility (AEO/GEO), and Custom AI Automation studio at technaviatechnology.com.",
+      "SEO & AI Search Visibility packages (Basic, Advanced, Enterprise) plus fast conversion websites and Custom B2B AI Automations.",
     images: ["https://technaviatechnology.com/images/technavia/Banner-1.png"],
   },
 };

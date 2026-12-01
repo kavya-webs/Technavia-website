@@ -39,56 +39,56 @@ export const metadata: Metadata = {
 
 const SERVICES_DATA = [
   {
-    id: "web-development-seo",
+    id: "seo",
     num: "01",
-    title: "Web Development + Technical SEO",
-    tagline: "Sub-second Next.js architecture built to convert enterprise buyers and rank on Google from day one.",
-    href: "/services/web-development-seo",
-    ctaLabel: "Explore Web Dev + SEO",
+    title: "SEO & AI Search Visibility",
+    tagline: "Flagship service with Basic, Advanced & Enterprise packages so Google and ChatGPT recommend you first.",
+    href: "/services/seo",
+    ctaLabel: "Explore SEO Packages (Basic / Advanced / Enterprise)",
     deliverables: [
-      "Custom conversion UI/UX engineered in Next.js & React 19",
-      "Guaranteed 95+ Mobile Core Web Vitals & sub-second LCP",
-      "Full JSON-LD structured data graph & canonical routing",
-      "Semantic HTML5 hierarchy optimized for crawl budgets",
-      "100% source-code ownership with zero platform lock-in",
+      "Basic SEO: Local & small-business Google rankings",
+      "Advanced SEO: E-commerce & ChatGPT/Perplexity visibility",
+      "Enterprise SEO: Multi-location & full entity authority",
+      "Clear competitor gap breakdown & FAQ answer hubs",
+      "Live ranking & AI citation tracking with zero lock-in",
     ],
-    timeline: "Days 4–10 of build",
-    metric: "< 1.0s",
-    metricLabel: "Mobile LCP",
+    timeline: "21-Day Sprint · Flagship",
+    metric: "#1 TARGET",
+    metricLabel: "Google & ChatGPT",
   },
   {
-    id: "llm-visibility",
+    id: "web-development",
     num: "02",
-    title: "LLM Visibility (AEO / GEO)",
-    tagline: "Entity graph optimization and structured answer architecture so ChatGPT, Gemini & Perplexity recommend your brand.",
-    href: "/services/llm-visibility",
-    ctaLabel: "Explore LLM Visibility",
+    title: "Web Development",
+    tagline: "Supporting service: fast, mobile-first websites and stores built to turn ad clicks and SEO visitors into buyers.",
+    href: "/services/web-development",
+    ctaLabel: "Explore Web Development",
     deliverables: [
-      "Wikidata, Crunchbase & Schema.org SameAs entity mapping",
-      "Quotable answer-capsule content engineering",
-      "Perplexity, SearchGPT & Claude citation indexing",
-      "High information-gain topic clusters & comparative tables",
-      "Continuous generative citation monitoring & telemetry",
+      "Conversion-focused design & plain-English sales copy",
+      "Sub-1.0s mobile load times so paid ad clicks don't bounce",
+      "Built ready to pair cleanly with our 3 SEO packages",
+      "Easy team editing with walkthrough video handover",
+      "100% ownership of code, domain & site with zero monthly rent",
     ],
-    timeline: "Days 11–14 of build",
-    metric: "TOP 1",
-    metricLabel: "Citation Target",
+    timeline: "21 Days · Supporting",
+    metric: "< 1.0s",
+    metricLabel: "Mobile Speed",
   },
   {
     id: "ai-automations",
     num: "03",
     title: "Custom AI Automations",
-    tagline: "Production n8n and API workflows that capture, qualify, and follow up with inbound leads in under 60 seconds.",
+    tagline: "Supporting service: once SEO and ads bring in inquiries, follow up and book B2B leads in under 60 seconds.",
     href: "/services/ai-automations",
     ctaLabel: "Explore AI Automations",
     deliverables: [
-      "Instant inbound lead enrichment via Apollo & Clearbit APIs",
-      "LLM qualification agents scoring leads against your ICP",
-      "Automated calendar booking and instant CRM synchronization",
-      "Real-time Slack / Teams notification alerts with lead brief",
-      "Custom internal operations agents eliminating manual triage",
+      "Instant inbound lead capture & qualification under 60s",
+      "Personalized email / WhatsApp replies + calendar booking",
+      "Two-way HubSpot, Salesforce & CRM synchronization",
+      "Real-time Slack/Teams alerts with company brief",
+      "Hosted on infrastructure you own with zero per-task Zapier fees",
     ],
-    timeline: "Days 15–18 of build",
+    timeline: "10–21 Days · Supporting",
     metric: "< 60s",
     metricLabel: "Lead Response",
   },
@@ -104,27 +104,27 @@ export default function ServicesPage() {
         ]}
       />
       <ServiceJsonLd
-        name="Technavia Technology Growth Systems"
-        description="Three engineering disciplines: Web Development + Technical SEO, LLM Visibility (AEO/GEO), and Custom AI Automations."
+        name="Technavia Technology SEO & AI Growth Services"
+        description="Flagship SEO & AI Search Visibility (Basic, Advanced & Enterprise) plus supporting Web Development and Custom AI Automations."
         url="https://technaviatechnology.com/services"
-        serviceType="Web Engineering, Generative Engine Optimization & Workflow Automation"
+        serviceType="SEO, AI Search Visibility, Web Development & AI Automation"
       />
 
       {/* Subpage Hero */}
       <SubpageHero
         pageName="SERVICES"
-        titleLine1="Three engineering systems."
-        titleLine2="One compounding pipeline."
+        titleLine1="Be the #1 answer on Google"
+        titleLine2="&amp; ChatGPT first."
         highlightLine2={true}
-        subtitle="Every service is built to stand alone as a precision solution or compound together as our flagship 21-Day Turnkey Growth Engine (5 days for website + 16 days for SEO)."
-        primaryCta={{ label: "Book an audit", href: "/book?type=audit" }}
-        secondaryCta={{ label: "View results", href: "/results" }}
-        backgroundImage="/images/tech/process_build.webp"
+        subtitle="We lead with SEO & AI Search Visibility (Basic, Advanced & Enterprise packages). Need a faster website to rank or an AI system to follow up on every lead we bring you? We build those too."
+        primaryCta={{ label: "Compare 3 SEO Packages", href: "/services/seo#seo-packages" }}
+        secondaryCta={{ label: "Get Free 5-Min Audit", href: "/book?type=audit" }}
+        backgroundImage="/images/brand/seo-visibility-hud.webp"
         wireframeNumber="03"
         statusPills={[
-          { text: "5 DAYS WEB · 16 DAYS SEO", variant: "brass" },
-          { text: "AEO / GEO INDEXED", variant: "ghost" },
-          { text: "24/7 AI PIPELINE", variant: "outline" },
+          { text: "BASIC · ADVANCED · ENTERPRISE SEO", variant: "brass" },
+          { text: "WEB DEVELOPMENT SUPPORT", variant: "ghost" },
+          { text: "SUB-60S AI FOLLOW-UP", variant: "outline" },
         ]}
       />
 

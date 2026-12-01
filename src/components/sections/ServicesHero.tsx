@@ -11,8 +11,8 @@ export function ServicesHero() {
       {/* Background Photography: Tech Engineering Lab */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
         <img
-          src="/images/tech/process_build.webp"
-          alt="Technavia Technology engineering architecture"
+          src="/images/brand/seo-visibility-hud.webp"
+          alt="Technavia Technology SEO and AI search visibility architecture"
           className="w-full h-full object-cover object-[55%_40%] opacity-85 contrast-[1.04] brightness-[1.02]"
         />
         {/* Directional left scrim focused behind text, clear on the right */}

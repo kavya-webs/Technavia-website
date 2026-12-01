@@ -54,6 +54,7 @@ export async function POST(req: NextRequest) {
     const {
       fullName,
       email,
+      contact,
       websiteUrl,
       companyUrl,
       competitorUrl,
@@ -84,7 +85,7 @@ export async function POST(req: NextRequest) {
       });
     }
 
-    // 2. Strict Input Validation
+    // 2. Strict Input Validation (Accepts Email OR WhatsApp / Phone for top micro-forms)
     if (!fullName || typeof fullName !== "string" || fullName.trim().length < 2) {
       return NextResponse.json(
         { error: "Please enter your full name." },
@@ -92,13 +93,20 @@ export async function POST(req: NextRequest) {
       );
     }
 
+    const rawContact = (contact || email || "").toString().trim();
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!email || typeof email !== "string" || !emailRegex.test(email.trim())) {
+    const isEmailContact = emailRegex.test(rawContact);
+    const digitsOnly = rawContact.replace(/\D/g, "");
+    const isPhoneContact = !isEmailContact && digitsOnly.length >= 7 && digitsOnly.length <= 16 && /^[+\d\s\-().]+$/.test(rawContact);
+
+    if (!rawContact || (!isEmailContact && !isPhoneContact)) {
       return NextResponse.json(
-        { error: "Please enter a valid work email address." },
+        { error: "Please enter a valid work email or WhatsApp / phone number." },
         { status: 400 }
       );
     }
+
+    const cleanContact = rawContact;
 
     // Resolve service list
     let resolvedServices: string[] = [];
@@ -107,11 +115,11 @@ export async function POST(req: NextRequest) {
     } else if (typeof service === "string" && service.trim().length > 0) {
       resolvedServices = [service.trim()];
     } else {
-      resolvedServices = ["Full 21-Day Growth Engine (5d Web + 16d SEO)"];
+      resolvedServices = ["SEO & AI Search Visibility Audit"];
     }
 
     const cleanFullName = fullName.trim();
-    const cleanEmail = email.trim();
+    const cleanEmail = cleanContact;
     const rawWebsite = websiteUrl || companyUrl;
     const cleanWebsite = rawWebsite && String(rawWebsite).trim().length > 0
       ? String(rawWebsite).trim()
@@ -169,15 +177,16 @@ export async function POST(req: NextRequest) {
     const toEmail = Array.from(recipients).join(", ");
 
     // Prepare Email Options
+    const contactDisplayHref = isEmailContact ? `mailto:${cleanEmail}` : `tel:${cleanEmail.replace(/\s+/g, "")}`;
     const internalMailOptions = {
       from: `"Technavia Technology Engineering Desk" <${smtpUser}>`,
       to: toEmail,
-      replyTo: cleanEmail,
+      ...(isEmailContact ? { replyTo: cleanEmail } : {}),
       subject: `[Technavia Technology Inquiry] ${serviceList} — ${cleanFullName}`,
       text: `NEW INBOUND ENGINEERING INQUIRY
 ----------------------------------------
 Prospect:    ${cleanFullName}
-Work Email:  ${cleanEmail}
+Contact:     ${cleanEmail} (${isEmailContact ? "Email" : "WhatsApp / Phone"})
 Website:     ${cleanWebsite}
 Services:    ${serviceList}
 Diagnostics: ${diagnosticSummary}
@@ -219,8 +228,8 @@ Reply directly to this email to contact the prospect.
       <span class="val">${cleanFullName}</span>
     </div>
     <div class="row">
-      <span class="label">Work Email</span>
-      <span class="val"><a href="mailto:${cleanEmail}" style="color: #d4f542;">${cleanEmail}</a></span>
+      <span class="label">Contact (${isEmailContact ? "Work Email" : "WhatsApp / Phone"})</span>
+      <span class="val"><a href="${contactDisplayHref}" style="color: #d4f542;">${cleanEmail}</a></span>
     </div>
     <div class="row">
       <span class="label">Website URL</span>
@@ -338,13 +347,15 @@ Surat, Gujarat, India · Remote-First Worldwide
         console.log(`[INQUIRY_INTERNAL_EMAIL_SENT] Dispatched to ${toEmail}`);
         console.error(`[INQUIRY_INTERNAL_EMAIL_SENT] Dispatched to ${toEmail}`);
 
-        // Try client confirmation independently (non-fatal if blocked)
-        try {
-          await transporter.sendMail(clientMailOptions);
-          console.log(`[INQUIRY_CLIENT_EMAIL_SENT] Dispatched confirmation to ${cleanEmail}`);
-          console.error(`[INQUIRY_CLIENT_EMAIL_SENT] Dispatched confirmation to ${cleanEmail}`);
-        } catch (clientErr: any) {
-          console.warn("[CLIENT_MAIL_WARNING] Could not dispatch client auto-confirmation:", clientErr?.message);
+        // Try client confirmation independently ONLY when visitor entered an email address
+        if (isEmailContact) {
+          try {
+            await transporter.sendMail(clientMailOptions);
+            console.log(`[INQUIRY_CLIENT_EMAIL_SENT] Dispatched confirmation to ${cleanEmail}`);
+            console.error(`[INQUIRY_CLIENT_EMAIL_SENT] Dispatched confirmation to ${cleanEmail}`);
+          } catch (clientErr: any) {
+            console.warn("[CLIENT_MAIL_WARNING] Could not dispatch client auto-confirmation:", clientErr?.message);
+          }
         }
       } catch (smtpErr: any) {
         console.error(`[INQUIRY_SMTP_ERROR_PORT_${smtpPort}] Mail dispatch failed:`, smtpErr?.message || smtpErr);
@@ -375,10 +386,12 @@ Surat, Gujarat, India · Remote-First Worldwide
           console.log(`[INQUIRY_FALLBACK_PORT_${altPort}_SUCCESS] Dispatched to ${toEmail}`);
           console.error(`[INQUIRY_FALLBACK_PORT_${altPort}_SUCCESS] Dispatched to ${toEmail}`);
 
-          try {
-            await fallbackTransporter.sendMail(clientMailOptions);
-            console.log(`[INQUIRY_CLIENT_EMAIL_SENT] Dispatched confirmation to ${cleanEmail}`);
-          } catch {}
+          if (isEmailContact) {
+            try {
+              await fallbackTransporter.sendMail(clientMailOptions);
+              console.log(`[INQUIRY_CLIENT_EMAIL_SENT] Dispatched confirmation to ${cleanEmail}`);
+            } catch {}
+          }
         } catch (fallbackErr: any) {
           console.error(`[INQUIRY_FALLBACK_PORT_${altPort}_ERROR] Fallback also failed:`, fallbackErr?.message || fallbackErr);
         }

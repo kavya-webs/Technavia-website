@@ -51,21 +51,21 @@ const CATEGORY_SERVICE_MAP: Record<
   { href: string; badge: string; label: string; summary: string }
 > = {
   "Web Engineering": {
-    href: "/services/web-development-seo",
-    badge: "WEB DEVELOPMENT + TECHNICAL SEO",
-    label: "Explore our 21-Day Web Development & SEO Service →",
-    summary: "Sub-second Next.js builds with 95+ Core Web Vitals, clean schema graphs, and full code ownership.",
+    href: "/services/web-development",
+    badge: "WEB DEVELOPMENT · SUPPORTING SERVICE",
+    label: "Explore Fast Conversion Web Development →",
+    summary: "Sub-second mobile storefronts and B2B websites built ready to convert clicks and rank cleanly on Google.",
   },
   "AI Visibility": {
-    href: "/services/llm-visibility",
-    badge: "LLM VISIBILITY (AEO / GEO)",
-    label: "Explore our LLM Visibility (ChatGPT & Perplexity) Service →",
-    summary: "Structured entity graphs and quotable Q&A blocks so AI answer engines cite and recommend your business.",
+    href: "/services/seo",
+    badge: "SEO & AI SEARCH VISIBILITY · FLAGSHIP",
+    label: "Explore Basic, Advanced & Enterprise SEO Packages →",
+    summary: "Win #1 on Google and get recommended by ChatGPT, Gemini, and Perplexity without guessing.",
   },
   "AI Automations": {
     href: "/services/ai-automations",
-    badge: "CUSTOM AI AUTOMATIONS",
-    label: "Explore our Custom B2B AI Automations Service →",
+    badge: "CUSTOM AI AUTOMATIONS · SUPPORTING SERVICE",
+    label: "Explore Custom B2B AI Automations →",
     summary: "Sub-60s lead enrichment, AI qualification, and automated CRM routing without recurring Zapier markups.",
   },
 };
@@ -128,10 +128,10 @@ export default async function BlogDetailPage({
           <Link
             href={
               post.category === "AI Visibility"
-                ? "/services/llm-visibility"
+                ? "/services/seo"
                 : post.category === "AI Automations"
                 ? "/services/ai-automations"
-                : "/services/web-development-seo"
+                : "/services/web-development"
             }
             className="text-[#D4F542] hover:underline"
           >

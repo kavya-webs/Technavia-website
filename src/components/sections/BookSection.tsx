@@ -6,10 +6,10 @@ import { SectionLabel } from "../ui/SectionLabel";
 import { ArrowRight, ArrowLeft, CheckCircle2, Loader2, AlertCircle } from "lucide-react";
 
 const SERVICE_OPTIONS = [
-  "Web Dev + Technical SEO",
-  "LLM Visibility (AEO / GEO)",
+  "SEO & AI Search Visibility (Basic / Advanced / Enterprise)",
+  "Web Development",
   "Custom AI Automations",
-  "Full 21-Day Growth Engine (5d Web + 16d SEO)",
+  "Full Growth Engine (SEO + Website + AI)",
 ] as const;
 
 type ServiceType = (typeof SERVICE_OPTIONS)[number];
@@ -17,10 +17,10 @@ type ServiceType = (typeof SERVICE_OPTIONS)[number];
 export function BookSection({ defaultService }: { defaultService?: string }) {
   const initialService: ServiceType = (() => {
     if (defaultService) {
-      const match = SERVICE_OPTIONS.find((s) => s.toLowerCase() === defaultService.toLowerCase());
+      const match = SERVICE_OPTIONS.find((s) => s.toLowerCase().includes(defaultService.toLowerCase()));
       if (match) return match;
     }
-    return "Web Dev + Technical SEO";
+    return "SEO & AI Search Visibility (Basic / Advanced / Enterprise)";
   })();
 
   const [step, setStep] = useState<1 | 2>(1);
@@ -111,8 +111,8 @@ export function BookSection({ defaultService }: { defaultService?: string }) {
       {/* Background Photography: tech engineering environment */}
       <div className="absolute inset-0 z-0 pointer-events-none">
         <img
-          src="/images/tech/hero_tech.webp"
-          alt="Modern engineering architecture"
+          src="/images/brand/hero-seo-ai.webp"
+          alt="Dark obsidian architectural surfaces with neon-lime light lines"
           className="w-full h-full object-cover object-[50%_50%] opacity-40"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#0B0D10]/90 via-[#0B0D10]/40 to-[#0B0D10]/85" />

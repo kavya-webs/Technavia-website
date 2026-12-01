@@ -53,10 +53,10 @@ export default function ResultsPage() {
         titleLine1="Real hosted builds,"
         titleLine2="proven ROI."
         highlightLine2={true}
-        subtitle="Inspect live production sites and self-hosted client mirrors. Every system is built for sub-second Core Web Vitals, organic search scale, and automated conversion pipelines."
-        primaryCta={{ label: "Request Free Audit", href: "/book?type=audit" }}
-        secondaryCta={{ label: "Explore Services", href: "/services" }}
-        backgroundImage="/images/tech/why_technavia.webp"
+        subtitle="Inspect verified client outcomes across Google SEO, AI search visibility, conversion websites, and automated follow-up systems."
+        primaryCta={{ label: "Get Free 5-Min Audit", href: "/services/seo#service-book" }}
+        secondaryCta={{ label: "View Case Studies", href: "/case-studies" }}
+        backgroundImage="/images/brand/seo-visibility-hud.webp"
         wireframeNumber="06"
         statusPills={[
           { text: "100/100 CORE WEB VITALS", variant: "brass" },

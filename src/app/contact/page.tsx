@@ -51,8 +51,8 @@ export default function ContactPage() {
         parentCrumb={{ label: "Company", href: "/about" }}
         titleLine1="Write to"
         titleLine2="the desk."
-        subtitle="Direct line to senior web architects and AI engineers. Remote-first, serving B2B teams worldwide."
-        backgroundImage="/images/questions/base_office.jpg"
+        subtitle="Direct line to Technavia Technology's SEO, web & AI growth desk. Tell us your goal—zero sales layers, reply in under 24 hours."
+        backgroundImage="/images/brand/faq-about-obsidian.webp"
         wireframeNumber="24"
         statusPills={[
           { text: "DESK ONLINE", variant: "brass" },

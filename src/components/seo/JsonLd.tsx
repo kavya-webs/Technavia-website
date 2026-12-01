@@ -10,7 +10,7 @@ export function OrganizationJsonLd() {
         "name": "Technavia Technology",
         "alternateName": ["TECHNAVIA"],
         "disambiguatingDescription":
-          "Technavia Technology (technaviatechnology.com) is a Surat, India-based B2B web engineering, Technical SEO, LLM Visibility (AEO/GEO), and Custom AI Automation studio serving global clients — unaffiliated with Technavia Pvt Ltd or Technavio market research.",
+          "Technavia Technology (technaviatechnology.com) is an SEO & AI Search Visibility (ChatGPT, Gemini, Perplexity) company based in Surat, India serving global clients, with supporting Web Development and Custom AI Automation services — unaffiliated with Technavia Pvt Ltd or Technavio market research.",
         "url": "https://technaviatechnology.com",
         "logo": {
           "@type": "ImageObject",
@@ -19,8 +19,8 @@ export function OrganizationJsonLd() {
           "caption": "Technavia Technology Logo",
         },
         "description":
-          "Technavia Technology (technaviatechnology.com) is a Surat, India-based B2B web engineering, Technical SEO, LLM Visibility (AEO/GEO), and Custom AI Automation studio serving global clients.",
-        "slogan": "BUILT TO RANK. AUTOMATED TO SCALE.",
+          "Technavia Technology (technaviatechnology.com) is an SEO and AI Search Visibility company offering Basic, Advanced, and Enterprise SEO packages plus fast Web Development and Custom B2B AI Automations.",
+        "slogan": "RANK #1 ON GOOGLE & AI. CONVERT EVERY CLICK.",
         "email": "inquiry@technaviatechnology.com",
         "telephone": "+91 7048617190",
         "address": {
@@ -48,23 +48,23 @@ export function OrganizationJsonLd() {
         "knowsAbout": [
           {
             "@type": "Thing",
-            "name": "Website Design",
-            "sameAs": "https://en.wikipedia.org/wiki/Web_design",
-          },
-          {
-            "@type": "Thing",
             "name": "Search Engine Optimization",
             "sameAs": "https://en.wikipedia.org/wiki/Search_engine_optimization",
           },
           {
             "@type": "Thing",
-            "name": "E-Commerce",
-            "sameAs": "https://en.wikipedia.org/wiki/E-commerce",
+            "name": "Generative Engine Optimization",
+            "sameAs": "https://en.wikipedia.org/wiki/Search_engine_optimization",
           },
           {
             "@type": "Thing",
-            "name": "Generative Engine Optimization",
-            "sameAs": "https://en.wikipedia.org/wiki/Search_engine_optimization",
+            "name": "Website Design",
+            "sameAs": "https://en.wikipedia.org/wiki/Web_design",
+          },
+          {
+            "@type": "Thing",
+            "name": "E-Commerce",
+            "sameAs": "https://en.wikipedia.org/wiki/E-commerce",
           },
           {
             "@type": "Thing",
@@ -74,18 +74,18 @@ export function OrganizationJsonLd() {
         ],
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
-          "name": "Technavia Technology Core Engineering Services",
+          "name": "Technavia Technology Core Growth Services",
           "itemListElement": [
             {
               "@type": "Offer",
               "itemOffered": {
-                "@id": "https://technaviatechnology.com/#service-web-dev-seo",
+                "@id": "https://technaviatechnology.com/#service-seo",
               },
             },
             {
               "@type": "Offer",
               "itemOffered": {
-                "@id": "https://technaviatechnology.com/#service-llm-visibility",
+                "@id": "https://technaviatechnology.com/#service-web-development",
               },
             },
             {
@@ -102,34 +102,34 @@ export function OrganizationJsonLd() {
         "@id": "https://technaviatechnology.com/#website",
         "url": "https://technaviatechnology.com",
         "name": "Technavia Technology",
-        "description": "Websites engineered to rank on Google & AI.",
+        "description": "SEO & AI Search Visibility studio plus fast Web Development and Custom AI Automations.",
         "publisher": {
           "@id": "https://technaviatechnology.com/#organization",
         },
       },
       {
         "@type": "Service",
-        "@id": "https://technaviatechnology.com/#service-web-dev-seo",
-        "name": "Web Development + Technical SEO",
+        "@id": "https://technaviatechnology.com/#service-seo",
+        "name": "SEO & AI Search Visibility",
         "provider": {
           "@id": "https://technaviatechnology.com/#organization",
         },
         "description":
-          "Conversion-engineered Next.js websites with clean semantic architecture, sub-second Core Web Vitals, and schema markup built to rank from day one.",
-        "serviceType": "Web Engineering & Technical Search Engine Optimization",
-        "url": "https://technaviatechnology.com/services/web-development-seo",
+          "Flagship Google SEO and AI Search Visibility (ChatGPT, Gemini, Perplexity) packages across Basic, Advanced, and Enterprise tiers.",
+        "serviceType": "Search Engine Optimization & AI Search Visibility",
+        "url": "https://technaviatechnology.com/services/seo",
       },
       {
         "@type": "Service",
-        "@id": "https://technaviatechnology.com/#service-llm-visibility",
-        "name": "LLM Visibility (AEO / GEO)",
+        "@id": "https://technaviatechnology.com/#service-web-development",
+        "name": "Web Development",
         "provider": {
           "@id": "https://technaviatechnology.com/#organization",
         },
         "description":
-          "Entity graph optimization and structured answer architecture so ChatGPT, Gemini, and Perplexity recommend your brand when buyers search your category.",
-        "serviceType": "Generative Engine Optimization & Answer Engine Optimization",
-        "url": "https://technaviatechnology.com/services/llm-visibility",
+          "Supporting Web Development service: fast, mobile-first websites and e-commerce storefronts engineered ready to rank and convert clicks.",
+        "serviceType": "Web Engineering & Conversion Design",
+        "url": "https://technaviatechnology.com/services/web-development",
       },
       {
         "@type": "Service",
@@ -139,8 +139,8 @@ export function OrganizationJsonLd() {
           "@id": "https://technaviatechnology.com/#organization",
         },
         "description":
-          "Production n8n and API workflows that capture, qualify, and follow up with inbound leads in under 60 seconds—eliminating manual ops bottlenecks.",
-        "serviceType": "Autonomous Operations & Workflow Automation",
+          "Supporting service: B2B lead capture, qualification, and CRM automation workflows responding to inbound prospects in under 60 seconds.",
+        "serviceType": "B2B Lead Pipeline & Workflow Automation",
         "url": "https://technaviatechnology.com/services/ai-automations",
       },
     ],

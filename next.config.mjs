@@ -35,14 +35,24 @@ const nextConfig = {
         statusCode: 301,
       },
       {
+        source: "/services/llm-visibility",
+        destination: "/services/seo",
+        statusCode: 301,
+      },
+      {
+        source: "/services/web-development-seo",
+        destination: "/services/web-development",
+        statusCode: 301,
+      },
+      {
         source: "/workflows/web-dev-seo",
-        destination: "/services/web-development-seo",
-        permanent: true,
+        destination: "/services/web-development",
+        statusCode: 301,
       },
       {
         source: "/workflows/llm-visibility",
-        destination: "/services/llm-visibility",
-        permanent: true,
+        destination: "/services/seo",
+        statusCode: 301,
       },
       {
         source: "/workflows/ai-automations",

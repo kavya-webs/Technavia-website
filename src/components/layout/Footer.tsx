@@ -23,13 +23,13 @@ export function Footer() {
             {/* Left Headline & CTA */}
             <div className="lg:col-span-5 flex flex-col gap-6">
               <h2 className="text-4xl sm:text-5xl lg:text-6xl font-tight font-semibold tracking-[-0.04em] text-[#F8F8F5] leading-[0.98]">
-                Websites engineered <br />
-                <span className="text-[#D4F542]">to rank on Google & AI.</span>
+                Built to rank on Google <br />
+                <span className="text-[#D4F542]">&amp; recommended by AI.</span>
               </h2>
 
               <div>
                 <Button href="/book" variant="solid">
-                  Book a call
+                  Get a Free 5-Min Audit
                 </Button>
               </div>
             </div>
@@ -52,18 +52,18 @@ export function Footer() {
                   </li>
                   <li>
                     <Link
-                      href="/services/web-development-seo"
+                      href="/services/seo"
                       className="hover:text-[#D4F542] transition-colors"
                     >
-                      Web Dev + Technical SEO
+                      SEO &amp; AI Search Visibility
                     </Link>
                   </li>
                   <li>
                     <Link
-                      href="/services/llm-visibility"
+                      href="/services/web-development"
                       className="hover:text-[#D4F542] transition-colors"
                     >
-                      LLM Visibility (AEO/GEO)
+                      Web Development
                     </Link>
                   </li>
                   <li>
@@ -80,7 +80,7 @@ export function Footer() {
               {/* Col 2: Company */}
               <div className="flex flex-col gap-3">
                 <span className="text-[11px] font-mono font-semibold uppercase tracking-[0.16em] text-[#A8B0BC] border-b border-white/[0.08] pb-2">
-                  COMPANY
+                  COMPANY &amp; PROOF
                 </span>
                 <ul className="flex flex-col gap-2.5 text-sm font-medium text-white/80 font-sans">
                   <li>
@@ -88,7 +88,23 @@ export function Footer() {
                       href="/results"
                       className="hover:text-[#D4F542] transition-colors"
                     >
-                      Results & Live Builds
+                      Results &amp; ROI
+                    </Link>
+                  </li>
+                  <li>
+                    <Link
+                      href="/case-studies"
+                      className="hover:text-[#D4F542] transition-colors"
+                    >
+                      Case Studies
+                    </Link>
+                  </li>
+                  <li>
+                    <Link
+                      href="/portfolio"
+                      className="hover:text-[#D4F542] transition-colors"
+                    >
+                      Portfolio
                     </Link>
                   </li>
                   <li>
@@ -101,18 +117,10 @@ export function Footer() {
                   </li>
                   <li>
                     <Link
-                      href="/tools"
-                      className="hover:text-[#D4F542] transition-colors"
-                    >
-                      Tech Stack
-                    </Link>
-                  </li>
-                  <li>
-                    <Link
                       href="/blogs"
                       className="hover:text-[#D4F542] transition-colors"
                     >
-                      Blueprints & Blogs
+                      Blueprints &amp; Blogs
                     </Link>
                   </li>
                   <li>

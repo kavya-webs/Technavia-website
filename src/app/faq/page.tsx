@@ -59,8 +59,8 @@ export default function FaqPage() {
         headingTag="p"
         titleLine1="Straight answers,"
         titleLine2="before the first call."
-        subtitle="55 research-backed answers on Website Design & E-Commerce, Google SEO, AI Search Visibility (ChatGPT, Gemini, Perplexity), and B2B AI Automations."
-        backgroundImage="/images/questions/office_clean.jpg"
+        subtitle="55 plain-English answers on our Basic, Advanced & Enterprise SEO packages, AI Search Visibility (ChatGPT, Gemini, Perplexity), fast websites, and B2B lead automations."
+        backgroundImage="/images/brand/faq-about-obsidian.webp"
         wireframeNumber="55"
         statusPills={[
           { text: "55 COMMON QUESTIONS", variant: "brass" },

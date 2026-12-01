@@ -30,30 +30,30 @@ const TERMINAL_LOGS: LogEntry[] = [
   },
   {
     time: "00:07",
-    event: "Core Web Vitals edge benchmark passed",
-    workflow: "Web Dev + Technical SEO",
-    category: "TECHNICAL SEO",
-    result: "100/100 Lighthouse, 0.38s LCP across all global nodes",
-    href: "/services/web-development-seo",
-    linkLabel: "See Web Dev + SEO →",
+    event: "Google SEO & page speed health check passed",
+    workflow: "SEO & AI Search Visibility",
+    category: "GOOGLE SEO",
+    result: "Clean mobile speed & indexation live across all key pages",
+    href: "/services/seo",
+    linkLabel: "See SEO Packages →",
   },
   {
     time: "00:41",
-    event: "Brand entity cited by Perplexity AI",
-    workflow: "LLM Visibility (AEO/GEO)",
-    category: "LLM VISIBILITY",
-    result: "Knowledge graph linked, authoritative source citation verified",
-    href: "/services/llm-visibility",
-    linkLabel: "See LLM Visibility →",
+    event: "Brand recommended by ChatGPT & Perplexity",
+    workflow: "SEO & AI Search Visibility",
+    category: "AI SEARCH",
+    result: "Buyer prompt match verified with direct brand citation link",
+    href: "/services/seo",
+    linkLabel: "See SEO & AI Search →",
   },
   {
     time: "01:15",
-    event: "JSON-LD schema validated across 48 pages",
-    workflow: "Web Dev + Technical SEO",
-    category: "SEARCH SCHEMA",
-    result: "Zero rich snippet errors, instant indexation on Google & Bing",
-    href: "/services/web-development-seo",
-    linkLabel: "See Web Dev + SEO →",
+    event: "Storefront speed tuned for mobile ad clicks",
+    workflow: "Web Development",
+    category: "WEB DEVELOPMENT",
+    result: "Sub-second page load reducing mobile bounce on paid traffic",
+    href: "/services/web-development",
+    linkLabel: "See Web Development →",
   },
   {
     time: "01:48",
@@ -66,12 +66,12 @@ const TERMINAL_LOGS: LogEntry[] = [
   },
   {
     time: "02:14",
-    event: "Weekly ranking & citation digest built",
-    workflow: "LLM Visibility (AEO/GEO)",
-    category: "AEO MONITORING",
-    result: "Position #1 secured for 14 keywords, weekly report delivered",
-    href: "/services/llm-visibility",
-    linkLabel: "See LLM Visibility →",
+    event: "Weekly ranking & AI mention report delivered",
+    workflow: "SEO & AI Search Visibility",
+    category: "LIVE TRACKING",
+    result: "Position #1 secured for 14 buyer keywords, summary sent",
+    href: "/services/seo",
+    linkLabel: "See SEO Packages →",
   },
 ];
 
@@ -131,11 +131,11 @@ export function NightLog() {
 
   return (
     <section className="relative w-full bg-[#0B0D10] text-[#F8F8F5] py-24 md:py-36 px-6 md:px-8 lg:px-14 border-t border-white/[0.08] overflow-hidden">
-      {/* Background Photography: desk with lit monitors */}
+      {/* Background Visual: Custom Dark-Obsidian Signal Conduit */}
       <div className="absolute inset-0 z-0 pointer-events-none">
         <Image
-          src="/images/case-studies/tools_architecture.webp"
-          alt="A desk with three lit monitors in a dark office at night"
+          src="/images/brand/ai-automation-bus.webp"
+          alt="Dark obsidian telemetry bus with neon-lime light lines"
           fill
           sizes="100vw"
           loading="lazy"
@@ -151,14 +151,14 @@ export function NightLog() {
         <div className="lg:col-span-5 flex flex-col gap-6">
           <SectionLabel>SAMPLE AUTOMATION TELEMETRY</SectionLabel>
           <h2 className="text-3xl sm:text-5xl font-tight font-semibold tracking-[-0.04em] text-[#F8F8F5] leading-[1.05]">
-            What your growth engine runs <br />
-            <span className="text-[#D4F542]">while your team sleeps.</span>
+            What our growth system does <br />
+            <span className="text-[#D4F542]">for your rankings &amp; leads.</span>
           </h2>
           <p className="text-sm sm:text-base text-white/70 leading-relaxed font-sans">
-            Example production triggers Technavia Technology wires into client CRMs, websites, and AI monitoring pipelines:
+            See how Technavia Technology keeps you ranking #1 on Google, recommended on ChatGPT, and replying to every buyer automatically:
           </p>
-          <Button href="/services" variant="ghost" hasArrow={false} hasLamp={true}>
-            Explore Services
+          <Button href="/services/seo" variant="ghost" hasArrow={false} hasLamp={true}>
+            Explore SEO Packages
           </Button>
         </div>
 

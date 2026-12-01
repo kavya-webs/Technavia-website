@@ -95,26 +95,53 @@ export interface FaqItem {
 // -------------------------------------------------------------
 export const WORKFLOWS: WorkflowItem[] = [
   {
-    id: "web-dev-seo",
+    id: "seo",
     num: "01",
-    title: "Web Development + Technical SEO",
-    tagline: "Fast, conversion-focused websites engineered to rank from day one.",
+    title: "SEO & AI Search Visibility",
+    tagline: "Flagship service with Basic, Advanced & Enterprise packages for Google #1 & ChatGPT recommendations.",
     summary:
-      "High-performance Next.js architectures with 100/100 Core Web Vitals, semantic Schema.org hierarchy, and canonical entity graphs designed to index and rank on Google from the moment of launch.",
+      "Stop hiding on page 3 like a showroom with no signboard on the highway. We optimize your local, e-commerce, and enterprise SEO alongside clear AI entity signals so Google Search, ChatGPT, Gemini, and Perplexity recommend you first.",
     description:
-      "Slow, bloated agency sites bleed conversion and fail Google's rendering budget. Technavia Technology engineers clean TypeScript codebases with zero render-blocking bloat, achieving sub-400ms LCP times and instant search engine indexation.",
-    tools: ["Next.js", "TypeScript", "Tailwind CSS", "Schema.org", "Vercel"],
+      "Most good businesses lose ready-to-buy customers to louder competitors simply because search engines and AI tools don't recognize their authority. Technavia Technology puts you first across Google and AI assistants—offered in clear Basic, Advanced, and Enterprise packages.",
+    tools: ["Google SEO", "ChatGPT Search", "Perplexity", "Google Business", "Schema Graph"],
     timestamp: "02:14",
-    timeAction: "Core Web Vitals 100 · Schema Indexed",
-    trigger: "Production deployment & automated indexing hook",
+    timeAction: "Google & ChatGPT Visibility Active",
+    trigger: "Live search indexing & AI citation verification",
     steps: [
-      "Modular Next.js App Router build with automated server-side caching",
-      "Semantic HTML5 & deep JSON-LD Schema graph injected at build-time",
-      "Sub-400ms Largest Contentful Paint (LCP) optimized across global CDNs",
-      "Automated XML sitemaps and immediate Google Search Console ping",
+      "Audit search leaks & run 10–25 real buyer prompts in ChatGPT & Perplexity",
+      "Fix page structure, titles, speed, and local/category SEO signals",
+      "Deploy verified Organization, Service, Offer & FAQ Schema graphs",
+      "Align LinkedIn, Clutch, Crunchbase & live tracking dashboards",
     ],
-    result: "100/100 Google Lighthouse scores, indexation within 24 hours, and 3.2x higher organic crawl efficiency.",
-    img: "/images/tech/web_dev_seo.webp",
+    result: "Steady top-of-Google inquiries and growing brand recommendations across ChatGPT & Perplexity.",
+    img: "/images/brand/seo-visibility-hud.webp",
+    caseStudy: {
+      client: "COSMO SOLOR",
+      metric: "185% Inquiry Surge · < 0.6s LCP",
+      quote: "Technavia Technology's search architecture positioned our commercial solar solutions prominently across Google and generative search engines.",
+    },
+  },
+  {
+    id: "web-development",
+    num: "02",
+    title: "Web Development",
+    tagline: "Supporting service: fast, conversion-focused websites built to turn ad clicks and SEO traffic into buyers.",
+    summary:
+      "Already running ads or SEO? Don't lose half your visitors on mobile to a sluggish site. We launch clean, sub-second conversion storefronts and business sites ready to pair with our SEO packages.",
+    description:
+      "Speed and clear messaging decide whether paid ad clicks or Google visitors turn into revenue. Technavia Technology builds custom mobile-first websites in 21 days with 100% ownership and zero platform lock-in.",
+    tools: ["Next.js", "Mobile First", "Conversion UI", "E-Commerce", "100% Owned"],
+    timestamp: "02:15",
+    timeAction: "Sub-Second Speed · Conversion Live",
+    trigger: "Production launch & speed verification",
+    steps: [
+      "Conversion messaging & clean offer wireframe built around buyer clarity",
+      "Sub-second mobile pages eliminating heavy theme & plugin bloat",
+      "Interactive product/service flows tuned to paid ads and SEO visitors",
+      "Full code & domain ownership handover with editing walkthrough",
+    ],
+    result: "95+ Google mobile speed scores and stronger checkout/lead conversion rates.",
+    img: "/images/brand/web-architecture-hud.webp",
     caseStudy: {
       client: "Seravolve",
       metric: "+64% Quiz Conversion · < 1.0s LCP",
@@ -122,53 +149,26 @@ export const WORKFLOWS: WorkflowItem[] = [
     },
   },
   {
-    id: "llm-visibility",
-    num: "02",
-    title: "LLM Visibility (AEO / GEO)",
-    tagline: "Structured entity optimization so your brand is recommended by ChatGPT, Gemini & Perplexity.",
-    summary:
-      "Generative Engine Optimization (GEO) and Answer Engine Optimization (AEO) that position your company as the authoritative citation when buyers prompt AI models for vendor recommendations.",
-    description:
-      "Traditional SEO is no longer enough when B2B buyers query ChatGPT, Perplexity, and Gemini instead of clicking 10 blue links. Technavia Technology structures your knowledge graph, entity associations, and authoritative data so AI models cite your brand first.",
-    tools: ["ChatGPT", "Gemini", "Perplexity", "Claude", "Knowledge Graph"],
-    timestamp: "02:15",
-    timeAction: "Knowledge Graph Synced · AI Citations Live",
-    trigger: "Continuous LLM citation monitoring & entity sync",
-    steps: [
-      "Entity graph mapping across Wikidata, Crunchbase, and industry ontologies",
-      "Information gain content structuring designed specifically for LLM retrieval (RAG)",
-      "Digital PR and authoritative co-occurrence engineering across Tier-1 sources",
-      "Automated prompt-benchmark tracking across GPT-4o, Claude 3.5, Gemini Pro, and Perplexity",
-    ],
-    result: "From 0% to 68% share of AI model recommendations for high-intent category prompts.",
-    img: "/images/tech/llm_visibility.webp",
-    caseStudy: {
-      client: "COSMO SOLOR",
-      metric: "185% Inquiry Surge · < 0.6s LCP",
-      quote: "Technavia Technology's entity graph optimization and sub-second architecture positioned our renewable solutions prominently across Google and generative search engines.",
-    },
-  },
-  {
     id: "ai-automations",
     num: "03",
     title: "Custom AI Automations",
-    tagline: "Tailored workflows that automate lead capture, follow-ups, and operations on autopilot.",
+    tagline: "Supporting service: respond to, qualify, and book every B2B lead in under 60 seconds.",
     summary:
-      "Event-driven autonomous pipelines that qualify inbound enquiries, enrich firmographics, schedule meetings, and sync CRMs while your team sleeps.",
+      "Once your SEO and ads bring in inquiries, make sure none go cold. Event-driven pipelines qualify inbound leads, sync your CRM, and book sales calls automatically 24/7.",
     description:
-      "Eliminate administrative friction and human delay. Technavia Technology connects your web forms, CRM, email infrastructure, and AI models into hardened background workflows that run 24/7 with zero manual intervention.",
-    tools: ["Python", "LangChain", "OpenAI API", "Supabase", "n8n"],
+      "Eliminate manual copy-paste and slow inbox delays. Technavia Technology connects your website forms, ads, CRM, WhatsApp, email, and calendar on workflows you own—with zero Zapier per-task fees.",
+    tools: ["n8n", "CRM Sync", "WhatsApp", "OpenAI API", "Webhooks"],
     timestamp: "02:16",
     timeAction: "Leads Qualified · Pipeline on Autopilot",
     trigger: "New inbound enquiry or operational event trigger",
     steps: [
-      "Form submission triggers instant firmographic data enrichment (company size, revenue, tech stack)",
-      "LLM agent evaluates enquiry against ICP criteria and drafts personalized response",
-      "High-value leads automatically routed to account executive calendar with full brief attached",
-      "CRM records, Slack alerts, and automated follow-up sequences synchronized on autopilot",
+      "Form or ad inquiry triggers instant enrichment in under a second",
+      "AI scores company fit & drafts personalized outreach",
+      "Qualified prospects get instant calendar booking links in under 60s",
+      "HubSpot, Salesforce & Slack sync cleanly with zero manual entry",
     ],
-    result: "Average response time dropped from 4 hours to 42 seconds, boosting discovery call bookings by 142%.",
-    img: "/images/tech/ai_automations.webp",
+    result: "Lead response time cut from hours to 42 seconds, lifting booked calls.",
+    img: "/images/brand/ai-automation-bus.webp",
     caseStudy: {
       client: "TG media",
       metric: "+310% Pipeline Engagement · 42s Triage",
@@ -445,7 +445,7 @@ export const ARTICLES: ArticleItem[] = [
     title: "How to rank your brand in ChatGPT, Perplexity, and Gemini (AEO/GEO)",
     excerpt:
       "The definitive framework for structuring your company's entity graph and content so generative AI search engines cite you as the primary category authority.",
-    coverImage: "/images/tech/llm_visibility.webp",
+    coverImage: "/images/brand/seo-visibility-hud.webp",
     tags: ["AEO", "GEO", "Schema", "ChatGPT", "Perplexity"],
     featured: true,
     author: {
@@ -470,7 +470,7 @@ export const ARTICLES: ArticleItem[] = [
     title: "Why sub-400ms LCP is the highest-ROI technical SEO lever",
     excerpt:
       "How clean Next.js architecture and zero-render-blocking engineering directly translate into higher organic crawl frequency and top Google rankings.",
-    coverImage: "/images/tech/web_dev_seo.webp",
+    coverImage: "/images/brand/web-architecture-hud.webp",
     tags: ["Next.js", "Core Web Vitals", "LCP", "Page Speed"],
     author: {
       name: "Technavia Technology Engineering",
@@ -493,7 +493,7 @@ export const ARTICLES: ArticleItem[] = [
     title: "Automating B2B lead capture: From 4 hours to 42 seconds",
     excerpt:
       "How event-driven AI pipelines qualify inbound enquiries, enrich firmographics, and schedule meetings while the sales team sleeps.",
-    coverImage: "/images/tech/ai_automations.webp",
+    coverImage: "/images/brand/ai-automation-bus.webp",
     tags: ["AI Agents", "Webhooks", "Lead Triage", "HubSpot"],
     author: {
       name: "Technavia Technology Engineering",
@@ -515,7 +515,7 @@ export const ARTICLES: ArticleItem[] = [
     title: "Entity Graph Optimization: Structuring Schema for LLM Crawlers",
     excerpt:
       "How to build machine-readable JSON-LD entity graphs that establish your organization as the definitive authority in your niche.",
-    coverImage: "/images/tech/process_indexing.webp",
+    coverImage: "/images/brand/seo-visibility-hud.webp",
     tags: ["Entity Graphs", "Knowledge Base", "Wikidata", "JSON-LD"],
     author: {
       name: "Technavia Technology Engineering",
@@ -537,7 +537,7 @@ export const ARTICLES: ArticleItem[] = [
     title: "Next.js 15 Server Components: Eliminating Client Hydration Bloat",
     excerpt:
       "A deep dive into zero-bundle-size React Server Components and how they enable blisteringly fast rendering for enterprise B2B websites.",
-    coverImage: "/images/tech/process_build.webp",
+    coverImage: "/images/brand/web-architecture-hud.webp",
     tags: ["React Server Components", "SSR", "TypeScript", "Performance"],
     author: {
       name: "Technavia Technology Engineering",
@@ -558,7 +558,7 @@ export const ARTICLES: ArticleItem[] = [
     title: "Building Resilient AI Agents with n8n, Supabase Vector & Webhooks",
     excerpt:
       "Architectural patterns for running multi-step AI agents that never fail silently and automatically recover from external API timeouts.",
-    coverImage: "/images/tech/process_automate.webp",
+    coverImage: "/images/brand/ai-automation-bus.webp",
     tags: ["n8n", "Vector Search", "Supabase", "Autonomous Ops"],
     author: {
       name: "Technavia Technology Engineering",
@@ -595,50 +595,50 @@ export const PROCESS_STEPS: ProcessStepItem[] = [
       "We perform an in-depth audit of your web performance, semantic entity footprint, search rankings, and operational bottlenecks to build a prioritized roadmap.",
     clientRole:
       "A 60-minute discovery call; access to search console and current workflow blueprints.",
-    img: "/images/tech/process_audit.webp",
+    img: "/images/brand/process-sprint-stage.webp",
   },
   {
     step: "02",
     week: "PHASE 2",
-    title: "Build",
-    headline: "Engineering clean web architecture",
+    title: "Google & AI Search",
+    headline: "Google SEO & ChatGPT visibility setup",
     description:
-      "We engineer a lightning-fast Next.js application with zero bloat, rigorous TypeScript types, modern Tailwind styles, and sub-second Core Web Vitals.",
+      "We optimize your pages, local signals, structured schema, and clear Q&A blocks so buyers find and trust you on Google Search, ChatGPT, and Perplexity.",
     clientRole:
-      "Review interactive staging environment and sign off on core page templates.",
-    img: "/images/tech/process_build.webp",
+      "Sign-off on priority keywords, target markets, and core offers.",
+    img: "/images/brand/seo-visibility-hud.webp",
   },
   {
     step: "03",
     week: "PHASE 3",
-    title: "Index",
-    headline: "LLM visibility & structured search schema",
+    title: "Web Speed",
+    headline: "Fast conversion pages & storefront tuning",
     description:
-      "We deploy JSON-LD knowledge graphs, entity relationships, and semantic topic clusters engineered for top rankings on Google and citations in ChatGPT & Perplexity.",
+      "When needed, we upgrade slow pages or storefronts into sub-second builds that keep ad clicks and SEO traffic converting smoothly.",
     clientRole:
-      "Sign-off on brand entity claims, core services, and knowledge graph attributes.",
-    img: "/images/tech/process_indexing.webp",
+      "Review staging preview on desktop and phone.",
+    img: "/images/brand/web-architecture-hud.webp",
   },
   {
     step: "04",
     week: "PHASE 4",
     title: "Automate",
-    headline: "Connecting pipelines to autopilot",
+    headline: "Connecting lead follow-up & CRM autopilot",
     description:
-      "We wire inbound forms, instant AI lead qualification, CRM synchronization, and automated notification pipelines so growth operations run 24/7.",
+      "We wire inbound forms, instant AI qualification, CRM synchronization, and notification alerts so leads get answered in under 60 seconds.",
     clientRole:
-      "Review dummy-lead test run and automated notification alerts.",
-    img: "/images/tech/process_automate.webp",
+      "Review test-lead run and calendar booking notifications.",
+    img: "/images/brand/ai-automation-bus.webp",
   },
   {
     step: "05",
     week: "ONGOING",
     title: "Scale",
-    headline: "Autonomous growth & rank monitoring",
+    headline: "Live ranking & AI recommendation monitoring",
     description:
-      "Continuous monitoring of organic keyword rankings, LLM answer engine visibility, and automated workflow uptime with executive monthly reporting.",
+      "Plain-English reporting on Google keyword gains, ChatGPT/Perplexity prompt mentions, and lead conversion health.",
     clientRole:
-      "Read a 60-second summary while drinking your coffee.",
-    img: "/images/tech/process_scale.webp",
+      "Read a 60-second progress summary while drinking your coffee.",
+    img: "/images/brand/hero-seo-ai.webp",
   },
 ];

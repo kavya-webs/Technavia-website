@@ -8,10 +8,10 @@ import { Button } from "../ui/Button";
 import { ARTICLES } from "@/lib/data";
 
 const ARTICLE_COVERS = [
-  "/images/case-studies/insights_1.webp",
-  "/images/case-studies/insights_2.webp",
-  "/images/case-studies/insights_3.webp",
-  "/images/case-studies/insights_4.webp",
+  "/images/brand/seo-visibility-hud.webp",
+  "/images/brand/web-architecture-hud.webp",
+  "/images/brand/ai-automation-bus.webp",
+  "/images/brand/process-sprint-stage.webp",
 ];
 
 export function InsightsGrid() {

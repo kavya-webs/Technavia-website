@@ -58,24 +58,32 @@ const RESULT_SERVICE_MAP: Record<
 > = {
   seravolve: [
     {
-      label: "Explore Web Development + Technical SEO →",
-      href: "/services/web-development-seo",
+      label: "Explore Web Development →",
+      href: "/services/web-development",
+    },
+    {
+      label: "Explore SEO & AI Search Packages →",
+      href: "/services/seo",
     },
   ],
   "cosmo-solor": [
     {
-      label: "Explore Web Development + Technical SEO →",
-      href: "/services/web-development-seo",
+      label: "Explore SEO & AI Search Visibility →",
+      href: "/services/seo",
+    },
+    {
+      label: "Explore Web Development →",
+      href: "/services/web-development",
     },
   ],
   "tg-media": [
     {
-      label: "Explore Web Development + Technical SEO →",
-      href: "/services/web-development-seo",
-    },
-    {
       label: "Explore Custom AI Automations →",
       href: "/services/ai-automations",
+    },
+    {
+      label: "Explore Web Development →",
+      href: "/services/web-development",
     },
   ],
 };

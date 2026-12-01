@@ -29,8 +29,8 @@ export function FaqSection({ showHeader = true }: FaqSectionProps = {}) {
           <div className="relative w-full aspect-[4/5] max-h-[620px] rounded-[32px] overflow-hidden border border-white/[0.12] bg-[#12151B] shadow-[0_24px_50px_rgba(0,0,0,0.8)]">
             {/* Dark Studio Visual with Deep Vignette */}
             <img
-              src="/images/questions/office_clean.jpg"
-              alt="Technavia Technology engineering systems"
+              src="/images/brand/faq-about-obsidian.webp"
+              alt="Technavia Technology dark architectural studio"
               className="w-full h-full object-cover select-none pointer-events-none opacity-60"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#0B0D10] via-black/40 to-transparent pointer-events-none" />

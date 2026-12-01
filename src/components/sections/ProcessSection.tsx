@@ -26,51 +26,51 @@ const STEPS: ProcessStep[] = [
       "We dissect your current site, competitors, search gaps, and AI visibility—then lock in your conversion architecture and wireframes.",
     clientRole:
       "A 60-minute discovery call; access to search console and current workflow blueprints.",
-    img: "/images/tech/process_audit.webp",
+    img: "/images/brand/process-sprint-stage.webp",
   },
   {
     step: "02",
     week: "DAYS 3–5",
-    title: "5-Day Website Launch",
-    headline: "Lightning-Fast Website Build",
+    title: "Google SEO & Schema",
+    headline: "Google & Local Search Foundation",
     description:
-      "We build your custom dark/brand-matched frontend in Next.js with zero bloat, clean heading hierarchy, and conversion copy—launched live by Day 5.",
+      "We fix page speed, titles, local signals, and structured data so search engines index your key pages cleanly and stop skipping your offer.",
     clientRole:
-      "Review interactive staging environment and sign off on core page templates.",
-    img: "/images/tech/process_build.webp",
+      "Quick sign-off on priority keywords, target cities, and offer pages.",
+    img: "/images/brand/seo-visibility-hud.webp",
   },
   {
     step: "03",
     week: "DAYS 6–11",
-    title: "SEO & Schema Indexing",
-    headline: "Deep Schema & Semantic SEO",
+    title: "AI Search Visibility",
+    headline: "ChatGPT, Gemini & Perplexity Setup",
     description:
-      "We deploy structured JSON-LD schema, XML sitemaps, internal linking hubs, and AEO answer blocks built for rapid Google indexation.",
+      "We structure your brand facts, FAQs, and off-site signals so ChatGPT and Perplexity recommend your company when buyers ask for help.",
     clientRole:
-      "Sign-off on brand entity claims, core services, and knowledge graph attributes.",
-    img: "/images/tech/process_indexing.webp",
+      "Review real buyer prompt test results and comparison statements.",
+    img: "/images/brand/seo-visibility-hud.webp",
   },
   {
     step: "04",
     week: "DAYS 12–16",
-    title: "LLM Visibility",
-    headline: "AI Citation Graph & AEO Setup",
+    title: "Conversion & Speed",
+    headline: "Fast Pages & Lead Capture Tuning",
     description:
-      "We engineer knowledge graphs, entity associations, and authoritative citation sources so ChatGPT, Gemini, and Perplexity recommend your brand.",
+      "Need faster landing pages or custom storefront upgrades to convert the traffic? We tune layout, copy, and mobile speed so clicks turn into inquiries.",
     clientRole:
-      "Review AI prompt test benchmarks and citation footprint reports.",
-    img: "/images/tech/process_indexing.webp",
+      "Review updated staging preview on desktop and phone.",
+    img: "/images/brand/web-architecture-hud.webp",
   },
   {
     step: "05",
     week: "DAYS 17–21",
-    title: "Automations & QA",
-    headline: "Lead Automations, QA & Handover",
+    title: "Automation & Launch",
+    headline: "CRM Automation, QA & Handover",
     description:
-      "We connect sub-60s lead automations, stress-test Core Web Vitals, verify rankings, ship to your domain, and hand over 100% of the code.",
+      "We wire instant lead alerts & CRM automations, verify live rankings & speed scores, and hand over 100% ownership with clear plain-English tracking.",
     clientRole:
-      "Domain DNS verification and complete repository handover.",
-    img: "/images/tech/process_scale.webp",
+      "15-minute live walkthrough of your new search & lead dashboard.",
+    img: "/images/brand/ai-automation-bus.webp",
   },
 ];
 

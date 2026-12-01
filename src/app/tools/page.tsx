@@ -57,7 +57,7 @@ export default function ToolsPage() {
         subtitle="We engineer fast Next.js frontends connected to semantic search schemas, LLM reasoning engines, and autonomous workflow buses."
         primaryCta={{ label: "Book a stack audit", href: "/book" }}
         secondaryCta={{ label: "How we connect them", href: "/process" }}
-        backgroundImage="/images/tech/ai_automations.webp"
+        backgroundImage="/images/brand/ai-automation-bus.webp"
         wireframeNumber="60"
         statusPills={[
           { text: "PRODUCTION STACK", variant: "brass" },

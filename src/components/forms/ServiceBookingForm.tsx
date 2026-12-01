@@ -1,80 +1,99 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowRight, ArrowLeft, CheckCircle2, Loader2, AlertCircle } from "lucide-react";
 
-export type ServicePageType = "web-development-seo" | "llm-visibility" | "ai-automations";
+export type ServicePageType = "seo" | "web-development" | "ai-automations";
 
 interface ServiceBookingFormProps {
   serviceType: ServicePageType;
+  preselectedOption?: string;
 }
 
 const SERVICE_CONFIGS = {
-  "web-development-seo": {
-    serviceName: "Web Development + Technical SEO",
+  seo: {
+    serviceName: "SEO & AI Search Visibility",
+    headline: "Get a Free Check of Your Google Rankings & What ChatGPT Says About You",
+    subhead:
+      "Pick your package fit below and tell us how to reach you. We'll run real searches on Google, ChatGPT & Perplexity and walk through your custom game plan live.",
+    group1Label: "Select SEO Package:",
+    group1Options: ["Basic SEO", "Advanced SEO", "Enterprise SEO", "Not Sure Yet"],
+    group2Label: "What's your biggest priority right now?",
+    group2Options: [
+      "Rank #1 on Google Maps & Local",
+      "Get Recommended on ChatGPT & Perplexity",
+      "Outrank Bigger Competitors",
+      "Grow E-Commerce / Organic Sales",
+    ],
+    nameLabel: "Your Name",
+    emailLabel: "WhatsApp / Phone or Email",
+    websiteLabel: "Website URL (Optional)",
+    websitePlaceholder: "https://yourcompany.com (optional)",
+    competitorLabel: "Top Competitor Name or URL (Optional)",
+    competitorPlaceholder: "e.g. competitor.com",
+    hasCompetitorField: true,
+    submitLabel: "Book My Free 20-Min SEO Audit →",
+    trustLine: "Zero obligation · Plain-English breakdown · Real live search proof",
+  },
+  "web-development": {
+    serviceName: "Web Development",
     headline: "Get a Free 5-Minute Review of Your Store or Website",
-    subhead: "Tell us a little about your business. We'll walk you through exactly what to fix to get more sales and Google traffic on a free 20-minute call.",
+    subhead:
+      "Tell us a little about your business. We'll show you what is slowing down your sales or ad clicks and how a fast custom build fixes it.",
     group1Label: "What best describes your site today?",
     group1Options: ["Shopify / E-Commerce Store", "WordPress / Wix / Framer", "Custom Website", "Don't Have One Yet"],
     group2Label: "What's your #1 goal right now?",
-    group2Options: ["Get More Sales / Leads", "Show Up Higher on Google", "Fix Slow Mobile Speed", "Fresh Modern Redesign"],
+    group2Options: ["Turn More Ad Clicks Into Sales", "Fix Slow Mobile Speed", "Fresh Modern Redesign", "Ready to Pair With SEO"],
     nameLabel: "Your Name",
-    emailLabel: "Email Address",
+    emailLabel: "WhatsApp / Phone or Email",
     websiteLabel: "Website URL (Optional)",
     websitePlaceholder: "https://yourcompany.com (optional)",
+    competitorLabel: "",
+    competitorPlaceholder: "",
     hasCompetitorField: false,
     submitLabel: "Book My Free 20-Min Website Call →",
     trustLine: "No tech jargon · No hard sales pitch · Free custom game plan",
   },
-  "llm-visibility": {
-    serviceName: "LLM Visibility",
-    headline: "Get a Free Check of What ChatGPT Says About Your Business",
-    subhead: "We'll run real customer questions in your industry on ChatGPT & Perplexity and show you the results live on a 20-minute call.",
-    group1Label: "Where do you want to show up?",
-    group1Options: ["ChatGPT", "Google AI & Gemini", "Perplexity", "All AI Search Tools"],
-    group2Label: "Have you tested your brand on AI yet?",
-    group2Options: ["Yes — We Don't Show Up", "Competitors Show Up Instead", "Haven't Checked Yet"],
-    nameLabel: "Your Name",
-    emailLabel: "Email Address",
-    websiteLabel: "Website URL (Optional)",
-    websitePlaceholder: "https://yourcompany.com (optional)",
-    competitorLabel: "Main Competitor Name (Optional)",
-    competitorPlaceholder: "e.g. Acme Corp or competitor.com",
-    hasCompetitorField: true,
-    submitLabel: "Get My Free AI Visibility Check →",
-    trustLine: "Zero obligation · 20-minute live screen-share · Real prompt data",
-  },
   "ai-automations": {
     serviceName: "Custom AI Automations",
     headline: "Get Your Custom 20-Min B2B Automation Blueprint",
-    subhead: "Show us where manual tasks are slowing your team down—we'll map the exact automated workflow live on a screen share.",
+    subhead:
+      "Once your SEO and ads bring in inquiries, make sure none go cold. Show us where manual follow-up is slowing you down—we'll map the workflow live.",
     group1Label: "First Workflow to Automate:",
-    group1Options: ["Instant Lead Follow-Up", "CRM Sync & Data Entry", "AI Lead Qualification", "Client Onboarding & Reporting"],
+    group1Options: ["Instant Lead Follow-Up (< 60s)", "CRM Sync & Data Entry", "AI Lead Qualification", "Client Onboarding & Reporting"],
     group2Label: "Current CRM / Tools:",
     group2Options: ["HubSpot", "Salesforce / GoHighLevel", "Google Sheets / Notion", "Other / None Yet"],
     nameLabel: "Full Name",
-    emailLabel: "Work Email",
+    emailLabel: "WhatsApp / Phone or Email",
     websiteLabel: "Website URL (Optional)",
     websitePlaceholder: "https://company.com (optional)",
+    competitorLabel: "",
+    competitorPlaceholder: "",
     hasCompetitorField: false,
     submitLabel: "Book My 20-Min Automation Call →",
     trustLine: "No sales pitch · Live workflow mapping · 100% custom blueprint",
   },
 } as const;
 
-export function ServiceBookingForm({ serviceType }: ServiceBookingFormProps) {
+export function ServiceBookingForm({ serviceType, preselectedOption }: ServiceBookingFormProps) {
   const config = SERVICE_CONFIGS[serviceType];
 
   const [step, setStep] = useState<1 | 2>(1);
 
   // Diagnostic pills
-  const [pill1, setPill1] = useState<string>(config.group1Options[0]);
+  const [pill1, setPill1] = useState<string>(preselectedOption || config.group1Options[0]);
   const [pill2, setPill2] = useState<string>(config.group2Options[0]);
+
+  useEffect(() => {
+    if (preselectedOption) {
+      setPill1(preselectedOption);
+    }
+  }, [preselectedOption]);
 
   // Contact capture inputs
   const [fullName, setFullName] = useState("");
-  const [email, setEmail] = useState("");
+  const [contact, setContact] = useState("");
   const [websiteUrl, setWebsiteUrl] = useState("");
   const [competitorUrl, setCompetitorUrl] = useState("");
 
@@ -100,31 +119,35 @@ export function ServiceBookingForm({ serviceType }: ServiceBookingFormProps) {
       return;
     }
 
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!email.trim() || !emailRegex.test(email.trim())) {
-      setErrorMessage("Please enter a valid work email address.");
+    const cleanContact = contact.trim();
+    const isEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(cleanContact);
+    const digits = cleanContact.replace(/\D/g, "");
+    const isPhone = !isEmail && digits.length >= 7 && digits.length <= 16 && /^[+\d\s\-().]+$/.test(cleanContact);
+
+    if (!cleanContact || (!isEmail && !isPhone)) {
+      setErrorMessage("Please enter a valid work email or WhatsApp / phone number.");
       return;
     }
 
     setIsSubmitting(true);
 
     try {
-      const payload: Record<string, any> = {
+      const payload: Record<string, unknown> = {
         fullName: fullName.trim(),
-        email: email.trim(),
+        contact: cleanContact,
         websiteUrl: websiteUrl.trim(),
-        services: [config.serviceName],
+        services: [`${config.serviceName} (${pill1})`],
         sourcePage: `/services/${serviceType}`,
         website_hp: websiteHp,
       };
 
-      if (serviceType === "web-development-seo") {
-        payload.platform = pill1;
-        payload.biggestLeak = pill2;
-      } else if (serviceType === "llm-visibility") {
+      if (serviceType === "seo") {
         payload.aiGoal = pill1;
         payload.aiPresence = pill2;
         if (competitorUrl.trim()) payload.competitorUrl = competitorUrl.trim();
+      } else if (serviceType === "web-development") {
+        payload.platform = pill1;
+        payload.biggestLeak = pill2;
       } else if (serviceType === "ai-automations") {
         payload.firstBottleneck = pill1;
         payload.crmStack = pill2;
@@ -143,8 +166,9 @@ export function ServiceBookingForm({ serviceType }: ServiceBookingFormProps) {
       }
 
       setIsSuccess(true);
-    } catch (err: any) {
-      setErrorMessage(err.message || "An unexpected error occurred. Please try again.");
+    } catch (err: unknown) {
+      const msg = err instanceof Error ? err.message : "An unexpected error occurred. Please try again.";
+      setErrorMessage(msg);
     } finally {
       setIsSubmitting(false);
     }
@@ -154,7 +178,7 @@ export function ServiceBookingForm({ serviceType }: ServiceBookingFormProps) {
     setIsSuccess(false);
     setStep(1);
     setFullName("");
-    setEmail("");
+    setContact("");
     setWebsiteUrl("");
     setCompetitorUrl("");
     setErrorMessage(null);
@@ -182,8 +206,13 @@ export function ServiceBookingForm({ serviceType }: ServiceBookingFormProps) {
               Audit Reserved Successfully
             </h3>
             <p className="text-xs sm:text-sm text-white/70 max-w-md mx-auto leading-relaxed">
-              Thank you, <span className="text-white font-medium">{fullName}</span>. A senior engineer will review{" "}
-              <span className="text-[#D4F542] font-mono">{websiteUrl}</span> and dispatch your custom {config.serviceName} diagnostic blueprint within 24 hours.
+              Thank you, <span className="text-white font-medium">{fullName}</span>. Our team will review{" "}
+              {websiteUrl ? (
+                <span className="text-[#D4F542] font-mono">{websiteUrl}</span>
+              ) : (
+                "your business details"
+              )}{" "}
+              and send your custom {pill1} audit within 24 hours.
             </p>
           </div>
 
@@ -217,7 +246,7 @@ export function ServiceBookingForm({ serviceType }: ServiceBookingFormProps) {
               <div className="flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-[#D4F542] shadow-[0_0_8px_#D4F542]" />
                 <span className="text-[11px] font-mono tracking-wider uppercase text-[#D4F542] font-semibold">
-                  {step === 1 ? "Step 01 / 02 · Diagnostics" : "Step 02 / 02 · Direct Delivery"}
+                  {step === 1 ? "Step 01 / 02 · Quick Match" : "Step 02 / 02 · Direct Delivery"}
                 </span>
               </div>
               {step === 2 && (
@@ -227,7 +256,7 @@ export function ServiceBookingForm({ serviceType }: ServiceBookingFormProps) {
                   className="text-[11px] font-mono text-white/50 hover:text-[#D4F542] flex items-center gap-1 cursor-pointer transition-colors"
                 >
                   <ArrowLeft className="w-3 h-3" />
-                  <span>Adjust diagnostics</span>
+                  <span>Adjust selection</span>
                 </button>
               )}
             </div>
@@ -251,12 +280,12 @@ export function ServiceBookingForm({ serviceType }: ServiceBookingFormProps) {
                 transition={{ duration: 0.2 }}
                 className="flex flex-col gap-5"
               >
-                {/* Diagnostic Group 1 */}
+                {/* Pill Group 1 */}
                 <div className="flex flex-col gap-2.5">
-                  <span className="text-xs font-mono uppercase tracking-wider text-white/70">
+                  <label className="text-[11px] font-mono uppercase tracking-wider text-white/70 font-semibold">
                     {config.group1Label}
-                  </span>
-                  <div className="grid grid-cols-2 gap-2">
+                  </label>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                     {config.group1Options.map((opt) => {
                       const isSelected = pill1 === opt;
                       return (
@@ -264,16 +293,16 @@ export function ServiceBookingForm({ serviceType }: ServiceBookingFormProps) {
                           key={opt}
                           type="button"
                           onClick={() => setPill1(opt)}
-                          className={`p-3 rounded-xl text-left text-xs font-mono transition-all flex items-center justify-between border cursor-pointer ${
+                          className={`px-3.5 py-2.5 rounded-xl text-left text-xs font-mono transition-all flex items-center justify-between border cursor-pointer ${
                             isSelected
-                              ? "bg-[#D4F542] text-black font-semibold border-[#D4F542] shadow-[0_0_14px_rgba(212,245,66,0.25)]"
-                              : "bg-white/[0.04] text-white/80 border-white/[0.08] hover:bg-white/[0.08] hover:border-white/[0.18]"
+                              ? "bg-[#D4F542] text-black font-semibold border-[#D4F542] shadow-[0_0_16px_rgba(212,245,66,0.25)]"
+                              : "bg-white/[0.04] text-white/80 border-white/[0.08] hover:bg-white/[0.08] hover:border-white/[0.2]"
                           }`}
                         >
-                          <span className="truncate pr-1">{opt}</span>
+                          <span>{opt}</span>
                           <span
-                            className={`w-3 h-3 rounded-full border shrink-0 flex items-center justify-center ${
-                              isSelected ? "border-black bg-black" : "border-white/30"
+                            className={`w-3.5 h-3.5 rounded-full border flex items-center justify-center shrink-0 ml-2 ${
+                              isSelected ? "border-black bg-black text-[#D4F542]" : "border-white/30"
                             }`}
                           >
                             {isSelected && <span className="w-1.5 h-1.5 rounded-full bg-[#D4F542]" />}
@@ -284,12 +313,12 @@ export function ServiceBookingForm({ serviceType }: ServiceBookingFormProps) {
                   </div>
                 </div>
 
-                {/* Diagnostic Group 2 */}
+                {/* Pill Group 2 */}
                 <div className="flex flex-col gap-2.5">
-                  <span className="text-xs font-mono uppercase tracking-wider text-white/70">
+                  <label className="text-[11px] font-mono uppercase tracking-wider text-white/70 font-semibold">
                     {config.group2Label}
-                  </span>
-                  <div className="grid grid-cols-2 gap-2">
+                  </label>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                     {config.group2Options.map((opt) => {
                       const isSelected = pill2 === opt;
                       return (
@@ -297,16 +326,16 @@ export function ServiceBookingForm({ serviceType }: ServiceBookingFormProps) {
                           key={opt}
                           type="button"
                           onClick={() => setPill2(opt)}
-                          className={`p-3 rounded-xl text-left text-xs font-mono transition-all flex items-center justify-between border cursor-pointer ${
+                          className={`px-3.5 py-2.5 rounded-xl text-left text-xs font-mono transition-all flex items-center justify-between border cursor-pointer ${
                             isSelected
-                              ? "bg-[#D4F542] text-black font-semibold border-[#D4F542] shadow-[0_0_14px_rgba(212,245,66,0.25)]"
-                              : "bg-white/[0.04] text-white/80 border-white/[0.08] hover:bg-white/[0.08] hover:border-white/[0.18]"
+                              ? "bg-[#D4F542] text-black font-semibold border-[#D4F542] shadow-[0_0_16px_rgba(212,245,66,0.25)]"
+                              : "bg-white/[0.04] text-white/80 border-white/[0.08] hover:bg-white/[0.08] hover:border-white/[0.2]"
                           }`}
                         >
-                          <span className="truncate pr-1">{opt}</span>
+                          <span>{opt}</span>
                           <span
-                            className={`w-3 h-3 rounded-full border shrink-0 flex items-center justify-center ${
-                              isSelected ? "border-black bg-black" : "border-white/30"
+                            className={`w-3.5 h-3.5 rounded-full border flex items-center justify-center shrink-0 ml-2 ${
+                              isSelected ? "border-black bg-black text-[#D4F542]" : "border-white/30"
                             }`}
                           >
                             {isSelected && <span className="w-1.5 h-1.5 rounded-full bg-[#D4F542]" />}
@@ -317,40 +346,38 @@ export function ServiceBookingForm({ serviceType }: ServiceBookingFormProps) {
                   </div>
                 </div>
 
+                {/* Next Button */}
                 <div className="pt-2">
                   <button
                     type="button"
                     onClick={handleNext}
-                    className="w-full h-12 rounded-xl bg-[#D4F542] hover:bg-[#D4F542]/90 text-black font-mono font-semibold text-xs tracking-wider uppercase flex items-center justify-center gap-2 transition-transform active:scale-[0.99] cursor-pointer shadow-[0_0_20px_rgba(212,245,66,0.3)]"
+                    className="w-full h-12 rounded-xl bg-[#D4F542] hover:bg-[#D4F542]/90 text-black font-mono font-semibold text-xs tracking-wider uppercase flex items-center justify-center gap-2 transition-transform active:scale-[0.99] cursor-pointer shadow-[0_0_24px_rgba(212,245,66,0.3)]"
                   >
-                    <span>Next: Deliver My 20-Min Audit</span>
+                    <span>Next Step: Where to Send Your Audit</span>
                     <ArrowRight className="w-4 h-4" />
                   </button>
                 </div>
               </motion.div>
             ) : (
-              /* STEP 2: Minimal Contact Capture */
+              /* STEP 2: High-Speed Contact Capture */
               <motion.div
-                key="step-2-contact"
+                key="step-2-capture"
                 initial={{ opacity: 0, x: 15 }}
                 animate={{ opacity: 1, x: 0 }}
                 exit={{ opacity: 0, x: 15 }}
                 transition={{ duration: 0.2 }}
                 className="flex flex-col gap-4"
               >
-                <div className="p-3 rounded-xl bg-white/[0.03] border border-white/[0.08] flex items-center justify-between text-xs font-mono text-white/60">
-                  <span className="truncate">Selected: <span className="text-[#D4F542]">{pill1}</span> · <span className="text-[#D4F542]">{pill2}</span></span>
-                  <button
-                    type="button"
-                    onClick={() => setStep(1)}
-                    className="text-[#A8B0BC] hover:text-white underline text-[11px] ml-2 shrink-0 cursor-pointer"
-                  >
-                    Edit
-                  </button>
+                {/* Selected Summary Pill */}
+                <div className="px-3.5 py-2 rounded-lg bg-white/[0.04] border border-white/[0.08] text-[11px] font-mono text-white/70 flex flex-wrap items-center gap-2">
+                  <span className="text-[#D4F542]">✓ Selection:</span>
+                  <span>{pill1}</span>
+                  <span className="text-white/30">·</span>
+                  <span>{pill2}</span>
                 </div>
 
-                {/* 2-Column Grid for Name + Email */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                {/* Name + Contact Grid */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                   <div className="flex flex-col gap-1.5">
                     <label className="text-[11px] font-mono uppercase tracking-wider text-white/70">
                       {config.nameLabel} <span className="text-[#D4F542]">*</span>
@@ -361,7 +388,7 @@ export function ServiceBookingForm({ serviceType }: ServiceBookingFormProps) {
                       placeholder="Alex Mercer"
                       value={fullName}
                       onChange={(e) => setFullName(e.target.value)}
-                      className="w-full h-10 px-3.5 rounded-xl bg-white/[0.05] border border-white/[0.12] focus:border-[#D4F542] focus:bg-white/[0.08] text-white text-xs font-mono outline-none transition-all placeholder:text-white/30"
+                      className="w-full h-11 px-3.5 rounded-xl bg-white/[0.05] border border-white/[0.12] focus:border-[#D4F542] focus:bg-white/[0.08] text-white text-xs font-mono outline-none transition-all placeholder:text-white/30"
                     />
                   </div>
 
@@ -370,88 +397,77 @@ export function ServiceBookingForm({ serviceType }: ServiceBookingFormProps) {
                       {config.emailLabel} <span className="text-[#D4F542]">*</span>
                     </label>
                     <input
-                      type="email"
+                      type="text"
                       required
-                      placeholder="alex@company.com"
-                      value={email}
-                      onChange={(e) => setEmail(e.target.value)}
-                      className="w-full h-10 px-3.5 rounded-xl bg-white/[0.05] border border-white/[0.12] focus:border-[#D4F542] focus:bg-white/[0.08] text-white text-xs font-mono outline-none transition-all placeholder:text-white/30"
+                      placeholder="alex@company.com or +91..."
+                      value={contact}
+                      onChange={(e) => setContact(e.target.value)}
+                      className="w-full h-11 px-3.5 rounded-xl bg-white/[0.05] border border-white/[0.12] focus:border-[#D4F542] focus:bg-white/[0.08] text-white text-xs font-mono outline-none transition-all placeholder:text-white/30"
                     />
                   </div>
                 </div>
 
-                {/* Website URL + Optional Competitor */}
-                {("hasCompetitorField" in config && config.hasCompetitorField) ? (
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                    <div className="flex flex-col gap-1.5">
-                      <label className="text-[11px] font-mono uppercase tracking-wider text-white/70">
-                        {config.websiteLabel}
-                      </label>
-                      <input
-                        type="text"
-                        placeholder={config.websitePlaceholder}
-                        value={websiteUrl}
-                        onChange={(e) => setWebsiteUrl(e.target.value)}
-                        className="w-full h-10 px-3.5 rounded-xl bg-white/[0.05] border border-white/[0.12] focus:border-[#D4F542] focus:bg-white/[0.08] text-white text-xs font-mono outline-none transition-all placeholder:text-white/30"
-                      />
-                    </div>
+                {/* Website URL (Optional) */}
+                <div className="flex flex-col gap-1.5">
+                  <label className="text-[11px] font-mono uppercase tracking-wider text-white/70">
+                    {config.websiteLabel}
+                  </label>
+                  <input
+                    type="text"
+                    placeholder={config.websitePlaceholder}
+                    value={websiteUrl}
+                    onChange={(e) => setWebsiteUrl(e.target.value)}
+                    className="w-full h-11 px-3.5 rounded-xl bg-white/[0.05] border border-white/[0.12] focus:border-[#D4F542] focus:bg-white/[0.08] text-white text-xs font-mono outline-none transition-all placeholder:text-white/30"
+                  />
+                </div>
 
-                    <div className="flex flex-col gap-1.5">
-                      <label className="text-[11px] font-mono uppercase tracking-wider text-white/70">
-                        {("competitorLabel" in config ? (config as any).competitorLabel : "Main Competitor Name (Optional)")}
-                      </label>
-                      <input
-                        type="text"
-                        placeholder={("competitorPlaceholder" in config ? (config as any).competitorPlaceholder : "e.g. Acme Corp or competitor.com")}
-                        value={competitorUrl}
-                        onChange={(e) => setCompetitorUrl(e.target.value)}
-                        className="w-full h-10 px-3.5 rounded-xl bg-white/[0.05] border border-white/[0.12] focus:border-[#D4F542] focus:bg-white/[0.08] text-white text-xs font-mono outline-none transition-all placeholder:text-white/30"
-                      />
-                    </div>
-                  </div>
-                ) : (
+                {/* Optional Competitor URL for SEO / AI */}
+                {config.hasCompetitorField && (
                   <div className="flex flex-col gap-1.5">
                     <label className="text-[11px] font-mono uppercase tracking-wider text-white/70">
-                      {config.websiteLabel}
+                      {config.competitorLabel}
                     </label>
                     <input
                       type="text"
-                      placeholder={config.websitePlaceholder}
-                      value={websiteUrl}
-                      onChange={(e) => setWebsiteUrl(e.target.value)}
-                      className="w-full h-10 px-3.5 rounded-xl bg-white/[0.05] border border-white/[0.12] focus:border-[#D4F542] focus:bg-white/[0.08] text-white text-xs font-mono outline-none transition-all placeholder:text-white/30"
+                      placeholder={config.competitorPlaceholder}
+                      value={competitorUrl}
+                      onChange={(e) => setCompetitorUrl(e.target.value)}
+                      className="w-full h-11 px-3.5 rounded-xl bg-white/[0.05] border border-white/[0.12] focus:border-[#D4F542] focus:bg-white/[0.08] text-white text-xs font-mono outline-none transition-all placeholder:text-white/30"
                     />
                   </div>
                 )}
 
+                {/* Error Message */}
                 {errorMessage && (
-                  <div className="p-3 rounded-xl bg-red-500/10 border border-red-500/30 flex items-center gap-2 text-red-400 text-xs font-mono">
+                  <motion.div
+                    initial={{ opacity: 0, y: -6 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    className="p-3 rounded-xl bg-red-500/10 border border-red-500/30 flex items-center gap-2 text-red-400 text-xs font-mono"
+                  >
                     <AlertCircle className="w-4 h-4 shrink-0" />
                     <span>{errorMessage}</span>
-                  </div>
+                  </motion.div>
                 )}
 
+                {/* Submit Action */}
                 <div className="pt-2 flex flex-col gap-2.5">
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full h-12 rounded-xl bg-[#D4F542] hover:bg-[#D4F542]/90 disabled:opacity-60 text-black font-mono font-semibold text-xs tracking-wider uppercase flex items-center justify-center gap-2 transition-transform active:scale-[0.99] cursor-pointer shadow-[0_0_20px_rgba(212,245,66,0.3)]"
+                    className="w-full h-12 rounded-xl bg-[#D4F542] hover:bg-[#D4F542]/90 disabled:opacity-60 text-black font-mono font-semibold text-xs tracking-wider uppercase flex items-center justify-center gap-2 transition-transform active:scale-[0.99] cursor-pointer shadow-[0_0_24px_rgba(212,245,66,0.3)]"
                   >
                     {isSubmitting ? (
                       <>
                         <Loader2 className="w-4 h-4 animate-spin" />
-                        <span>Sending details...</span>
+                        <span>Reserving Your Free Audit...</span>
                       </>
                     ) : (
-                      <>
-                        <span>{config.submitLabel}</span>
-                        <ArrowRight className="w-4 h-4" />
-                      </>
+                      <span>{config.submitLabel}</span>
                     )}
                   </button>
 
                   <div className="text-[11px] font-mono text-white/50 text-center tracking-tight">
-                    {("trustLine" in config ? (config as any).trustLine : "No pitch deck · Live screen-share audit · Zero obligation")}
+                    {config.trustLine}
                   </div>
                 </div>
               </motion.div>

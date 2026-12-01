@@ -3,9 +3,12 @@ import { Metadata } from "next";
 import { ArrowRight, CheckCircle2, XCircle, ShieldCheck } from "lucide-react";
 import { ServiceJsonLd, FaqJsonLd, BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { AutomationsHeroMockup } from "@/components/mockups/AutomationsHeroMockup";
+import { TopAuditMicroForm } from "@/components/forms/TopAuditMicroForm";
 import { ServiceBookingForm } from "@/components/forms/ServiceBookingForm";
 import { ServiceRelatedStrip } from "@/components/sections/ServiceRelatedStrip";
 import { AdHeaderBar } from "@/components/ui/AdHeaderBar";
+import Link from "next/link";
+import { Sparkles } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Custom AI Automations & Lead Routing Systems",
@@ -198,13 +201,13 @@ export default function AiAutomationsPage() {
         {/* Glow backdrop */}
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-[#D4F542]/[0.03] rounded-full blur-[140px] pointer-events-none" />
 
-        <div className="max-w-[1280px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+        <div className="max-w-[1280px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Left Column: Headline & CTA */}
           <div className="lg:col-span-7 flex flex-col gap-6">
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.1] w-fit">
               <span className="w-2 h-2 rounded-full bg-[#D4F542] shadow-[0_0_8px_#D4F542]" />
-              <span className="text-[11px] font-mono uppercase tracking-[0.16em] text-white/80">
-                FOR B2B TEAMS LOSING PIPELINE TO SLOW FOLLOW-UP &amp; MANUAL OPS
+              <span className="text-[11px] font-mono uppercase tracking-[0.14em] text-white/85">
+                SUPPORTING SERVICE · FOR B2B TEAMS LOSING LEADS TO SLOW FOLLOW-UP
               </span>
             </div>
 
@@ -213,8 +216,8 @@ export default function AiAutomationsPage() {
               <span className="text-[#D4F542]">under 60 seconds</span>—24/7.
             </h1>
 
-            <p className="text-sm sm:text-base text-white/70 leading-relaxed font-sans max-w-2xl">
-              When a warm prospect waits hours for a reply, your close rate drops fast. We build custom AI automation systems that connect your website, paid ads, CRM, and calendar—saving your team 15–30 hours a week without recurring per-task Zapier fees.
+            <p className="text-sm sm:text-base text-white/75 leading-relaxed font-sans max-w-2xl">
+              Once your SEO and ads bring in inquiries, our AI automations respond, qualify, and book every B2B lead in under 60 seconds—connecting your forms, CRM, and calendar while saving 15–30 team hours a week with zero recurring Zapier per-task fees.
             </p>
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
@@ -222,7 +225,7 @@ export default function AiAutomationsPage() {
                 href="#service-book"
                 className="h-12 sm:h-14 px-8 rounded-xl bg-[#D4F542] hover:bg-[#D4F542]/90 text-black font-mono font-semibold text-xs tracking-wider uppercase flex items-center justify-center gap-2 transition-transform active:scale-95 shadow-[0_0_24px_rgba(212,245,66,0.35)] cursor-pointer"
               >
-                <span>Map My Automation Roadmap (Free 20-Min Call)</span>
+                <span>Map My Automation Roadmap</span>
                 <ArrowRight className="w-4 h-4" />
               </a>
               <a
@@ -252,10 +255,23 @@ export default function AiAutomationsPage() {
             </div>
           </div>
 
-          {/* Right Column: Visual Mockup */}
-          <div className="lg:col-span-5 flex justify-center">
-            <AutomationsHeroMockup />
+          {/* Right Column: Top 5-Min Audit Micro-Form */}
+          <div className="lg:col-span-5 w-full max-w-md mx-auto lg:max-w-none">
+            <TopAuditMicroForm
+              headline="Get Your Free 5-Min Lead Speed & Automation Audit"
+              subhead="Tell us where leads slip through the cracks—we'll record a custom 5-minute workflow breakdown."
+              serviceName="Custom AI Automations"
+              sourcePage="/services/ai-automations"
+              submitLabel="Send My Free Audit →"
+            />
           </div>
+        </div>
+      </section>
+
+      {/* Live AI Lead Pipeline Visualization Showcase */}
+      <section className="py-12 md:py-16 px-6 md:px-10 lg:px-16 border-b border-white/[0.08] bg-[#0B0D10]">
+        <div className="max-w-[900px] mx-auto">
+          <AutomationsHeroMockup />
         </div>
       </section>
 
@@ -495,8 +511,21 @@ export default function AiAutomationsPage() {
           SECTION 8: DEDICATED SERVICE BOOKING FORM
           ======================================================== */}
       <section id="service-book" className="py-16 md:py-20 px-6 md:px-10 lg:px-16 border-b border-white/[0.08] scroll-mt-24">
-        <div className="max-w-[1280px] mx-auto flex flex-col items-center">
+        <div className="max-w-[1280px] mx-auto flex flex-col items-center gap-8">
           <ServiceBookingForm serviceType="ai-automations" />
+
+          <div className="max-w-2xl mx-auto w-full rounded-2xl bg-[#14161A]/80 border border-[#D4F542]/30 px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div className="flex items-center gap-2.5 text-xs sm:text-sm text-[#F8F8F5]">
+              <Sparkles className="w-4 h-4 text-[#D4F542] shrink-0" aria-hidden="true" />
+              <span>Need more ready-to-buy leads coming into your pipeline first?</span>
+            </div>
+            <Link
+              href="/services/seo"
+              className="font-mono text-xs text-[#D4F542] hover:underline font-semibold shrink-0"
+            >
+              Explore Our 3 SEO Packages →
+            </Link>
+          </div>
         </div>
       </section>
 

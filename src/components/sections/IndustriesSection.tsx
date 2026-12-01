@@ -29,7 +29,7 @@ export const INDUSTRY_ITEMS: IndustryItem[] = [
     workflowsList: ["Appointment reminders", "Intake forms", "Recall lists", "Deposit collection"],
     description: "Dental practices, physio centers and medical clinics reclaiming front desk time from repetitive scheduling calls.",
     exampleClient: "Harbour Dental",
-    img: "/images/industries/clinics.jpg",
+    img: "/images/brand/seo-visibility-hud.webp",
   },
   {
     id: "agencies",
@@ -40,7 +40,7 @@ export const INDUSTRY_ITEMS: IndustryItem[] = [
     workflowsList: ["Proposal to contract", "Client onboarding", "Timesheet to invoice", "Review requests"],
     description: "Design studios, software consultancies and marketing teams automating billing, timesheets and project kickoffs.",
     exampleClient: "Northcode Studio",
-    img: "/images/industries/agencies.jpg",
+    img: "/images/brand/web-architecture-hud.webp",
   },
   {
     id: "ecommerce",
@@ -51,7 +51,7 @@ export const INDUSTRY_ITEMS: IndustryItem[] = [
     workflowsList: ["Order updates", "Automated returns", "Low-stock alerts", "Review syndication"],
     description: "Shopify and WooCommerce brands automating order triage, shipping updates, inventory reorders and customer tickets.",
     exampleClient: "Norden Objects",
-    img: "/images/industries/ecommerce.jpg",
+    img: "/images/brand/web-architecture-hud.webp",
   },
   {
     id: "logistics",
@@ -62,7 +62,7 @@ export const INDUSTRY_ITEMS: IndustryItem[] = [
     workflowsList: ["Job dispatch", "Proof of delivery", "Customer updates", "Driver scheduling"],
     description: "Depots, freight forwarders and courier operators eliminating manual spreadsheet entry and dispatch status calls.",
     exampleClient: "Crosslane Freight",
-    img: "/images/industries/logistics.jpg",
+    img: "/images/brand/ai-automation-bus.webp",
   },
   {
     id: "legal",
@@ -73,7 +73,7 @@ export const INDUSTRY_ITEMS: IndustryItem[] = [
     workflowsList: ["Matter intake", "Conflict checks", "Time to bill", "Document generation"],
     description: "Boutique law firms, conveyancers and corporate counsels automating document intake, conflict indexing and billing runs.",
     exampleClient: "Vanguard Legal",
-    img: "/images/industries/legal.jpg",
+    img: "/images/brand/faq-about-obsidian.webp",
   },
   {
     id: "real-estate",
@@ -84,7 +84,7 @@ export const INDUSTRY_ITEMS: IndustryItem[] = [
     workflowsList: ["Viewing bookings", "Valuation follow-ups", "Vendor updates", "Portal lead sync"],
     description: "Estate agencies and property management desks connecting portal leads directly to negotiator calendars in seconds.",
     exampleClient: "Aldgate Estates",
-    img: "/images/industries/real_estate.jpg",
+    img: "/images/brand/hero-seo-ai.webp",
   },
 ];
 

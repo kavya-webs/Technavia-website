@@ -51,18 +51,18 @@ export default function ProcessPage() {
       {/* Hero */}
       <SubpageHero
         pageName="PROCESS"
-        titleLine1="From blueprint"
-        titleLine2="to market dominance."
+        titleLine1="From invisible"
+        titleLine2="to #1 recommended."
         highlightLine2={true}
-        subtitle="5 days for your website, 16 days for SEO & AI visibility. From deep technical audit to fast web engineering, LLM indexing, and autonomous operations."
-        primaryCta={{ label: "Book an audit", href: "/book" }}
-        secondaryCta={{ label: "Read our blogs", href: "/blogs" }}
-        backgroundImage="/images/tech/process_build.webp"
+        subtitle="Our 21-day sprint puts your business on page 1 of Google and inside ChatGPT recommendations—plus tunes page speed and automated follow-up with zero wasted time."
+        primaryCta={{ label: "Get Free 5-Min Audit", href: "/book" }}
+        secondaryCta={{ label: "Explore 3 SEO Packages", href: "/services/seo" }}
+        backgroundImage="/images/brand/process-sprint-stage.webp"
         wireframeNumber="05"
         statusPills={[
-          { text: "5 DAYS WEB + 16 DAYS SEO", variant: "brass" },
-          { text: "SUB-SECOND CORE WEB VITALS", variant: "ghost" },
-          { text: "AEO / GEO VISIBILITY", variant: "outline" },
+          { text: "21-DAY SEARCH SPRINT", variant: "brass" },
+          { text: "GOOGLE + CHATGPT + PERPLEXITY", variant: "ghost" },
+          { text: "< 2H CLIENT TIME NEEDED", variant: "outline" },
         ]}
       />
 

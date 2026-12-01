@@ -5,10 +5,7 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { ArrowRight, BookOpen } from "lucide-react";
 
-export type ServiceGuideKey =
-  | "web-development-seo"
-  | "llm-visibility"
-  | "ai-automations";
+export type ServiceGuideKey = "seo" | "web-development" | "ai-automations";
 
 interface RelatedLinkItem {
   label: string;
@@ -17,38 +14,38 @@ interface RelatedLinkItem {
 }
 
 const SERVICE_RELATED_LINKS: Record<ServiceGuideKey, RelatedLinkItem[]> = {
-  "web-development-seo": [
+  seo: [
     {
-      tag: "BENCHMARK",
-      label: "Why sub-400ms LCP is the highest-ROI technical SEO lever",
-      href: "/blogs/core-web-vitals-100-guide",
-    },
-    {
-      tag: "ARCHITECTURE",
-      label: "Next.js 15 Server Components: Eliminating Client Hydration Bloat",
-      href: "/blogs/nextjs-15-server-components-seo",
-    },
-    {
-      tag: "METHODOLOGY",
-      label: "See Our 21-Day Build Process (5d Web + 16d SEO)",
-      href: "/process",
-    },
-  ],
-  "llm-visibility": [
-    {
-      tag: "AEO / GEO GUIDE",
+      tag: "AI SEARCH GUIDE",
       label: "How to rank your brand in ChatGPT, Perplexity, and Gemini",
       href: "/blogs/ranking-in-chatgpt-perplexity",
     },
     {
-      tag: "SCHEMA BLUEPRINT",
+      tag: "ENTITY AUTHORITY",
       label: "Entity Graph Optimization: Structuring Schema for LLM Crawlers",
       href: "/blogs/entity-graph-optimization-geo",
     },
     {
-      tag: "METHODOLOGY",
-      label: "See Our 21-Day Build Process (5d Web + 16d SEO)",
-      href: "/process",
+      tag: "PROOF & ROI",
+      label: "See Real Client Growth & Live Case Studies",
+      href: "/case-studies",
+    },
+  ],
+  "web-development": [
+    {
+      tag: "SPEED & SALES",
+      label: "Why sub-400ms speed protects your paid ad spend and Google rankings",
+      href: "/blogs/core-web-vitals-100-guide",
+    },
+    {
+      tag: "LIVE WEBSITES",
+      label: "Inspect Live Production Sites in Our Interactive Portfolio",
+      href: "/portfolio",
+    },
+    {
+      tag: "RANK #1 NEXT",
+      label: "Pair Your Fast Website With Basic, Advanced or Enterprise SEO",
+      href: "/services/seo",
     },
   ],
   "ai-automations": [
@@ -63,8 +60,8 @@ const SERVICE_RELATED_LINKS: Record<ServiceGuideKey, RelatedLinkItem[]> = {
       href: "/blogs/autonomous-crm-sync-agents",
     },
     {
-      tag: "METHODOLOGY",
-      label: "See Our 21-Day Build Process (5d Web + 16d SEO)",
+      tag: "OUR PROCESS",
+      label: "See How Our 21-Day Growth Sprint Launches Your System",
       href: "/process",
     },
   ],
@@ -84,8 +81,6 @@ function AdModeDetector({ onAdChange }: { onAdChange: (isAd: boolean) => void })
 
 /**
  * Compact 3-link internal cluster strip rendered directly below #service-book on service pages.
- * Remains present in SSR static HTML for organic search crawlers while hiding client-side for
- * paid ad visitors (?ad=1 or ?utm_source=...) so ad traffic stays locked onto #service-book.
  */
 export function ServiceRelatedStrip({ serviceType }: { serviceType: ServiceGuideKey }) {
   const [isAdMode, setIsAdMode] = useState(false);
@@ -107,7 +102,7 @@ export function ServiceRelatedStrip({ serviceType }: { serviceType: ServiceGuide
       <div className="max-w-[1280px] mx-auto flex flex-col gap-5">
         <div className="flex items-center gap-2 text-[11px] font-mono uppercase tracking-[0.14em] text-[#A8B0BC]">
           <BookOpen className="w-3.5 h-3.5 text-[#D4F542]" />
-          <span>RELATED GUIDES &amp; PROCESS</span>
+          <span>NEXT STEPS &amp; RELATED GUIDES</span>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -120,13 +115,12 @@ export function ServiceRelatedStrip({ serviceType }: { serviceType: ServiceGuide
               <span className="text-[10px] font-mono uppercase tracking-wider text-[#D4F542] font-semibold">
                 {item.tag}
               </span>
-              <span className="text-sm font-tight font-medium text-[#F8F8F5] group-hover:text-[#D4F542] transition-colors leading-snug">
-                {item.label}
-              </span>
-              <span className="text-xs font-mono text-[#A8B0BC] group-hover:text-[#D4F542] inline-flex items-center gap-1.5 pt-1">
-                <span>Read more</span>
-                <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
-              </span>
+              <div className="flex items-start justify-between gap-2">
+                <h3 className="text-sm sm:text-base font-tight font-medium text-[#F8F8F5] group-hover:text-[#D4F542] transition-colors leading-snug">
+                  {item.label}
+                </h3>
+                <ArrowRight className="w-4 h-4 text-[#A8B0BC] group-hover:text-[#D4F542] group-hover:translate-x-1 transition-all shrink-0 mt-0.5" />
+              </div>
             </Link>
           ))}
         </div>

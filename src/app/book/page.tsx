@@ -67,7 +67,7 @@ export default function BookPage() {
               <span className="text-[#D4F542]">No pitch deck.</span>
             </h1>
             <p className="text-xs sm:text-sm text-white/70 leading-relaxed font-sans max-w-md">
-              Screen share live with a senior engineer who writes code. We will map your site speed, LLM answer-engine visibility, or automated lead pipelines with zero fluff.
+              Screen share live with our SEO &amp; growth desk. We walk through your Google rankings, ChatGPT visibility, site speed, and lead follow-up with zero fluff or pitch decks.
             </p>
           </div>
 

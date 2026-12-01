@@ -19,14 +19,14 @@ export function WhyTechnavia() {
             </div>
 
             <h2 className="text-3xl sm:text-5xl lg:text-[52px] xl:text-[56px] font-tight font-semibold tracking-[-0.035em] text-[#F8F8F5] leading-[1.08] max-w-[660px]">
-              Most B2B websites look polished—
+              A great business hidden on page 3 is{" "}
               <span className="text-[#D4F542]">
-                and still fail to generate pipeline.
+                a showroom with no signboard on the highway.
               </span>
             </h2>
 
-            <p className="text-sm sm:text-base text-white/70 font-sans max-w-xl leading-relaxed mt-1">
-              Slow templates don&apos;t rank on Google, LLMs ignore unstructured brands, and manual follow-ups lose warm leads in minutes. Technavia Technology replaces fragmented freelancers with one engineered growth system.
+            <p className="text-sm sm:text-base text-white/75 font-sans max-w-xl leading-relaxed mt-1">
+              Most websites sit unseen on Google while ChatGPT recommends louder competitors—and warm leads wait hours for a reply. Technavia Technology puts you #1 where buyers search, plus builds the fast site and automated follow-up to close them.
             </p>
           </div>
 

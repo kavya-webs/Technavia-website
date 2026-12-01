@@ -6,10 +6,10 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ArrowRight, CheckCircle2, AlertCircle, Loader2, ArrowLeft } from "lucide-react";
 
 const SERVICE_OPTIONS = [
-  "Web Dev + Technical SEO",
-  "LLM Visibility (AEO / GEO)",
-  "Custom AI Automations",
-  "Full 21-Day Growth Engine (5d Web + 16d SEO)",
+  "SEO & AI Search Visibility (Basic / Advanced / Enterprise)",
+  "Web Development (Fast Conversion Site)",
+  "Custom AI Automations (Sub-60s Leads)",
+  "Full Growth Engine (SEO + Website + AI)",
 ] as const;
 
 type ServiceType = (typeof SERVICE_OPTIONS)[number];
@@ -29,15 +29,17 @@ export function InquiryForm({
   const paramService = searchParams.get("service") || searchParams.get("type");
   const initialService: ServiceType = (() => {
     if (paramService) {
-      if (paramService.includes("seo") || paramService.includes("web")) return "Web Dev + Technical SEO";
-      if (paramService.includes("llm") || paramService.includes("aeo") || paramService.includes("geo")) return "LLM Visibility (AEO / GEO)";
-      if (paramService.includes("auto")) return "Custom AI Automations";
+      if (paramService.includes("seo") || paramService.includes("llm") || paramService.includes("aeo") || paramService.includes("geo")) {
+        return "SEO & AI Search Visibility (Basic / Advanced / Enterprise)";
+      }
+      if (paramService.includes("web")) return "Web Development (Fast Conversion Site)";
+      if (paramService.includes("auto")) return "Custom AI Automations (Sub-60s Leads)";
     }
     if (defaultService) {
-      const match = SERVICE_OPTIONS.find((s) => s.toLowerCase() === defaultService.toLowerCase());
+      const match = SERVICE_OPTIONS.find((s) => s.toLowerCase().includes(defaultService.toLowerCase()));
       if (match) return match;
     }
-    return "Web Dev + Technical SEO";
+    return "SEO & AI Search Visibility (Basic / Advanced / Enterprise)";
   })();
 
   // 2-Step Form State

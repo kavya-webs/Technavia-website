@@ -1,11 +1,12 @@
 "use client";
 
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import { Button } from "../ui/Button";
 import { LitDot } from "../ui/LitDot";
+import { TopAuditMicroForm } from "../forms/TopAuditMicroForm";
 
 interface HeroPin {
   id: string;
@@ -21,58 +22,58 @@ interface HeroPin {
   lampY: number;
 }
 
-// 4 functional engineering target pins:
+// 4 interactive SEO-first pins arranged cleanly in the upper-right sky
 const HERO_PINS: HeroPin[] = [
   {
-    id: "web-dev-seo",
-    time: "95+",
-    event: "CORE WEB VITALS · SUB-SECOND LOAD",
-    title: "Web Dev + Technical SEO",
-    desc: "Sub-second Next.js architecture with clean schema and semantic tags built to rank.",
-    href: "/services/web-development-seo",
+    id: "seo-flagship",
+    time: "#1 SEO",
+    event: "GOOGLE + CHATGPT & PERPLEXITY VISIBILITY",
+    title: "SEO & AI Search Visibility",
+    desc: "Flagship service with Basic, Advanced & Enterprise packages so buyers pick you first.",
+    href: "/services/seo",
     left: "92%",
-    top: "14%",
+    top: "12%",
     side: "l",
     lampX: 92,
     lampY: 0,
   },
   {
-    id: "llm-visibility",
-    time: "AEO / GEO",
-    event: "ENGINEERED FOR CHATGPT & PERPLEXITY CITATIONS",
-    title: "LLM Visibility (AEO / GEO)",
-    desc: "Entity knowledge graphs and quotable answer blocks so AI recommend your brand.",
-    href: "/services/llm-visibility",
-    left: "87%",
-    top: "29%",
+    id: "seo-packages",
+    time: "3 TIERS",
+    event: "BASIC · ADVANCED · ENTERPRISE PACKAGES",
+    title: "Compare 3 Clear SEO Packages",
+    desc: "Choose Local Basic SEO, Competitive Advanced SEO, or Multi-Location Enterprise.",
+    href: "/services/seo#seo-packages",
+    left: "86%",
+    top: "21%",
     side: "l",
-    lampX: 87,
+    lampX: 86,
     lampY: 0,
   },
   {
-    id: "ai-automations",
-    time: "24/7",
-    event: "AI LEAD ROUTING · CRM SYNCED",
-    title: "Custom AI Automations",
-    desc: "Instant lead enrichment, qualification, and automated CRM routing in under 60 seconds.",
-    href: "/services/ai-automations",
+    id: "web-dev",
+    time: "SUPPORT",
+    event: "SUB-SECOND CONVERSION WEBSITES",
+    title: "Web Development",
+    desc: "Fast, mobile-first stores and websites engineered ready to rank and convert clicks.",
+    href: "/services/web-development",
     left: "93%",
-    top: "45%",
+    top: "30%",
     side: "l",
     lampX: 93,
     lampY: 0,
   },
   {
-    id: "turnkey-delivery",
-    time: "21 DAYS",
-    event: "5 DAYS WEB · 16 DAYS SEO",
-    title: "5-Day Web + 16-Day SEO Sprint",
-    desc: "Your website live in 5 days, followed by 16 days of deep technical SEO and AI search indexing (21 days total).",
-    href: "/book?type=audit",
-    left: "88%",
-    top: "60%",
+    id: "ai-automations",
+    time: "< 60s",
+    event: "INSTANT LEAD FOLLOW-UP & CRM SYNC",
+    title: "Custom AI Automations",
+    desc: "Capture, qualify, and follow up with every lead your SEO & ads bring in.",
+    href: "/services/ai-automations",
+    left: "87%",
+    top: "39%",
     side: "l",
-    lampX: 88,
+    lampX: 87,
     lampY: 0,
   },
 ];
@@ -95,8 +96,7 @@ export function Hero() {
     setHoveredPin(null);
   };
 
-  // Currently focused pin for wire anchor
-  const displayedPinId = hoveredPin || activePin || "web-dev-seo";
+  const displayedPinId = hoveredPin || activePin || "seo-flagship";
   const currentPin = HERO_PINS.find((p) => p.id === displayedPinId) || HERO_PINS[0];
 
   return (
@@ -105,32 +105,27 @@ export function Hero() {
       onMouseMove={handleMouseMove}
       onMouseEnter={() => setIsInsideHero(true)}
       onMouseLeave={handleMouseLeave}
-      className="relative w-full min-h-[100svh] flex flex-col justify-between pt-[54px] md:pt-[58px] pb-4 md:pb-6 px-6 md:px-14 overflow-hidden bg-[#0B0D10] cursor-none"
+      className="relative w-full min-h-[100svh] flex flex-col justify-end pt-[104px] md:pt-[118px] pb-10 md:pb-12 px-6 md:px-14 overflow-hidden bg-[#0B0D10] cursor-none"
     >
-      {/* Background Tech Studio Photography */}
+      {/* Background Custom Nano Banana Dark-Obsidian Architecture */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
         <Image
-          src="/images/tech/hero_tech.webp"
-          alt="Modern tech studio architecture at dusk"
+          src="/images/brand/hero-seo-ai.webp"
+          alt="Dark obsidian architectural surfaces with subtle neon-lime orbital light lines"
           fill
           priority
           quality={85}
           sizes="100vw"
-          className="object-cover object-[50%_42%] scale-105"
+          className="object-cover object-center scale-105 opacity-90"
         />
 
-        {/* Minor Black Tint across entire background for crisp text readability */}
-        <div className="absolute inset-0 bg-black/25 pointer-events-none" />
-
-        {/* Perimeter Vignette: darker towards the outer edges, lighter in center */}
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_35%,rgba(11,13,16,0.35)_75%,rgba(11,13,16,0.9)_100%)] pointer-events-none" />
-
-        {/* Top and bottom subtle blending transitions */}
-        <div className="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-[#0B0D10]/80 to-transparent pointer-events-none" />
-        <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#0B0D10] to-transparent pointer-events-none" />
+        <div className="absolute inset-0 bg-black/30 pointer-events-none" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_30%,rgba(11,13,16,0.45)_75%,rgba(11,13,16,0.92)_100%)] pointer-events-none" />
+        <div className="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-[#0B0D10]/85 to-transparent pointer-events-none" />
+        <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#0B0D10] to-transparent pointer-events-none" />
       </div>
 
-      {/* The Cursor as the "ENGINEER & RANK" Button (Acts as mouse cursor within Hero with subtle lime glow) */}
+      {/* Custom Floating Lime Cursor Pill */}
       {isInsideHero && cursorPos && (
         <div
           className="fixed pointer-events-none z-50 -translate-x-1/2 -translate-y-1/2 hidden md:flex items-center justify-center px-4 py-1.5 rounded-full bg-[#D4F542] text-black font-mono text-[11px] font-bold uppercase tracking-wider shadow-[0_0_20px_rgba(212,245,66,0.45),0_0_8px_rgba(212,245,66,0.6),0_4px_16px_rgba(0,0,0,0.4)] whitespace-nowrap will-change-transform"
@@ -139,12 +134,12 @@ export function Hero() {
             top: cursorPos.y,
           }}
         >
-          ENGINEER & RANK
+          RANK #1 ON GOOGLE &amp; AI
         </div>
       )}
 
-      {/* Animated SVG Electrical Cable / Wire connected dynamically to active/hovered pin - strictly below navbar */}
-      <div className="absolute inset-x-0 top-[88px] bottom-0 pointer-events-none overflow-hidden z-10">
+      {/* Animated SVG Electrical Cable connected to active pin */}
+      <div className="absolute inset-x-0 top-[88px] bottom-0 pointer-events-none overflow-hidden z-10 hidden lg:block">
         <svg
           className="w-full h-full pointer-events-none overflow-hidden"
           viewBox="0 0 100 100"
@@ -152,7 +147,7 @@ export function Hero() {
         >
           <motion.path
             key={displayedPinId}
-            d={`M ${currentPin.lampX} ${currentPin.lampY} Q ${(currentPin.lampX + parseFloat(currentPin.left)) / 2 + (currentPin.side === 'l' ? 3 : -3)} ${(currentPin.lampY + parseFloat(currentPin.top)) / 2 - 4} ${parseFloat(currentPin.left)} ${parseFloat(currentPin.top)}`}
+            d={`M ${currentPin.lampX} ${currentPin.lampY} Q ${(currentPin.lampX + parseFloat(currentPin.left)) / 2 + (currentPin.side === "l" ? 3 : -3)} ${(currentPin.lampY + parseFloat(currentPin.top)) / 2 - 4} ${parseFloat(currentPin.left)} ${parseFloat(currentPin.top)}`}
             fill="none"
             stroke="#D4F542"
             strokeWidth="0.25"
@@ -164,8 +159,8 @@ export function Hero() {
         </svg>
       </div>
 
-      {/* 3 Interactive Workflow Pins - All 3 have full hover expansion, click activation, and direct links */}
-      <div className="absolute inset-0 z-30 pointer-events-none hidden lg:block">
+      {/* Interactive Pins in Upper-Right Area */}
+      <div className="absolute inset-0 z-30 pointer-events-none hidden xl:block">
         {HERO_PINS.map((pin) => {
           const isExpanded = hoveredPin === pin.id || activePin === pin.id;
           const isLeft = pin.side === "l";
@@ -179,12 +174,9 @@ export function Hero() {
               onMouseLeave={() => setHoveredPin(null)}
               onClick={() => setActivePin(activePin === pin.id ? null : pin.id)}
               className={`absolute pointer-events-auto flex items-center gap-2.5 -translate-y-1/2 transition-opacity duration-200 ${
-                isLeft
-                  ? "flex-row-reverse -translate-x-[calc(100%-7px)]"
-                  : "flex-row -translate-x-[7px]"
+                isLeft ? "flex-row-reverse -translate-x-[calc(100%-7px)]" : "flex-row -translate-x-[7px]"
               }`}
             >
-              {/* Lamp Connection Dot */}
               <div className="relative flex-shrink-0">
                 <div
                   className={`w-3.5 h-3.5 rounded-full transition-all duration-300 ${
@@ -198,7 +190,6 @@ export function Hero() {
                 )}
               </div>
 
-              {/* Pin Plate (Expands with details & arrow button on hover/click) */}
               <div
                 className={`flex flex-col rounded-xl transition-all duration-300 backdrop-blur-md overflow-hidden ${
                   isExpanded
@@ -206,7 +197,6 @@ export function Hero() {
                     : "bg-[#0B0D10]/80 border border-white/[0.18] px-3 py-1.5 hover:border-white/40 hover:bg-[#0B0D10]/90"
                 }`}
               >
-                {/* Header Row */}
                 <div className="flex items-center justify-between gap-3 text-xs font-mono tracking-wider uppercase whitespace-nowrap">
                   <div className="flex items-center gap-2">
                     <span className="text-[#D4F542] font-semibold">{pin.time}</span>
@@ -214,14 +204,11 @@ export function Hero() {
                       {pin.event}
                     </span>
                   </div>
-
-                  {/* Accent pill indicator when expanded */}
                   {isExpanded && (
                     <span className="w-6 h-1 rounded-full bg-[#D4F542] shadow-[0_0_8px_#D4F542] flex-shrink-0" />
                   )}
                 </div>
 
-                {/* Expanded Details on Hover with arrow button */}
                 {isExpanded && (
                   <motion.div
                     initial={{ opacity: 0, height: 0 }}
@@ -253,9 +240,7 @@ export function Hero() {
                       </svg>
                     </Link>
 
-                    <span className="text-xs text-white/70 leading-snug font-sans">
-                      {pin.desc}
-                    </span>
+                    <span className="text-xs text-white/70 leading-snug font-sans">{pin.desc}</span>
                   </motion.div>
                 )}
               </div>
@@ -264,52 +249,51 @@ export function Hero() {
         })}
       </div>
 
-      {/* Main Copy & Headlines - Anchored to bottom-left with ample space */}
-      <div className="relative z-20 max-w-[1280px] w-full mx-auto mt-auto pt-2 md:pt-4 pb-1 md:pb-2 flex flex-col lg:flex-row lg:items-end justify-between gap-4 lg:gap-8 pointer-events-none">
-        <div className="max-w-[500px] sm:max-w-[560px] flex flex-col gap-3 sm:gap-3.5 pointer-events-auto">
-          {/* Eyebrow Label */}
+      {/* Main Two-Column Hero Content: Left Headline + Right Audit Micro-Form */}
+      <div className="relative z-20 max-w-[1280px] w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-end pointer-events-none">
+        {/* Left Column */}
+        <div className="lg:col-span-7 flex flex-col gap-4 pointer-events-auto">
           <div className="inline-flex items-center gap-2.5 px-3 py-1 rounded-full bg-white/[0.06] border border-white/[0.12] w-fit">
             <LitDot />
-            <span className="text-[11px] font-mono uppercase tracking-[0.12em] text-[#F8F8F5]/90 font-medium">
-              WEB ENGINEERING · AEO / GEO · AI AUTOMATION
+            <span className="text-[10.5px] sm:text-[11px] font-mono uppercase tracking-[0.12em] text-[#F8F8F5]/90 font-medium">
+              GOOGLE SEO &middot; CHATGPT &amp; AI SEARCH VISIBILITY &middot; GROWTH SYSTEMS
             </span>
           </div>
 
-          {/* Hero Headline */}
-          <h1 className="text-3xl sm:text-5xl lg:text-[64px] xl:text-[70px] font-tight font-semibold tracking-[-0.04em] text-[#F8F8F5] leading-[0.98] max-w-[620px]">
-            Turn your website into a <span className="text-[#D4F542]">Google, AI-search,</span> and lead-automation engine in 21 days (5-day web + 16-day SEO).
+          <h1 className="text-3xl sm:text-5xl lg:text-[54px] xl:text-[58px] font-tight font-semibold tracking-[-0.035em] text-[#F8F8F5] leading-[1.03]">
+            When buyers ask Google or ChatGPT who to hire, make sure they{" "}
+            <span className="text-[#D4F542]">pick you</span>—not your competitor.
           </h1>
 
-          {/* Subtitle */}
-          <p className="text-sm sm:text-base text-[#F8F8F5]/80 font-normal max-w-lg leading-relaxed font-sans">
-            We engineer sub-second B2B websites built to rank on Google, get cited by ChatGPT & Perplexity, and auto-qualify every inbound lead into your CRM—with under 2 hours of your team&apos;s time.
+          <p className="text-sm sm:text-base text-[#F8F8F5]/80 font-normal max-w-2xl leading-relaxed font-sans">
+            Technavia Technology is an SEO &amp; AI Search Visibility studio. We put your business at the top of Google and inside ChatGPT, Gemini, and Perplexity recommendations—and we also build high-speed websites and AI lead automations to convert every click.
           </p>
 
-          {/* CTAs */}
-          <div className="flex flex-wrap items-center gap-3 pt-0.5">
-            <Button href="/book?type=audit" variant="quiet">
-              Get Your Free 5-Min Audit
+          <div className="flex flex-wrap items-center gap-3 pt-1">
+            <Button href="/services/seo#seo-packages" variant="quiet">
+              Explore 3 SEO Packages
             </Button>
             <Button href="#case-studies" variant="ghost" hasArrow={false} hasLamp={true} className="!h-[42px] !text-[12.5px]">
-              See Live Builds ↓
+              See Case Studies ↓
             </Button>
             <Link
               href="/services"
-              className="text-[12px] font-mono text-white/60 hover:text-[#D4F542] transition-colors uppercase tracking-wider flex items-center gap-1 px-2 py-1"
+              className="text-[12px] font-mono text-white/75 hover:text-[#D4F542] transition-colors uppercase tracking-wider flex items-center gap-1 px-2 py-1"
             >
-              Explore Services →
+              All Services →
             </Link>
           </div>
         </div>
 
-        {/* Bottom Right: 95+ Core Web Vitals */}
-        <div className="flex flex-row lg:flex-col items-baseline lg:items-end gap-3 lg:gap-1 pb-1 sm:pb-2 pointer-events-auto">
-          <span className="text-3xl sm:text-4xl lg:text-6xl font-tight font-semibold tracking-tight text-[#F8F8F5] leading-none">
-            &lt; 1.0s
-          </span>
-          <span className="text-[10px] sm:text-xs font-mono uppercase tracking-widest text-[#F8F8F5]/60">
-            95+ CORE WEB VITALS GREEN
-          </span>
+        {/* Right Column: Top Free 5-Min Audit Micro-Form */}
+        <div className="lg:col-span-5 pointer-events-auto w-full max-w-md lg:max-w-none mx-auto">
+          <TopAuditMicroForm
+            headline="Get Your Free 5-Min Google & ChatGPT Audit"
+            subhead="See why competitors show up first—and the exact fixes to win page 1 and AI recommendations."
+            serviceName="SEO & AI Search Visibility"
+            sourcePage="/"
+            submitLabel="Send My Free Audit →"
+          />
         </div>
       </div>
     </section>

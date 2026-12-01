@@ -16,21 +16,39 @@ interface ServiceSubItem {
 const SERVICE_ITEMS: ServiceSubItem[] = [
   {
     num: "01",
-    name: "Web Development + Technical SEO",
-    desc: "Sub-second Next.js builds engineered to rank",
-    href: "/services/web-development-seo",
+    name: "SEO & AI Search Visibility",
+    desc: "Flagship · Basic, Advanced & Enterprise packages",
+    href: "/services/seo",
   },
   {
     num: "02",
-    name: "LLM Visibility (AEO / GEO)",
-    desc: "Get cited in ChatGPT, Gemini & Perplexity",
-    href: "/services/llm-visibility",
+    name: "Web Development",
+    desc: "Supporting · Fast e-commerce & B2B websites",
+    href: "/services/web-development",
   },
   {
     num: "03",
     name: "Custom AI Automations",
-    desc: "Sub-60s lead routing, CRM sync & ops agents",
+    desc: "Supporting · Sub-60s B2B lead & CRM workflows",
     href: "/services/ai-automations",
+  },
+];
+
+const RESULTS_ITEMS = [
+  {
+    name: "Results",
+    desc: "Verified client growth & ROI",
+    href: "/results",
+  },
+  {
+    name: "Case Studies",
+    desc: "Deep-dive ranking & revenue breakdowns",
+    href: "/case-studies",
+  },
+  {
+    name: "Portfolio",
+    desc: "Live websites & interactive builds",
+    href: "/portfolio",
   },
 ];
 
@@ -52,11 +70,14 @@ export function Navbar() {
   const [isAway, setIsAway] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [servicesDropdown, setServicesDropdown] = useState(false);
+  const [resultsDropdown, setResultsDropdown] = useState(false);
   const [companyDropdown, setCompanyDropdown] = useState(false);
   const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
+  const [mobileResultsOpen, setMobileResultsOpen] = useState(false);
   const [mobileCompanyOpen, setMobileCompanyOpen] = useState(false);
 
   const servicesTimeout = useRef<NodeJS.Timeout | null>(null);
+  const resultsTimeout = useRef<NodeJS.Timeout | null>(null);
   const companyTimeout = useRef<NodeJS.Timeout | null>(null);
   const pathname = usePathname();
 
@@ -86,6 +107,7 @@ export function Navbar() {
   useEffect(() => {
     setMobileMenuOpen(false);
     setServicesDropdown(false);
+    setResultsDropdown(false);
     setCompanyDropdown(false);
   }, [pathname]);
 
@@ -103,6 +125,16 @@ export function Navbar() {
     }, 150);
   };
 
+  const handleResultsEnter = () => {
+    if (resultsTimeout.current) clearTimeout(resultsTimeout.current);
+    setResultsDropdown(true);
+  };
+  const handleResultsLeave = () => {
+    resultsTimeout.current = setTimeout(() => {
+      setResultsDropdown(false);
+    }, 150);
+  };
+
   const handleCompanyEnter = () => {
     if (companyTimeout.current) clearTimeout(companyTimeout.current);
     setCompanyDropdown(true);
@@ -114,7 +146,10 @@ export function Navbar() {
   };
 
   const isServicesActive = pathname.startsWith("/services");
-  const isResultsActive = pathname.startsWith("/results");
+  const isResultsActive =
+    pathname.startsWith("/results") ||
+    pathname.startsWith("/case-studies") ||
+    pathname.startsWith("/portfolio");
   const isProcessActive = pathname.startsWith("/process");
   const isBlogsActive = pathname.startsWith("/blogs") || pathname.startsWith("/blog");
   const isCompanyActive = pathname.startsWith("/about") || pathname.startsWith("/contact");
@@ -214,28 +249,81 @@ export function Navbar() {
                       href="/services"
                       className="text-xs font-mono text-[#D4F542] hover:underline flex items-center gap-1.5"
                     >
-                      <span>Compare All Services & Retainers</span>
+                      <span>Compare All Services</span>
                       <span>→</span>
                     </Link>
-                    <span className="text-[10px] font-mono text-[#A8B0BC] uppercase">5D WEB · 16D SEO</span>
+                    <span className="text-[10px] font-mono text-[#A8B0BC] uppercase">SEO FIRST · 21 DAYS</span>
                   </div>
                 </div>
               </div>
             )}
           </div>
 
-          {/* Slot 2: Results */}
-          <Link
-            href="/results"
-            className={`relative px-3 lg:px-4 py-2 rounded-full text-xs lg:text-sm font-medium transition-all duration-200 text-[#F8F8F5] hover:bg-white hover:text-black flex flex-col items-center ${
-              isResultsActive ? "text-[#D4F542]" : ""
-            }`}
+          {/* Slot 2: Results Dropdown */}
+          <div
+            className="relative"
+            onMouseEnter={handleResultsEnter}
+            onMouseLeave={handleResultsLeave}
           >
-            <span>Results</span>
-            {isResultsActive && (
-              <span className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 w-1.5 h-1.5 rounded-full bg-[#D4F542] shadow-[0_0_8px_#D4F542]" />
+            <Link
+              href="/results"
+              className={`relative px-3 lg:px-4 py-2 rounded-full text-xs lg:text-sm font-medium transition-all duration-200 flex items-center gap-1.5 cursor-pointer ${
+                isResultsActive
+                  ? "text-[#D4F542]"
+                  : "text-[#F8F8F5] hover:bg-white hover:text-black"
+              }`}
+            >
+              <span>Results</span>
+              <svg
+                className={`w-3 h-3 transition-transform duration-200 ${
+                  resultsDropdown ? "rotate-180" : ""
+                }`}
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.2" d="M19 9l-7 7-7-7" />
+              </svg>
+              {isResultsActive && (
+                <span className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 w-1.5 h-1.5 rounded-full bg-[#D4F542] shadow-[0_0_8px_#D4F542]" />
+              )}
+            </Link>
+
+            {resultsDropdown && (
+              <div
+                className="absolute top-full left-1/2 -translate-x-1/2 pt-2.5 z-50 w-[300px]"
+                onMouseEnter={handleResultsEnter}
+                onMouseLeave={handleResultsLeave}
+              >
+                <div className="rounded-2xl bg-[#14161A]/95 backdrop-blur-md border border-[#2A2F38] shadow-[0_20px_50px_rgba(0,0,0,0.85)] p-2.5 flex flex-col gap-1">
+                  {RESULTS_ITEMS.map((item) => {
+                    const isSubActive = pathname === item.href;
+                    return (
+                      <Link
+                        key={item.href}
+                        href={item.href}
+                        className={`p-3 rounded-xl transition-all flex flex-col gap-0.5 group/item ${
+                          isSubActive
+                            ? "bg-white/[0.08] border border-[#D4F542]/30"
+                            : "hover:bg-white/[0.05] border border-transparent"
+                        }`}
+                      >
+                        <div className="flex items-center justify-between text-xs font-semibold text-white group-hover/item:text-[#D4F542] transition-colors">
+                          <span>{item.name}</span>
+                          <span className="text-[#A8B0BC] group-hover/item:translate-x-1 transition-transform">
+                            →
+                          </span>
+                        </div>
+                        <p className="text-[11px] text-white/60 font-sans leading-tight">
+                          {item.desc}
+                        </p>
+                      </Link>
+                    );
+                  })}
+                </div>
+              </div>
             )}
-          </Link>
+          </div>
 
           {/* Slot 3: Process */}
           <Link
@@ -416,25 +504,61 @@ export function Navbar() {
                     onClick={() => setMobileMenuOpen(false)}
                     className="text-xs font-mono text-[#D4F542] hover:underline pt-1.5 pl-1"
                   >
-                    Compare All Services & Retainers →
+                    Compare All Services →
                   </Link>
                 </div>
               )}
             </div>
 
-            {/* 2. Results */}
-            <Link
-              href="/results"
-              onClick={() => setMobileMenuOpen(false)}
-              className={`flex items-center justify-between text-xl font-tight font-medium py-3 min-h-[48px] border-b border-white/[0.06] transition-colors ${
-                isResultsActive ? "text-[#D4F542]" : "text-white/85 hover:text-white"
-              }`}
-            >
-              <span>Results</span>
-              {isResultsActive && (
-                <span className="w-2 h-2 rounded-full bg-[#D4F542] shadow-[0_0_8px_#D4F542]" />
+            {/* 2. Results Accordion */}
+            <div className="border-b border-white/[0.06] pb-1">
+              <div className="flex items-center justify-between min-h-[48px] py-2">
+                <Link
+                  href="/results"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className={`text-xl font-tight font-medium ${
+                    isResultsActive ? "text-[#D4F542]" : "text-white/90"
+                  }`}
+                >
+                  Results
+                </Link>
+                <button
+                  type="button"
+                  onClick={() => setMobileResultsOpen(!mobileResultsOpen)}
+                  className="min-w-[44px] min-h-[44px] flex items-center justify-center text-white/60 hover:text-white"
+                  aria-label="Expand results"
+                >
+                  <svg
+                    className={`w-4 h-4 transition-transform duration-200 ${
+                      mobileResultsOpen ? "rotate-180" : ""
+                    }`}
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.2" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </button>
+              </div>
+
+              {mobileResultsOpen && (
+                <div className="pl-3 pb-3 flex flex-col gap-2">
+                  {RESULTS_ITEMS.map((sub) => (
+                    <Link
+                      key={sub.href}
+                      href={sub.href}
+                      onClick={() => setMobileMenuOpen(false)}
+                      className="p-2.5 min-h-[44px] rounded-xl bg-white/[0.03] border border-white/[0.06] flex flex-col justify-center gap-0.5 active:bg-white/[0.08]"
+                    >
+                      <span className="text-xs font-tight font-semibold text-white">
+                        {sub.name}
+                      </span>
+                      <span className="text-[11px] text-white/60 leading-tight">{sub.desc}</span>
+                    </Link>
+                  ))}
+                </div>
               )}
-            </Link>
+            </div>
 
             {/* 3. Process */}
             <Link

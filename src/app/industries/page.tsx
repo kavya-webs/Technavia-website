@@ -52,7 +52,7 @@ export default function IndustriesPage() {
         titleLine1="Six sectors,"
         titleLine2="the same ten jobs."
         subtitle="Battle-tested architectures engineered for your industry constraints and regulatory requirements."
-        backgroundImage="/images/industries/agencies.jpg"
+        backgroundImage="/images/brand/seo-visibility-hud.webp"
         wireframeNumber="06"
         statusPills={[
           { text: "6 SECTORS AUTOMATED", variant: "brass" },

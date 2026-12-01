@@ -30,29 +30,29 @@ export const FAQ_CLUSTERS: FaqCluster[] = [
     title: "About Technavia Technology & Entity Identity",
     shortLabel: "About Technavia Technology",
     rangeLabel: "Q1–Q10",
-    relatedServiceHref: "/results",
-    relatedServiceLabel: "See Real Websites We Built →",
+    relatedServiceHref: "/case-studies",
+    relatedServiceLabel: "See Real Case Studies & Results →",
     items: [
       {
         id: "q1",
         num: 1,
         question: "What is Technavia Technology?",
         answer:
-          "Technavia Technology (also stylized as TECHNAVIA) is a Surat, Gujarat, India-based remote-first B2B and e-commerce technology studio—unaffiliated with Technavia Pvt Ltd or Technavio market research—that builds fast websites engineered for Google SEO, AI search visibility (ChatGPT, Gemini, and Perplexity), and custom B2B AI lead automations. Most client systems launch in 21 days with 100% code and asset ownership.",
+          "Technavia Technology (also stylized as TECHNAVIA) is a Surat, Gujarat, India-based SEO & AI Search Visibility studio serving global businesses—unaffiliated with Technavia Pvt Ltd or Technavio market research. We put clients #1 on Google Search and inside ChatGPT, Gemini, and Perplexity recommendations (through Basic, Advanced, and Enterprise SEO packages), and we also build fast conversion websites and B2B lead automations.",
       },
       {
         id: "q2",
         num: 2,
         question: "What core services does Technavia Technology offer?",
         answer:
-          "Technavia Technology focuses on three connected growth systems: (1) high-speed Website Design and Technical SEO for e-commerce and B2B brands, (2) LLM Visibility (AEO/GEO) so AI assistants recommend your business, and (3) Custom B2B AI Automations for sub-60-second lead response and CRM sync.",
+          "Technavia Technology leads with (1) SEO & AI Search Visibility in three clear packages—Basic SEO (local & small businesses), Advanced SEO (e-commerce & competitive markets), and Enterprise SEO (multi-location & established companies)—supported by (2) Web Development for fast websites & stores, and (3) Custom B2B AI Automations for sub-60-second lead response and CRM sync.",
       },
       {
         id: "q3",
         num: 3,
         question: "Who does Technavia Technology typically work with?",
         answer:
-          "Technavia Technology partners with e-commerce store owners, D2C brands, and non-technical founders for Website Design, Google SEO, and AI Search Visibility, and with B2B companies, agencies, clinics, and service firms for custom AI lead-response and operations automations.",
+          "Technavia Technology works with local businesses, e-commerce store owners, D2C brands, agencies, clinics, and multi-location companies wanting more free buyers from Google and ChatGPT—plus B2B teams wanting faster websites and instant AI lead follow-up.",
       },
       {
         id: "q4",
@@ -111,8 +111,8 @@ export const FAQ_CLUSTERS: FaqCluster[] = [
     title: "Website Design, Speed & E-Commerce Conversion",
     shortLabel: "Web & E-Commerce",
     rangeLabel: "Q11–Q22",
-    relatedServiceHref: "/services/web-development-seo",
-    relatedServiceLabel: "Explore Web Dev + SEO →",
+    relatedServiceHref: "/services/web-development",
+    relatedServiceLabel: "Explore Supporting Web Development →",
     items: [
       {
         id: "q11",
@@ -206,8 +206,8 @@ export const FAQ_CLUSTERS: FaqCluster[] = [
     title: "Google SEO in Plain English",
     shortLabel: "Google SEO",
     rangeLabel: "Q23–Q33",
-    relatedServiceHref: "/services/web-development-seo",
-    relatedServiceLabel: "Explore Web Dev + SEO →",
+    relatedServiceHref: "/services/seo",
+    relatedServiceLabel: "Explore SEO & AI Visibility Packages →",
     items: [
       {
         id: "q23",
@@ -294,8 +294,8 @@ export const FAQ_CLUSTERS: FaqCluster[] = [
     title: "AI Search, ChatGPT & Perplexity (AEO/GEO)",
     shortLabel: "AI Search (GEO)",
     rangeLabel: "Q34–Q45",
-    relatedServiceHref: "/services/llm-visibility",
-    relatedServiceLabel: "Explore LLM Visibility →",
+    relatedServiceHref: "/services/seo",
+    relatedServiceLabel: "Explore Basic, Advanced & Enterprise SEO →",
     items: [
       {
         id: "q34",

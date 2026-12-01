@@ -56,7 +56,7 @@ export default function ResultsPage() {
         subtitle="Inspect verified client outcomes across Google SEO, AI search visibility, conversion websites, and automated follow-up systems."
         primaryCta={{ label: "Get Free 5-Min Audit", href: "/services/seo#service-book" }}
         secondaryCta={{ label: "View Case Studies", href: "/case-studies" }}
-        backgroundImage="/images/brand/seo-visibility-hud.webp"
+        backgroundImage="/images/case-studies/tools_architecture.webp"
         wireframeNumber="06"
         statusPills={[
           { text: "100/100 CORE WEB VITALS", variant: "brass" },

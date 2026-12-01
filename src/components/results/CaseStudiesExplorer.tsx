@@ -31,7 +31,7 @@ const CASE_STUDIES: CaseStudyScaffold[] = [
     systemBuilt:
       "Google SEO architecture, structured service entity graph, fast mobile delivery, and automated commercial quote routing.",
     resultMetric: "+185% Search Inquiry Surge · < 0.6s LCP",
-    img: "/images/brand/seo-visibility-hud.webp",
+    img: "/images/results/cosmo_solor.webp",
     href: "/results/cosmo-solor",
   },
   {
@@ -44,7 +44,7 @@ const CASE_STUDIES: CaseStudyScaffold[] = [
     systemBuilt:
       "Conversion-focused storefront with interactive 3-step skincare quiz and routine builder loading in under 1 second.",
     resultMetric: "+64% Quiz-to-Checkout Conversion",
-    img: "/images/brand/web-architecture-hud.webp",
+    img: "/images/results/seravolve.webp",
     href: "/results/seravolve",
   },
   {
@@ -57,7 +57,7 @@ const CASE_STUDIES: CaseStudyScaffold[] = [
     systemBuilt:
       "Automated lead capture, company qualification, instant calendar routing, and conversion showcase.",
     resultMetric: "+310% Pipeline Engagement · 42s Response",
-    img: "/images/brand/ai-automation-bus.webp",
+    img: "/images/results/tg_media.webp",
     href: "/results/tg-media",
   },
   {
@@ -70,7 +70,7 @@ const CASE_STUDIES: CaseStudyScaffold[] = [
     systemBuilt:
       "Google Business Profile dominance, buyer-intent service pages, and ChatGPT/Perplexity recommendation signals.",
     resultMetric: "Case Study Publishing Soon · View SEO Packages",
-    img: "/images/brand/seo-visibility-hud.webp",
+    img: "/images/office/seo-studio.webp",
     href: "/services/seo",
     isTemplate: true,
   },
@@ -84,7 +84,7 @@ const CASE_STUDIES: CaseStudyScaffold[] = [
     systemBuilt:
       "Enterprise technical hierarchy, 50+ buyer prompt monitoring, and verified off-site brand authority alignment.",
     resultMetric: "Request Private SEO Breakdown",
-    img: "/images/brand/process-sprint-stage.webp",
+    img: "/images/case-studies/night_pipeline.webp",
     href: "/book?service=seo",
     isTemplate: true,
   },

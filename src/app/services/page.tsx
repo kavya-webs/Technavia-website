@@ -119,7 +119,7 @@ export default function ServicesPage() {
         subtitle="We lead with SEO & AI Search Visibility (Basic, Advanced & Enterprise packages). Need a faster website to rank or an AI system to follow up on every lead we bring you? We build those too."
         primaryCta={{ label: "Compare 3 SEO Packages", href: "/services/seo#seo-packages" }}
         secondaryCta={{ label: "Get Free 5-Min Audit", href: "/book?type=audit" }}
-        backgroundImage="/images/brand/seo-visibility-hud.webp"
+        backgroundImage="/images/office/hero-office.webp"
         wireframeNumber="03"
         statusPills={[
           { text: "BASIC · ADVANCED · ENTERPRISE SEO", variant: "brass" },

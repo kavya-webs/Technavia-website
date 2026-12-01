@@ -28,7 +28,7 @@ const WORKFLOW_DETAILS: WorkflowDetail[] = [
     tools: ["Google SEO", "ChatGPT Search", "Perplexity", "Google Business", "Live Tracking"],
     time: "TOP 1",
     action: "Google & AI Recommendations Active",
-    img: "/images/brand/seo-visibility-hud.webp",
+    img: "/images/office/seo-studio.webp",
   },
   {
     id: "web-development",
@@ -40,7 +40,7 @@ const WORKFLOW_DETAILS: WorkflowDetail[] = [
     tools: ["Mobile Speed", "Conversion UI", "E-Commerce", "Zero Bloat", "100% Owned"],
     time: "< 1.0s",
     action: "Fast Mobile Load · Built to Convert",
-    img: "/images/brand/web-architecture-hud.webp",
+    img: "/images/case-studies/insights_4.webp",
   },
   {
     id: "ai-automations",
@@ -52,7 +52,7 @@ const WORKFLOW_DETAILS: WorkflowDetail[] = [
     tools: ["Lead Triage", "CRM Sync", "WhatsApp & Email", "Calendar Booking", "Zero Zapier Tax"],
     time: "< 60s",
     action: "Lead qualified · CRM updated · Call booked",
-    img: "/images/brand/ai-automation-bus.webp",
+    img: "/images/case-studies/insights_3.webp",
   },
 ];
 

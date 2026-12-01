@@ -27,13 +27,15 @@ export function FaqSection({ showHeader = true }: FaqSectionProps = {}) {
         {/* Left Column: Sticky Question Image Card with Laser Line Animation */}
         <div className="lg:col-span-5 sticky top-28 hidden lg:block">
           <div className="relative w-full aspect-[4/5] max-h-[620px] rounded-[32px] overflow-hidden border border-white/[0.12] bg-[#12151B] shadow-[0_24px_50px_rgba(0,0,0,0.8)]">
-            {/* Dark Studio Visual with Deep Vignette */}
+            {/* Dark Architectural Studio Photography with Deep Vignette */}
             <img
-              src="/images/brand/faq-about-obsidian.webp"
-              alt="Technavia Technology dark architectural studio"
-              className="w-full h-full object-cover select-none pointer-events-none opacity-60"
+              src="/images/office/faq-studio.webp"
+              alt="Technavia Technology executive engineering desk and walnut library at dusk"
+              loading="lazy"
+              decoding="async"
+              className="w-full h-full object-cover select-none pointer-events-none opacity-80"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#0B0D10] via-black/40 to-transparent pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#0B0D10] via-[#0B0D10]/35 to-transparent pointer-events-none" />
 
             {/* Glowing Green Laser Scan Line Animation on Question Change */}
             <AnimatePresence mode="wait">

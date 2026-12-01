@@ -65,7 +65,7 @@ const PORTFOLIO_ITEMS: PortfolioItem[] = [
     metric: "Coming Soon · Private Demo Available",
     summary:
       "Full Advanced SEO + high-speed catalog showcase currently in final sprint validation.",
-    previewImg: "/images/brand/seo-visibility-hud.webp",
+    previewImg: "/images/industries/ecommerce.webp",
     isComingSoon: true,
   },
   {
@@ -76,7 +76,7 @@ const PORTFOLIO_ITEMS: PortfolioItem[] = [
     metric: "Coming Soon · Private Demo Available",
     summary:
       "Regional SEO landing system + custom fast web experience ready for private walkthroughs.",
-    previewImg: "/images/brand/web-architecture-hud.webp",
+    previewImg: "/images/industries/agencies.webp",
     isComingSoon: true,
   },
 ];

@@ -57,7 +57,7 @@ export default function ProcessPage() {
         subtitle="Our 21-day sprint puts your business on page 1 of Google and inside ChatGPT recommendations—plus tunes page speed and automated follow-up with zero wasted time."
         primaryCta={{ label: "Get Free 5-Min Audit", href: "/book" }}
         secondaryCta={{ label: "Explore 3 SEO Packages", href: "/services/seo" }}
-        backgroundImage="/images/brand/process-sprint-stage.webp"
+        backgroundImage="/images/case-studies/night_pipeline.webp"
         wireframeNumber="05"
         statusPills={[
           { text: "21-DAY SEARCH SPRINT", variant: "brass" },

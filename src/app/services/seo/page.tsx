@@ -260,10 +260,10 @@ export default function SeoServicePage() {
           <div className="lg:col-span-5">
             <div className="relative rounded-3xl overflow-hidden border border-white/[0.12] bg-[#14161A] shadow-2xl">
               <Image
-                src="/images/brand/seo-visibility-hud.webp"
-                alt="Dark obsidian visualization of search and AI entity connections"
-                width={1376}
-                height={768}
+                src="/images/office/seo-studio.webp"
+                alt="SEO & AI search strategist reviewing visibility and growth rankings inside studio"
+                width={1280}
+                height={714}
                 loading="lazy"
                 className="w-full h-auto object-cover"
               />

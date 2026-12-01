@@ -8,11 +8,11 @@ import { Button } from "../ui/Button";
 export function ServicesHero() {
   return (
     <section className="relative w-full min-h-[92vh] flex flex-col justify-between pt-36 pb-16 px-6 md:px-8 lg:px-14 bg-[#0B0D10] text-[#F8F8F5] overflow-hidden border-b border-white/[0.08]">
-      {/* Background Photography: Tech Engineering Lab */}
+      {/* Background Photography: Architectural Twilight Engineering Studio */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
         <img
-          src="/images/brand/seo-visibility-hud.webp"
-          alt="Technavia Technology SEO and AI search visibility architecture"
+          src="/images/office/hero-office.webp"
+          alt="Technavia Technology architectural engineering studio"
           className="w-full h-full object-cover object-[55%_40%] opacity-85 contrast-[1.04] brightness-[1.02]"
         />
         {/* Directional left scrim focused behind text, clear on the right */}

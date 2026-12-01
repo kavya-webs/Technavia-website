@@ -56,7 +56,7 @@ export default function CaseStudiesPage() {
         subtitle="Filter by service to inspect how Technavia Technology turns invisible websites into #1 Google & ChatGPT recommendations, fast storefronts, and 42-second lead pipelines."
         primaryCta={{ label: "Get Free 5-Min Audit", href: "/services/seo#service-book" }}
         secondaryCta={{ label: "Explore Live Portfolio", href: "/portfolio" }}
-        backgroundImage="/images/brand/seo-visibility-hud.webp"
+        backgroundImage="/images/office/seo-studio.webp"
         wireframeNumber="05"
         statusPills={[
           { text: "SEO & AI SEARCH", variant: "brass" },

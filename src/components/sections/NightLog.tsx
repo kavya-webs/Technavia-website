@@ -131,16 +131,16 @@ export function NightLog() {
 
   return (
     <section className="relative w-full bg-[#0B0D10] text-[#F8F8F5] py-24 md:py-36 px-6 md:px-8 lg:px-14 border-t border-white/[0.08] overflow-hidden">
-      {/* Background Visual: Custom Dark-Obsidian Signal Conduit */}
+      {/* Background Visual: Evening Engineering & Lead Notification Desk */}
       <div className="absolute inset-0 z-0 pointer-events-none">
         <Image
-          src="/images/brand/ai-automation-bus.webp"
-          alt="Dark obsidian telemetry bus with neon-lime light lines"
+          src="/images/case-studies/insights_3.webp"
+          alt="Evening operations desk with live lead dashboard and mobile triage"
           fill
           sizes="100vw"
           loading="lazy"
           decoding="async"
-          className="object-cover object-[50%_50%] opacity-25"
+          className="object-cover object-center opacity-25"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#0B0D10] via-[#0B0D10]/85 to-[#0B0D10]" />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0B0D10] via-transparent to-[#0B0D10]" />

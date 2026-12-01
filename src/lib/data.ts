@@ -114,7 +114,7 @@ export const WORKFLOWS: WorkflowItem[] = [
       "Align LinkedIn, Clutch, Crunchbase & live tracking dashboards",
     ],
     result: "Steady top-of-Google inquiries and growing brand recommendations across ChatGPT & Perplexity.",
-    img: "/images/brand/seo-visibility-hud.webp",
+    img: "/images/office/seo-studio.webp",
     caseStudy: {
       client: "COSMO SOLOR",
       metric: "185% Inquiry Surge · < 0.6s LCP",
@@ -141,7 +141,7 @@ export const WORKFLOWS: WorkflowItem[] = [
       "Full code & domain ownership handover with editing walkthrough",
     ],
     result: "95+ Google mobile speed scores and stronger checkout/lead conversion rates.",
-    img: "/images/brand/web-architecture-hud.webp",
+    img: "/images/case-studies/insights_4.webp",
     caseStudy: {
       client: "Seravolve",
       metric: "+64% Quiz Conversion · < 1.0s LCP",
@@ -168,7 +168,7 @@ export const WORKFLOWS: WorkflowItem[] = [
       "HubSpot, Salesforce & Slack sync cleanly with zero manual entry",
     ],
     result: "Lead response time cut from hours to 42 seconds, lifting booked calls.",
-    img: "/images/brand/ai-automation-bus.webp",
+    img: "/images/case-studies/insights_3.webp",
     caseStudy: {
       client: "TG media",
       metric: "+310% Pipeline Engagement · 42s Triage",
@@ -445,7 +445,7 @@ export const ARTICLES: ArticleItem[] = [
     title: "How to rank your brand in ChatGPT, Perplexity, and Gemini (AEO/GEO)",
     excerpt:
       "The definitive framework for structuring your company's entity graph and content so generative AI search engines cite you as the primary category authority.",
-    coverImage: "/images/brand/seo-visibility-hud.webp",
+    coverImage: "/images/office/seo-studio.webp",
     tags: ["AEO", "GEO", "Schema", "ChatGPT", "Perplexity"],
     featured: true,
     author: {
@@ -470,7 +470,7 @@ export const ARTICLES: ArticleItem[] = [
     title: "Why sub-400ms LCP is the highest-ROI technical SEO lever",
     excerpt:
       "How clean Next.js architecture and zero-render-blocking engineering directly translate into higher organic crawl frequency and top Google rankings.",
-    coverImage: "/images/brand/web-architecture-hud.webp",
+    coverImage: "/images/case-studies/tools_architecture.webp",
     tags: ["Next.js", "Core Web Vitals", "LCP", "Page Speed"],
     author: {
       name: "Technavia Technology Engineering",
@@ -493,7 +493,7 @@ export const ARTICLES: ArticleItem[] = [
     title: "Automating B2B lead capture: From 4 hours to 42 seconds",
     excerpt:
       "How event-driven AI pipelines qualify inbound enquiries, enrich firmographics, and schedule meetings while the sales team sleeps.",
-    coverImage: "/images/brand/ai-automation-bus.webp",
+    coverImage: "/images/case-studies/insights_3.webp",
     tags: ["AI Agents", "Webhooks", "Lead Triage", "HubSpot"],
     author: {
       name: "Technavia Technology Engineering",
@@ -515,7 +515,7 @@ export const ARTICLES: ArticleItem[] = [
     title: "Entity Graph Optimization: Structuring Schema for LLM Crawlers",
     excerpt:
       "How to build machine-readable JSON-LD entity graphs that establish your organization as the definitive authority in your niche.",
-    coverImage: "/images/brand/seo-visibility-hud.webp",
+    coverImage: "/images/case-studies/night_pipeline.webp",
     tags: ["Entity Graphs", "Knowledge Base", "Wikidata", "JSON-LD"],
     author: {
       name: "Technavia Technology Engineering",
@@ -537,7 +537,7 @@ export const ARTICLES: ArticleItem[] = [
     title: "Next.js 15 Server Components: Eliminating Client Hydration Bloat",
     excerpt:
       "A deep dive into zero-bundle-size React Server Components and how they enable blisteringly fast rendering for enterprise B2B websites.",
-    coverImage: "/images/brand/web-architecture-hud.webp",
+    coverImage: "/images/case-studies/insights_4.webp",
     tags: ["React Server Components", "SSR", "TypeScript", "Performance"],
     author: {
       name: "Technavia Technology Engineering",
@@ -558,7 +558,7 @@ export const ARTICLES: ArticleItem[] = [
     title: "Building Resilient AI Agents with n8n, Supabase Vector & Webhooks",
     excerpt:
       "Architectural patterns for running multi-step AI agents that never fail silently and automatically recover from external API timeouts.",
-    coverImage: "/images/brand/ai-automation-bus.webp",
+    coverImage: "/images/tech/web_dev_seo.webp",
     tags: ["n8n", "Vector Search", "Supabase", "Autonomous Ops"],
     author: {
       name: "Technavia Technology Engineering",
@@ -595,7 +595,7 @@ export const PROCESS_STEPS: ProcessStepItem[] = [
       "We perform an in-depth audit of your web performance, semantic entity footprint, search rankings, and operational bottlenecks to build a prioritized roadmap.",
     clientRole:
       "A 60-minute discovery call; access to search console and current workflow blueprints.",
-    img: "/images/brand/process-sprint-stage.webp",
+    img: "/images/case-studies/night_pipeline.webp",
   },
   {
     step: "02",
@@ -606,7 +606,7 @@ export const PROCESS_STEPS: ProcessStepItem[] = [
       "We optimize your pages, local signals, structured schema, and clear Q&A blocks so buyers find and trust you on Google Search, ChatGPT, and Perplexity.",
     clientRole:
       "Sign-off on priority keywords, target markets, and core offers.",
-    img: "/images/brand/seo-visibility-hud.webp",
+    img: "/images/office/seo-studio.webp",
   },
   {
     step: "03",
@@ -617,7 +617,7 @@ export const PROCESS_STEPS: ProcessStepItem[] = [
       "When needed, we upgrade slow pages or storefronts into sub-second builds that keep ad clicks and SEO traffic converting smoothly.",
     clientRole:
       "Review staging preview on desktop and phone.",
-    img: "/images/brand/web-architecture-hud.webp",
+    img: "/images/tech/web_dev_seo.webp",
   },
   {
     step: "04",
@@ -628,7 +628,7 @@ export const PROCESS_STEPS: ProcessStepItem[] = [
       "We wire inbound forms, instant AI qualification, CRM synchronization, and notification alerts so leads get answered in under 60 seconds.",
     clientRole:
       "Review test-lead run and calendar booking notifications.",
-    img: "/images/brand/ai-automation-bus.webp",
+    img: "/images/case-studies/insights_3.webp",
   },
   {
     step: "05",
@@ -639,6 +639,6 @@ export const PROCESS_STEPS: ProcessStepItem[] = [
       "Plain-English reporting on Google keyword gains, ChatGPT/Perplexity prompt mentions, and lead conversion health.",
     clientRole:
       "Read a 60-second progress summary while drinking your coffee.",
-    img: "/images/brand/hero-seo-ai.webp",
+    img: "/images/case-studies/tools_architecture.webp",
   },
 ];

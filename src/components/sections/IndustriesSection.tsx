@@ -29,7 +29,7 @@ export const INDUSTRY_ITEMS: IndustryItem[] = [
     workflowsList: ["Appointment reminders", "Intake forms", "Recall lists", "Deposit collection"],
     description: "Dental practices, physio centers and medical clinics reclaiming front desk time from repetitive scheduling calls.",
     exampleClient: "Harbour Dental",
-    img: "/images/brand/seo-visibility-hud.webp",
+    img: "/images/industries/clinics.webp",
   },
   {
     id: "agencies",
@@ -40,7 +40,7 @@ export const INDUSTRY_ITEMS: IndustryItem[] = [
     workflowsList: ["Proposal to contract", "Client onboarding", "Timesheet to invoice", "Review requests"],
     description: "Design studios, software consultancies and marketing teams automating billing, timesheets and project kickoffs.",
     exampleClient: "Northcode Studio",
-    img: "/images/brand/web-architecture-hud.webp",
+    img: "/images/industries/agencies.webp",
   },
   {
     id: "ecommerce",
@@ -51,7 +51,7 @@ export const INDUSTRY_ITEMS: IndustryItem[] = [
     workflowsList: ["Order updates", "Automated returns", "Low-stock alerts", "Review syndication"],
     description: "Shopify and WooCommerce brands automating order triage, shipping updates, inventory reorders and customer tickets.",
     exampleClient: "Norden Objects",
-    img: "/images/brand/web-architecture-hud.webp",
+    img: "/images/industries/ecommerce.webp",
   },
   {
     id: "logistics",
@@ -62,7 +62,7 @@ export const INDUSTRY_ITEMS: IndustryItem[] = [
     workflowsList: ["Job dispatch", "Proof of delivery", "Customer updates", "Driver scheduling"],
     description: "Depots, freight forwarders and courier operators eliminating manual spreadsheet entry and dispatch status calls.",
     exampleClient: "Crosslane Freight",
-    img: "/images/brand/ai-automation-bus.webp",
+    img: "/images/industries/logistics.webp",
   },
   {
     id: "legal",
@@ -73,7 +73,7 @@ export const INDUSTRY_ITEMS: IndustryItem[] = [
     workflowsList: ["Matter intake", "Conflict checks", "Time to bill", "Document generation"],
     description: "Boutique law firms, conveyancers and corporate counsels automating document intake, conflict indexing and billing runs.",
     exampleClient: "Vanguard Legal",
-    img: "/images/brand/faq-about-obsidian.webp",
+    img: "/images/industries/legal.webp",
   },
   {
     id: "real-estate",
@@ -84,7 +84,7 @@ export const INDUSTRY_ITEMS: IndustryItem[] = [
     workflowsList: ["Viewing bookings", "Valuation follow-ups", "Vendor updates", "Portal lead sync"],
     description: "Estate agencies and property management desks connecting portal leads directly to negotiator calendars in seconds.",
     exampleClient: "Aldgate Estates",
-    img: "/images/brand/hero-seo-ai.webp",
+    img: "/images/industries/real_estate.webp",
   },
 ];
 
@@ -167,11 +167,11 @@ export function IndustriesSection({ variant = "list", showHeader = true }: Indus
                   <div className="absolute inset-0 bg-gradient-to-r from-zinc-950/60 via-transparent to-transparent" />
 
                   {/* Top Floating Glassmorphic Badges */}
-                  <div className="absolute top-4 left-4 right-4 flex items-center justify-between z-10">
-                    <span className="px-3 py-1 rounded-full bg-black/70 backdrop-blur-md border border-white/15 text-xs font-mono font-semibold text-white">
+                  <div className="absolute top-4 left-4 right-4 flex items-center justify-between gap-2 z-10">
+                    <span className="px-3 py-1 rounded-full bg-black/70 backdrop-blur-md border border-white/15 text-xs font-mono font-semibold text-white shrink-0">
                       <span className="text-[#D4F542] mr-1.5">{ind.num}</span> / 06
                     </span>
-                    <span className="px-3 py-1 rounded-full bg-black/70 backdrop-blur-md border border-white/15 text-xs font-mono font-medium text-[#D4F542]">
+                    <span className="px-3 py-1 rounded-full bg-black/70 backdrop-blur-md border border-white/15 text-xs font-mono font-medium text-[#D4F542] truncate max-w-[72%]">
                       {ind.outcomeTag}
                     </span>
                   </div>
@@ -297,8 +297,8 @@ export function IndustriesSection({ variant = "list", showHeader = true }: Indus
                     onMouseEnter={() => setHoveredIdx(idx)}
                     className="group py-5 sm:py-7 md:py-10 flex items-center justify-between transition-colors duration-200 cursor-pointer"
                   >
-                    {/* Left: Number + Title + Arrow Button */}
-                    <div className="flex items-center gap-3 sm:gap-6 md:gap-10">
+                    {/* Left: Number + Compact Thumbnail + Title + Arrow Button */}
+                    <div className="flex items-center gap-3 sm:gap-5 md:gap-8">
                       <span
                         className={`text-xs sm:text-sm md:text-base font-mono transition-colors duration-200 ${
                           isHovered ? "text-[#D4F542]" : "text-[#A8B0BC]"
@@ -306,6 +306,18 @@ export function IndustriesSection({ variant = "list", showHeader = true }: Indus
                       >
                         {ind.num}
                       </span>
+
+                      <div className="relative w-12 h-9 sm:w-16 sm:h-11 rounded-lg overflow-hidden border border-white/15 group-hover:border-[#D4F542]/60 shrink-0 transition-colors bg-zinc-900">
+                        <Image
+                          src={ind.img}
+                          alt={`${ind.name} workspace preview`}
+                          fill
+                          sizes="80px"
+                          loading="lazy"
+                          decoding="async"
+                          className="object-cover object-center group-hover:scale-110 transition-transform duration-300"
+                        />
+                      </div>
 
                       <div className="flex items-center gap-2 sm:gap-4">
                         <h3

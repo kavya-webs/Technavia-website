@@ -56,7 +56,7 @@ export default function AboutPage() {
         subtitle="We put your business at #1 on Google and inside ChatGPT recommendations—backed by fast conversion websites and AI lead follow-up systems."
         primaryCta={{ label: "Get Free 5-Min Audit", href: "/book" }}
         secondaryCta={{ label: "Explore SEO Packages", href: "/services/seo" }}
-        backgroundImage="/images/brand/faq-about-obsidian.webp"
+        backgroundImage="/images/office/consultation-boardroom.webp"
         wireframeNumber="19"
         statusPills={[
           { text: "SEO & AI SEARCH FIRST", variant: "brass" },
@@ -95,8 +95,8 @@ export default function AboutPage() {
           <div className="lg:col-span-5 flex justify-start lg:justify-end">
             <figure className="relative w-full max-w-[500px] aspect-[4/3] rounded-3xl overflow-hidden border border-white/[0.12] shadow-2xl group">
               <img
-                src="/images/brand/web-architecture-hud.webp"
-                alt="Technavia Technology Dark-Obsidian Growth Systems"
+                src="/images/case-studies/night_pipeline.webp"
+                alt="Technavia Technology senior engineering team planning architecture strategy at twilight"
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent pointer-events-none" />

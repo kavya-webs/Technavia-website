@@ -107,22 +107,21 @@ export function Hero() {
       onMouseLeave={handleMouseLeave}
       className="relative w-full min-h-[100svh] flex flex-col justify-end pt-[104px] md:pt-[118px] pb-10 md:pb-12 px-6 md:px-14 overflow-hidden bg-[#0B0D10] cursor-none"
     >
-      {/* Background Custom Nano Banana Dark-Obsidian Architecture */}
+      {/* Background Architectural Twilight Studio Office */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
         <Image
-          src="/images/brand/hero-seo-ai.webp"
-          alt="Dark obsidian architectural surfaces with subtle neon-lime orbital light lines"
+          src="/images/office/hero-office.webp"
+          alt="Technavia Technology dark walnut and steel-framed engineering studio at twilight"
           fill
           priority
           quality={85}
           sizes="100vw"
-          className="object-cover object-center scale-105 opacity-90"
+          className="object-cover object-center scale-105 opacity-95"
         />
 
-        <div className="absolute inset-0 bg-black/30 pointer-events-none" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_30%,rgba(11,13,16,0.45)_75%,rgba(11,13,16,0.92)_100%)] pointer-events-none" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#0B0D10]/92 via-[#0B0D10]/55 to-[#0B0D10]/25 pointer-events-none" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0B0D10] via-[#0B0D10]/35 to-transparent pointer-events-none" />
         <div className="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-[#0B0D10]/85 to-transparent pointer-events-none" />
-        <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#0B0D10] to-transparent pointer-events-none" />
       </div>
 
       {/* Custom Floating Lime Cursor Pill */}

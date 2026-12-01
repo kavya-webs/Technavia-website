@@ -2,6 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { SectionLabel } from "../ui/SectionLabel";
 import { Button } from "../ui/Button";
@@ -18,6 +19,8 @@ interface CapabilityCard {
   tools: string[];
   metric: string;
   metricLabel: string;
+  img: string;
+  imgAlt: string;
   featured?: boolean;
 }
 
@@ -39,6 +42,8 @@ const CAPABILITIES: CapabilityCard[] = [
     tools: ["Google SEO", "ChatGPT Search", "Perplexity"],
     metric: "#1 TARGET",
     metricLabel: "Google & AI Search",
+    img: "/images/office/seo-studio.webp",
+    imgAlt: "SEO and AI Search strategist reviewing live visibility growth telemetry",
     featured: true,
   },
   {
@@ -58,6 +63,8 @@ const CAPABILITIES: CapabilityCard[] = [
     tools: ["E-Commerce", "Business Sites", "Mobile First"],
     metric: "< 1.0s",
     metricLabel: "Mobile Speed",
+    img: "/images/case-studies/insights_4.webp",
+    imgAlt: "Software engineer crafting fast conversion web interfaces at dual monitors",
   },
   {
     id: "ai-automations",
@@ -76,6 +83,8 @@ const CAPABILITIES: CapabilityCard[] = [
     tools: ["CRM Sync", "WhatsApp & Email", "Lead Triage"],
     metric: "< 60s",
     metricLabel: "Lead Response Time",
+    img: "/images/case-studies/insights_3.webp",
+    imgAlt: "Live B2B lead notification and automated CRM dashboard workflow",
   },
 ];
 
@@ -131,8 +140,22 @@ export function WorkflowsAccordion() {
                 </div>
               </div>
 
+              {/* Card Visual Preview Strip */}
+              <div className="relative z-10 mt-5 h-36 sm:h-40 w-full rounded-2xl overflow-hidden border border-white/[0.08] bg-zinc-900">
+                <Image
+                  src={cap.img}
+                  alt={cap.imgAlt}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 380px"
+                  loading="lazy"
+                  decoding="async"
+                  className="object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0E1116]/90 via-transparent to-transparent" />
+              </div>
+
               {/* Card Body: Role Label, Title, Copy & Bullets */}
-              <div className="relative z-10 flex-1 flex flex-col gap-4 py-6">
+              <div className="relative z-10 flex-1 flex flex-col gap-3.5 py-5">
                 <span className="text-[10.5px] font-mono uppercase tracking-[0.14em] text-[#D4F542] font-semibold">
                   {cap.roleLabel}
                 </span>

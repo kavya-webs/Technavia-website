@@ -60,7 +60,7 @@ export default function FaqPage() {
         titleLine1="Straight answers,"
         titleLine2="before the first call."
         subtitle="55 plain-English answers on our Basic, Advanced & Enterprise SEO packages, AI Search Visibility (ChatGPT, Gemini, Perplexity), fast websites, and B2B lead automations."
-        backgroundImage="/images/brand/faq-about-obsidian.webp"
+        backgroundImage="/images/office/faq-studio.webp"
         wireframeNumber="55"
         statusPills={[
           { text: "55 COMMON QUESTIONS", variant: "brass" },

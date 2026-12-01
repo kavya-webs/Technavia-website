@@ -42,6 +42,7 @@ export function OrganizationJsonLd() {
           "https://www.linkedin.com/company/technavia-technology/",
           "https://www.crunchbase.com/organization/technavia-b25e",
           "https://clutch.co/profile/technavia-technology",
+          "https://www.goodfirms.co/company/technavia-technology",
           "https://www.instagram.com/technavia/",
           "https://www.pinterest.com/technaviatechnology/",
         ],

@@ -123,7 +123,7 @@ export default function CareersPage() {
         titleLine1="Work you can"
         titleLine2="point at."
         subtitle="We build silent infrastructure for growing teams. Small headcount, high leverage, zero busywork."
-        backgroundImage="/images/brand/faq-about-obsidian.webp"
+        backgroundImage="/images/industries/agencies.webp"
         wireframeNumber="03"
         statusPills={[
           { text: "3 OPEN ROLES", variant: "brass" },

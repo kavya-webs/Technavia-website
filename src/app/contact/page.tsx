@@ -52,7 +52,7 @@ export default function ContactPage() {
         titleLine1="Write to"
         titleLine2="the desk."
         subtitle="Direct line to Technavia Technology's SEO, web & AI growth desk. Tell us your goal—zero sales layers, reply in under 24 hours."
-        backgroundImage="/images/brand/faq-about-obsidian.webp"
+        backgroundImage="/images/office/consultation-boardroom.webp"
         wireframeNumber="24"
         statusPills={[
           { text: "DESK ONLINE", variant: "brass" },

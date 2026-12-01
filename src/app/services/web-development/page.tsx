@@ -240,10 +240,10 @@ export default function WebDevelopmentPage() {
           <div className="lg:col-span-5">
             <div className="relative rounded-3xl overflow-hidden border border-white/[0.12] bg-[#14161A] shadow-2xl">
               <Image
-                src="/images/brand/web-architecture-hud.webp"
-                alt="Dark obsidian layered viewport architecture visual"
-                width={1376}
-                height={768}
+                src="/images/case-studies/insights_4.webp"
+                alt="Engineer crafting sub-second conversion websites on dual monitors"
+                width={1280}
+                height={720}
                 loading="lazy"
                 className="w-full h-auto object-cover"
               />

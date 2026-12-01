@@ -108,15 +108,17 @@ export function BookSection({ defaultService }: { defaultService?: string }) {
 
   return (
     <section id="book-section" className="relative w-full bg-[#0B0D10] text-[#F8F8F5] py-20 md:py-32 px-6 md:px-14 border-t border-white/[0.08] overflow-hidden">
-      {/* Background Photography: tech engineering environment */}
+      {/* Background Photography: Executive Strategy Conference Room at Dusk */}
       <div className="absolute inset-0 z-0 pointer-events-none">
         <img
-          src="/images/brand/hero-seo-ai.webp"
-          alt="Dark obsidian architectural surfaces with neon-lime light lines"
-          className="w-full h-full object-cover object-[50%_50%] opacity-40"
+          src="/images/office/consultation-boardroom.webp"
+          alt="Technavia Technology private oak and glass strategy conference room overlooking twilight city"
+          loading="lazy"
+          decoding="async"
+          className="w-full h-full object-cover object-center opacity-45"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#0B0D10]/90 via-[#0B0D10]/40 to-[#0B0D10]/85" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0B0D10] via-transparent to-[#0B0D10]/60" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#0B0D10]/92 via-[#0B0D10]/60 to-[#0B0D10]/90" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0B0D10] via-transparent to-[#0B0D10]/70" />
       </div>
 
       <div className="relative z-10 max-w-[1280px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
@@ -130,7 +132,7 @@ export function BookSection({ defaultService }: { defaultService?: string }) {
         >
           <SectionLabel>START YOUR UPGRADE</SectionLabel>
           <h2 className="text-3xl sm:text-5xl lg:text-[58px] font-tight font-semibold tracking-[-0.04em] text-[#F8F8F5] leading-[1.02]">
-            Get a free 5-minute audit— <br />
+            Get a free 5-minute audit <br />
             <span className="text-[#D4F542]">or book a 20-min build call.</span>
           </h2>
           <p className="text-base sm:text-lg text-white/70 leading-relaxed font-sans max-w-lg">

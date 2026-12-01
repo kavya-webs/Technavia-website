@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 import { motion } from "framer-motion";
 
 export function WhyTechnavia() {
@@ -33,18 +34,17 @@ export function WhyTechnavia() {
           {/* Right Column: Dark-Tech Architecture HUD Card */}
           <div className="lg:col-span-5 flex justify-start lg:justify-end">
             <div className="relative w-full max-w-[540px] min-h-[330px] sm:aspect-[16/11] rounded-2xl overflow-hidden border border-white/[0.12] bg-[#0E1116] shadow-2xl p-4 sm:p-6 flex flex-col justify-between group">
-              {/* Circuit Grid Pattern Background */}
-              <div className="absolute inset-0 opacity-20 pointer-events-none">
-                <svg className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
-                  <defs>
-                    <pattern id="why-grid" width="28" height="28" patternUnits="userSpaceOnUse">
-                      <circle cx="2" cy="2" r="1" fill="#D4F542" />
-                      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="rgba(255,255,255,0.06)" strokeWidth="0.5" />
-                    </pattern>
-                  </defs>
-                  <rect width="100%" height="100%" fill="url(#why-grid)" />
-                </svg>
-              </div>
+              {/* Studio Architectural Depth Layer */}
+              <Image
+                src="/images/office/seo-studio.webp"
+                alt="Senior search strategist workstation inside Technavia Technology dark studio"
+                fill
+                sizes="(max-width: 1024px) 100vw, 540px"
+                loading="lazy"
+                decoding="async"
+                className="object-cover object-center opacity-25 group-hover:scale-105 transition-transform duration-700 pointer-events-none"
+              />
+              <div className="absolute inset-0 bg-gradient-to-br from-[#0B0D10]/90 via-[#0E1116]/80 to-[#0B0D10]/95 pointer-events-none" />
 
               {/* Glowing Accent Ring */}
               <div className="absolute -top-12 -right-12 w-48 h-48 rounded-full bg-[#D4F542]/10 blur-3xl pointer-events-none" />

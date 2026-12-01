@@ -53,7 +53,7 @@ export default function BlogsPage() {
         titleLine2="visibility & automation."
         highlightLine2={true}
         subtitle="Technical field notes, real-world benchmarks, and architecture blueprints from engineering sub-second websites, securing LLM citations, and running background pipelines on autopilot."
-        backgroundImage="/images/brand/seo-visibility-hud.webp"
+        backgroundImage="/images/office/seo-studio.webp"
         wireframeNumber="04"
         badgeText="BLUEPRINTS & RESEARCH"
         statusPills={[

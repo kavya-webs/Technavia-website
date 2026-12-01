@@ -55,7 +55,7 @@ export default function PortfolioPage() {
         subtitle="Open any live site below to test mobile speed and conversion clarity yourself—or request a private walkthrough of upcoming SEO & web builds."
         primaryCta={{ label: "Get Free 5-Min Audit", href: "/services/seo#service-book" }}
         secondaryCta={{ label: "View Case Studies", href: "/case-studies" }}
-        backgroundImage="/images/brand/web-architecture-hud.webp"
+        backgroundImage="/images/case-studies/insights_4.webp"
         wireframeNumber="03"
         statusPills={[
           { text: "LIVE PRODUCTION BUILDS", variant: "brass" },

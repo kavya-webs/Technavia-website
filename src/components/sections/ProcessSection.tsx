@@ -26,7 +26,7 @@ const STEPS: ProcessStep[] = [
       "We dissect your current site, competitors, search gaps, and AI visibility—then lock in your conversion architecture and wireframes.",
     clientRole:
       "A 60-minute discovery call; access to search console and current workflow blueprints.",
-    img: "/images/brand/process-sprint-stage.webp",
+    img: "/images/case-studies/night_pipeline.webp",
   },
   {
     step: "02",
@@ -37,7 +37,7 @@ const STEPS: ProcessStep[] = [
       "We fix page speed, titles, local signals, and structured data so search engines index your key pages cleanly and stop skipping your offer.",
     clientRole:
       "Quick sign-off on priority keywords, target cities, and offer pages.",
-    img: "/images/brand/seo-visibility-hud.webp",
+    img: "/images/case-studies/tools_architecture.webp",
   },
   {
     step: "03",
@@ -48,7 +48,7 @@ const STEPS: ProcessStep[] = [
       "We structure your brand facts, FAQs, and off-site signals so ChatGPT and Perplexity recommend your company when buyers ask for help.",
     clientRole:
       "Review real buyer prompt test results and comparison statements.",
-    img: "/images/brand/seo-visibility-hud.webp",
+    img: "/images/office/seo-studio.webp",
   },
   {
     step: "04",
@@ -59,7 +59,7 @@ const STEPS: ProcessStep[] = [
       "Need faster landing pages or custom storefront upgrades to convert the traffic? We tune layout, copy, and mobile speed so clicks turn into inquiries.",
     clientRole:
       "Review updated staging preview on desktop and phone.",
-    img: "/images/brand/web-architecture-hud.webp",
+    img: "/images/tech/web_dev_seo.webp",
   },
   {
     step: "05",
@@ -70,7 +70,7 @@ const STEPS: ProcessStep[] = [
       "We wire instant lead alerts & CRM automations, verify live rankings & speed scores, and hand over 100% ownership with clear plain-English tracking.",
     clientRole:
       "15-minute live walkthrough of your new search & lead dashboard.",
-    img: "/images/brand/ai-automation-bus.webp",
+    img: "/images/case-studies/insights_3.webp",
   },
 ];
 

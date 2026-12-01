@@ -8,10 +8,10 @@ import { Button } from "../ui/Button";
 import { ARTICLES } from "@/lib/data";
 
 const ARTICLE_COVERS = [
-  "/images/brand/seo-visibility-hud.webp",
-  "/images/brand/web-architecture-hud.webp",
-  "/images/brand/ai-automation-bus.webp",
-  "/images/brand/process-sprint-stage.webp",
+  "/images/office/seo-studio.webp",
+  "/images/case-studies/tools_architecture.webp",
+  "/images/case-studies/insights_3.webp",
+  "/images/case-studies/night_pipeline.webp",
 ];
 
 export function InsightsGrid() {
@@ -92,19 +92,32 @@ export function InsightsGrid() {
               <Link
                 key={post.slug}
                 href={`/blogs/${post.slug}`}
-                className="p-6 md:p-7 rounded-2xl bg-zinc-950/70 border border-white/[0.1] hover:border-white/30 hover:bg-zinc-900/60 transition-all flex flex-col gap-3 group relative overflow-hidden"
+                className="p-5 md:p-6 rounded-2xl bg-zinc-950/70 border border-white/[0.1] hover:border-white/30 hover:bg-zinc-900/60 transition-all flex items-center gap-4 group relative overflow-hidden"
               >
-                <div className="flex items-center gap-3 text-[11px] font-mono text-[#A8B0BC]">
-                  <span className="text-[#D4F542] font-medium">{post.type}</span>
-                  <span>·</span>
-                  <span>{post.readTime}</span>
+                <div className="relative w-20 h-20 rounded-xl overflow-hidden border border-white/10 shrink-0 hidden sm:block bg-zinc-900">
+                  <Image
+                    src={ARTICLE_COVERS[(idx + 1) % ARTICLE_COVERS.length]}
+                    alt={post.title}
+                    fill
+                    sizes="80px"
+                    loading="lazy"
+                    decoding="async"
+                    className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                  />
                 </div>
-                <h4 className="text-lg sm:text-xl font-tight font-semibold text-white group-hover:text-[#D4F542] transition-colors leading-snug">
-                  {post.title}
-                </h4>
-                <p className="text-xs text-white/60 line-clamp-2 leading-relaxed font-sans">
-                  {post.excerpt}
-                </p>
+                <div className="flex flex-col gap-2 min-w-0">
+                  <div className="flex items-center gap-3 text-[11px] font-mono text-[#A8B0BC]">
+                    <span className="text-[#D4F542] font-medium">{post.type}</span>
+                    <span>·</span>
+                    <span>{post.readTime}</span>
+                  </div>
+                  <h4 className="text-lg sm:text-xl font-tight font-semibold text-white group-hover:text-[#D4F542] transition-colors leading-snug">
+                    {post.title}
+                  </h4>
+                  <p className="text-xs text-white/60 line-clamp-2 leading-relaxed font-sans">
+                    {post.excerpt}
+                  </p>
+                </div>
               </Link>
             ))}
           </div>

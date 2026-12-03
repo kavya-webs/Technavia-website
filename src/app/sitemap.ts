@@ -66,7 +66,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/blogs`,
-      lastModified: new Date("2026-11-23T00:00:00.000Z"),
+      lastModified: new Date("2026-12-03T00:00:00.000Z"),
       changeFrequency: "daily",
       priority: 0.9,
     },
@@ -144,6 +144,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Dynamic technical blog blueprints
   const blogRoutes: MetadataRoute.Sitemap = [
+    {
+      url: `${baseUrl}/blogs/brand-tracking-chatgpt-perplexity-gemini`,
+      lastModified: new Date("2026-12-03T00:00:00.000Z"),
+      changeFrequency: "weekly",
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/blogs/perplexity-ai-ranking-factors`,
+      lastModified: new Date("2026-12-03T00:00:00.000Z"),
+      changeFrequency: "weekly",
+      priority: 0.85,
+    },
     {
       url: `${baseUrl}/blogs/ranking-in-chatgpt-perplexity`,
       lastModified: new Date("2026-10-15T00:00:00.000Z"),

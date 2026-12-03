@@ -1296,146 +1296,8 @@ export const FAQS: FaqItem[] = [
 // -------------------------------------------------------------
 export const ARTICLES: ArticleItem[] = [
   {
-    slug: "ranking-in-chatgpt-perplexity",
-    type: "Guide",
-    category: "AI Visibility",
-    date: "November 2025",
-    readTime: "6 min read",
-    title: "How AEO & GEO Help Businesses Earn Visibility in AI Answers",
-    excerpt:
-      "How clear service explanations, entity consistency, and structured content help ChatGPT, Gemini, and Perplexity understand your business without chasing hype.",
-    coverImage: "/images/office/seo-studio.webp",
-    tags: ["AEO", "GEO", "Entity Clarity", "AI Search", "Perplexity"],
-    featured: true,
-    author: {
-      name: "Technavia Technology",
-      role: "Search & Growth Strategy",
-    },
-    content: [
-      "More business buyers now ask ChatGPT, Gemini, and Perplexity to summarize categories, compare options, and explain who handles specific services before they ever click a website link.",
-      "Unlike classic search rankings, AI answers vary by platform, user prompt phrasing, location, browsing context, and time. Nobody can truthfully promise fixed placement inside generative answers.",
-      "What does consistently improve your odds is Answer Engine Optimization (AEO) paired with Generative Engine Optimization (GEO)—three grounded habits rather than technical tricks.",
-      "First: plain-English service clarity. State who you serve, what problems you solve, where you operate, and how your commercial offer works without hiding behind vague jargon.",
-      "Second: brand and entity consistency. Your website copy, Schema.org markup, LinkedIn, Crunchbase, Clutch, and directory profiles should all tell the exact same factual story.",
-      "Third: consistent benchmark testing. Instead of guessing month to month, track how core buyer prompts mention or describe your business over time alongside real search console impressions and enquiries.",
-    ],
-  },
-  {
-    slug: "core-web-vitals-100-guide",
-    type: "Guide",
-    category: "Web Engineering",
-    date: "October 2025",
-    readTime: "5 min read",
-    title: "Why Website Speed & Core Web Vitals Still Matter for Conversion & SEO",
-    excerpt:
-      "Separating real-world mobile usability from vanity speed scores—and why cleaner, lighter web pages keep visitors long enough to enquire.",
-    coverImage: "/images/case-studies/tools_architecture.webp",
-    tags: ["Core Web Vitals", "Mobile UX", "Technical SEO", "Conversion"],
-    author: {
-      name: "Technavia Technology",
-      role: "Web & Technical SEO",
-    },
-    content: [
-      "Page speed does not guarantee rankings on its own, and chasing an abstract lab score at the expense of real user clarity rarely grows revenue.",
-      "At the same time, bloated scripts, heavy video embeds, and jumping mobile layouts create immediate friction—especially for buyers arriving from mobile search or campaigns.",
-      "Good Core Web Vitals focus on three practical user realities: the main content loads promptly (LCP), taps and menus respond smoothly (INP), and buttons stay steady while loading (CLS).",
-      "In practice, lab diagnostics highlight code bottlenecks cleanly, while Search Console field data confirms how actual visitors experience your site across real devices and networks.",
-      "Trimming unnecessary third-party scripts, optimizing images, and simplifying page structure protects user attention so strong SEO copy actually gets read.",
-    ],
-  },
-  {
-    slug: "automating-b2b-lead-pipeline",
-    type: "Guide",
-    category: "AI Automations",
-    date: "September 2025",
-    readTime: "6 min read",
-    title: "Practical Lead Handling & Workflow Automation for Growing Teams",
-    excerpt:
-      "How prompt enquiry notifications, structured routing, and clean CRM syncing prevent warm prospects from sitting idle in shared inboxes.",
-    coverImage: "/images/case-studies/insights_3.webp",
-    tags: ["Lead Handling", "Workflows", "CRM Sync", "Operations"],
-    author: {
-      name: "Technavia Technology",
-      role: "Growth Systems",
-    },
-    content: [
-      "Improving your Google and AI visibility only delivers commercial returns if your business actually handles the resulting enquiries promptly and cleanly.",
-      "In many growing service businesses, form submissions sit inside shared email folders until someone manually copies contact notes into spreadsheets or a CRM hours later.",
-      "Practical workflow automation solves this without rebuilding your company around complicated software: capture the form payload cleanly, organize key context, send a polite confirmation, and alert the right team member.",
-      "Rather than promising unrealistic sub-second SLAs regardless of external API latency, reliable workflows prioritize validation, clear logging, and straightforward human handoff when a prospect is ready to talk.",
-    ],
-  },
-  {
-    slug: "entity-graph-optimization-geo",
-    type: "Guide",
-    category: "AI Visibility",
-    date: "August 2025",
-    readTime: "7 min read",
-    title: "Entity SEO & Schema Markup in Plain English",
-    excerpt:
-      "How consistent business identity, Schema.org markup, and reputable profiles prevent search engines and AI tools from confusing your brand.",
-    coverImage: "/images/case-studies/night_pipeline.webp",
-    tags: ["Entity SEO", "Schema.org", "Brand Clarity", "GEO"],
-    author: {
-      name: "Technavia Technology",
-      role: "Search & Entity Strategy",
-    },
-    content: [
-      "When two companies share similar names or vague website descriptions, both Google and AI search tools hesitate—or cite the wrong organization entirely.",
-      "Entity SEO is simply making sure your company is unmistakable as one real business: consistent name, headquarters location, core services, and verified third-party profiles connected via clean Schema.org markup.",
-      "Good JSON-LD schema never compensates for weak copy on the visible page, and it is never a magic ranking switch. Think of it as clean machine-readable labels confirming what your page already explains clearly.",
-      "When your homepage, About page, service descriptions, and LinkedIn/Clutch/directory entries align seamlessly, both buyers and automated search systems interpret your expertise with far less ambiguity.",
-    ],
-  },
-  {
-    slug: "nextjs-15-server-components-seo",
-    type: "Guide",
-    category: "Web Engineering",
-    date: "July 2025",
-    readTime: "6 min read",
-    title: "Why Clean HTML & Site Structure Help Both Users and Search Crawlers",
-    excerpt:
-      "How server-rendered content, clear headings, and logical internal links make websites easier to crawl, maintain, and convert.",
-    coverImage: "/images/case-studies/insights_4.webp",
-    tags: ["Site Structure", "Crawlability", "HTML", "Web Performance"],
-    author: {
-      name: "Technavia Technology",
-      role: "Web Architecture",
-    },
-    content: [
-      "When websites depend heavily on complex client-side scripts just to show basic headings and service text, search crawlers and lightweight readers have to work much harder to interpret what the page sells.",
-      "Clean, server-rendered HTML delivers your core headlines, explanations, structured links, and metadata straight in the initial response—improving crawlability and speeding up first impressions on slower connections.",
-      "Just as important as the framework underneath is clear information architecture: distinct URLs for each core service, honest anchor text between related pages, and straightforward paths to get in touch.",
-    ],
-  },
-  {
-    slug: "autonomous-crm-sync-agents",
-    type: "Guide",
-    category: "AI Automations",
-    date: "June 2025",
-    readTime: "7 min read",
-    title: "Connecting Website Enquiries to Your CRM Without Fragile Hacks",
-    excerpt:
-      "Practical patterns for validation, retry handling, and transparent error alerts when integrating forms with third-party business tools.",
-    coverImage: "/images/tech/web_dev_seo.webp",
-    tags: ["CRM Integration", "Webhooks", "Error Handling", "Workflows"],
-    author: {
-      name: "Technavia Technology",
-      role: "Automation Delivery",
-    },
-    content: [
-      "No integration stays healthy automatically forever. Third-party APIs update, rate limits tighten, and form fields evolve over time.",
-      "Instead of claiming workflows never fail, resilient business automation plans for failures cleanly: validate payloads at capture, log submissions safely before downstream steps run, and send clear alerts if an external service rejects an update.",
-      "Combined with straightforward documentation and optional ongoing maintenance, teams gain dependable workflow support without blind spots.",
-    ],
-  },
-];
-
-// Non-indexed editorial drafts previewable at /blogs/drafts/[slug] prior to publication approval
-export const DRAFT_ARTICLES: ArticleItem[] = [
-  {
     slug: "brand-tracking-chatgpt-perplexity-gemini",
-    status: "draft",
+    status: "published",
     type: "Guide",
     category: "AI Visibility",
     date: "December 2026",
@@ -1677,7 +1539,7 @@ export const DRAFT_ARTICLES: ArticleItem[] = [
   },
   {
     slug: "perplexity-ai-ranking-factors",
-    status: "draft",
+    status: "published",
     type: "Guide",
     category: "AI Visibility",
     date: "December 2026",
@@ -1875,7 +1737,144 @@ export const DRAFT_ARTICLES: ArticleItem[] = [
       },
     ],
   },
+  {
+    slug: "ranking-in-chatgpt-perplexity",
+    type: "Guide",
+    category: "AI Visibility",
+    date: "November 2025",
+    readTime: "6 min read",
+    title: "How AEO & GEO Help Businesses Earn Visibility in AI Answers",
+    excerpt:
+      "How clear service explanations, entity consistency, and structured content help ChatGPT, Gemini, and Perplexity understand your business without chasing hype.",
+    coverImage: "/images/office/seo-studio.webp",
+    tags: ["AEO", "GEO", "Entity Clarity", "AI Search", "Perplexity"],
+    featured: true,
+    author: {
+      name: "Technavia Technology",
+      role: "Search & Growth Strategy",
+    },
+    content: [
+      "More business buyers now ask ChatGPT, Gemini, and Perplexity to summarize categories, compare options, and explain who handles specific services before they ever click a website link.",
+      "Unlike classic search rankings, AI answers vary by platform, user prompt phrasing, location, browsing context, and time. Nobody can truthfully promise fixed placement inside generative answers.",
+      "What does consistently improve your odds is Answer Engine Optimization (AEO) paired with Generative Engine Optimization (GEO)—three grounded habits rather than technical tricks.",
+      "First: plain-English service clarity. State who you serve, what problems you solve, where you operate, and how your commercial offer works without hiding behind vague jargon.",
+      "Second: brand and entity consistency. Your website copy, Schema.org markup, LinkedIn, Crunchbase, Clutch, and directory profiles should all tell the exact same factual story.",
+      "Third: consistent benchmark testing. Instead of guessing month to month, track how core buyer prompts mention or describe your business over time alongside real search console impressions and enquiries.",
+    ],
+  },
+  {
+    slug: "core-web-vitals-100-guide",
+    type: "Guide",
+    category: "Web Engineering",
+    date: "October 2025",
+    readTime: "5 min read",
+    title: "Why Website Speed & Core Web Vitals Still Matter for Conversion & SEO",
+    excerpt:
+      "Separating real-world mobile usability from vanity speed scores—and why cleaner, lighter web pages keep visitors long enough to enquire.",
+    coverImage: "/images/case-studies/tools_architecture.webp",
+    tags: ["Core Web Vitals", "Mobile UX", "Technical SEO", "Conversion"],
+    author: {
+      name: "Technavia Technology",
+      role: "Web & Technical SEO",
+    },
+    content: [
+      "Page speed does not guarantee rankings on its own, and chasing an abstract lab score at the expense of real user clarity rarely grows revenue.",
+      "At the same time, bloated scripts, heavy video embeds, and jumping mobile layouts create immediate friction—especially for buyers arriving from mobile search or campaigns.",
+      "Good Core Web Vitals focus on three practical user realities: the main content loads promptly (LCP), taps and menus respond smoothly (INP), and buttons stay steady while loading (CLS).",
+      "In practice, lab diagnostics highlight code bottlenecks cleanly, while Search Console field data confirms how actual visitors experience your site across real devices and networks.",
+      "Trimming unnecessary third-party scripts, optimizing images, and simplifying page structure protects user attention so strong SEO copy actually gets read.",
+    ],
+  },
+  {
+    slug: "automating-b2b-lead-pipeline",
+    type: "Guide",
+    category: "AI Automations",
+    date: "September 2025",
+    readTime: "6 min read",
+    title: "Practical Lead Handling & Workflow Automation for Growing Teams",
+    excerpt:
+      "How prompt enquiry notifications, structured routing, and clean CRM syncing prevent warm prospects from sitting idle in shared inboxes.",
+    coverImage: "/images/case-studies/insights_3.webp",
+    tags: ["Lead Handling", "Workflows", "CRM Sync", "Operations"],
+    author: {
+      name: "Technavia Technology",
+      role: "Growth Systems",
+    },
+    content: [
+      "Improving your Google and AI visibility only delivers commercial returns if your business actually handles the resulting enquiries promptly and cleanly.",
+      "In many growing service businesses, form submissions sit inside shared email folders until someone manually copies contact notes into spreadsheets or a CRM hours later.",
+      "Practical workflow automation solves this without rebuilding your company around complicated software: capture the form payload cleanly, organize key context, send a polite confirmation, and alert the right team member.",
+      "Rather than promising unrealistic sub-second SLAs regardless of external API latency, reliable workflows prioritize validation, clear logging, and straightforward human handoff when a prospect is ready to talk.",
+    ],
+  },
+  {
+    slug: "entity-graph-optimization-geo",
+    type: "Guide",
+    category: "AI Visibility",
+    date: "August 2025",
+    readTime: "7 min read",
+    title: "Entity SEO & Schema Markup in Plain English",
+    excerpt:
+      "How consistent business identity, Schema.org markup, and reputable profiles prevent search engines and AI tools from confusing your brand.",
+    coverImage: "/images/case-studies/night_pipeline.webp",
+    tags: ["Entity SEO", "Schema.org", "Brand Clarity", "GEO"],
+    author: {
+      name: "Technavia Technology",
+      role: "Search & Entity Strategy",
+    },
+    content: [
+      "When two companies share similar names or vague website descriptions, both Google and AI search tools hesitate—or cite the wrong organization entirely.",
+      "Entity SEO is simply making sure your company is unmistakable as one real business: consistent name, headquarters location, core services, and verified third-party profiles connected via clean Schema.org markup.",
+      "Good JSON-LD schema never compensates for weak copy on the visible page, and it is never a magic ranking switch. Think of it as clean machine-readable labels confirming what your page already explains clearly.",
+      "When your homepage, About page, service descriptions, and LinkedIn/Clutch/directory entries align seamlessly, both buyers and automated search systems interpret your expertise with far less ambiguity.",
+    ],
+  },
+  {
+    slug: "nextjs-15-server-components-seo",
+    type: "Guide",
+    category: "Web Engineering",
+    date: "July 2025",
+    readTime: "6 min read",
+    title: "Why Clean HTML & Site Structure Help Both Users and Search Crawlers",
+    excerpt:
+      "How server-rendered content, clear headings, and logical internal links make websites easier to crawl, maintain, and convert.",
+    coverImage: "/images/case-studies/insights_4.webp",
+    tags: ["Site Structure", "Crawlability", "HTML", "Web Performance"],
+    author: {
+      name: "Technavia Technology",
+      role: "Web Architecture",
+    },
+    content: [
+      "When websites depend heavily on complex client-side scripts just to show basic headings and service text, search crawlers and lightweight readers have to work much harder to interpret what the page sells.",
+      "Clean, server-rendered HTML delivers your core headlines, explanations, structured links, and metadata straight in the initial response—improving crawlability and speeding up first impressions on slower connections.",
+      "Just as important as the framework underneath is clear information architecture: distinct URLs for each core service, honest anchor text between related pages, and straightforward paths to get in touch.",
+    ],
+  },
+  {
+    slug: "autonomous-crm-sync-agents",
+    type: "Guide",
+    category: "AI Automations",
+    date: "June 2025",
+    readTime: "7 min read",
+    title: "Connecting Website Enquiries to Your CRM Without Fragile Hacks",
+    excerpt:
+      "Practical patterns for validation, retry handling, and transparent error alerts when integrating forms with third-party business tools.",
+    coverImage: "/images/tech/web_dev_seo.webp",
+    tags: ["CRM Integration", "Webhooks", "Error Handling", "Workflows"],
+    author: {
+      name: "Technavia Technology",
+      role: "Automation Delivery",
+    },
+    content: [
+      "No integration stays healthy automatically forever. Third-party APIs update, rate limits tighten, and form fields evolve over time.",
+      "Instead of claiming workflows never fail, resilient business automation plans for failures cleanly: validate payloads at capture, log submissions safely before downstream steps run, and send clear alerts if an external service rejects an update.",
+      "Combined with straightforward documentation and optional ongoing maintenance, teams gain dependable workflow support without blind spots.",
+    ],
+  },
 ];
+
+// Non-indexed editorial drafts previewable at /blogs/drafts/[slug] prior to publication approval
+export const DRAFT_ARTICLES: ArticleItem[] = [];
 
 // -------------------------------------------------------------
 // HOW WE WORK STEPS

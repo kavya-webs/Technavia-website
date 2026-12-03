@@ -35,6 +35,8 @@ We prioritize sustainable search visibility and clear, conversion-focused web ex
 
 ## Insights & Guides
 
+- [Brand Tracking in ChatGPT, Perplexity & Gemini](https://technaviatechnology.com/blogs/brand-tracking-chatgpt-perplexity-gemini): How to measure unaided AI visibility, share of voice, prominence position, and citations across ChatGPT, Perplexity, and Gemini accurately.
+- [Perplexity AI Ranking Factors: What Matters Most](https://technaviatechnology.com/blogs/perplexity-ai-ranking-factors): PerplexityBot vs Perplexity-User crawl access, answer-first extraction, freshness timestamps, and off-site corroboration.
 - [How AEO & GEO Help Businesses Earn Visibility in AI Answers](https://technaviatechnology.com/blogs/ranking-in-chatgpt-perplexity): Structuring clear facts, FAQs, and entity consistency for AI search evaluation.
 - [Why Website Speed & Core Web Vitals Still Matter for Conversion & SEO](https://technaviatechnology.com/blogs/core-web-vitals-100-guide): Understanding Core Web Vitals in plain English alongside conversion usability.
 - [Practical Lead Handling & Workflow Automation for Growing Teams](https://technaviatechnology.com/blogs/automating-b2b-lead-pipeline): Capturing, organizing, and routing enquiries cleanly so warm leads are handled faster.

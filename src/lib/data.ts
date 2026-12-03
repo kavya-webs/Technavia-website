@@ -132,22 +132,70 @@ export interface ToolItem {
   since: string;
 }
 
+export interface ArticleSectionBlock {
+  id: string;
+  heading: string;
+  paragraphs: string[];
+  bullets?: string[];
+  subheadings?: {
+    heading: string;
+    paragraphs: string[];
+  }[];
+  callout?: {
+    title: string;
+    body: string;
+    tone?: "lime" | "info" | "warning";
+  };
+  table?: {
+    caption?: string;
+    headers: string[];
+    rows: string[][];
+  };
+  chartSvg?: {
+    title: string;
+    caption: string;
+    source: string;
+    svgMarkup: string;
+  };
+}
+
+export interface ArticleSourceCitation {
+  title: string;
+  publisher: string;
+  url: string;
+  publishedDate?: string;
+  retrievedDate: string;
+}
+
 export interface ArticleItem {
   slug: string;
+  status?: "published" | "draft";
   type: string;
   category: "Web Engineering" | "AI Visibility" | "AI Automations";
   date: string;
+  lastUpdated?: string;
+  publishedIso?: string;
+  updatedIso?: string;
   readTime: string;
   title: string;
+  subtitle?: string;
   excerpt: string;
   coverImage: string;
+  coverImageAlt?: string;
   tags: string[];
   featured?: boolean;
   author: {
     name: string;
     role: string;
   };
+  keyTakeaways?: string[];
   content: string[];
+  sections?: ArticleSectionBlock[];
+  faqs?: {
+    question: string;
+    answer: string;
+  }[];
+  sources?: ArticleSourceCitation[];
 }
 
 export interface FaqItem {
@@ -1379,6 +1427,452 @@ export const ARTICLES: ArticleItem[] = [
       "No integration stays healthy automatically forever. Third-party APIs update, rate limits tighten, and form fields evolve over time.",
       "Instead of claiming workflows never fail, resilient business automation plans for failures cleanly: validate payloads at capture, log submissions safely before downstream steps run, and send clear alerts if an external service rejects an update.",
       "Combined with straightforward documentation and optional ongoing maintenance, teams gain dependable workflow support without blind spots.",
+    ],
+  },
+];
+
+// Non-indexed editorial drafts previewable at /blogs/drafts/[slug] prior to publication approval
+export const DRAFT_ARTICLES: ArticleItem[] = [
+  {
+    slug: "brand-tracking-chatgpt-perplexity-gemini",
+    status: "draft",
+    type: "Guide",
+    category: "AI Visibility",
+    date: "December 2026",
+    lastUpdated: "December 3, 2026",
+    publishedIso: "2026-12-03",
+    updatedIso: "2026-12-03",
+    readTime: "7 min read",
+    title: "Brand Tracking in ChatGPT, Perplexity & Gemini",
+    subtitle: "How to monitor AI mentions, share of voice, sentiment, and citations without flawed spot-checks",
+    excerpt:
+      "Measure AI visibility, share of voice, and citations across ChatGPT, Perplexity, and Gemini accurately without branded-prompt bias.",
+    coverImage: "/images/office/seo-studio.webp",
+    coverImageAlt: "Technavia Technology strategy workstation analyzing AI search brand visibility",
+    tags: ["AI Brand Tracking", "ChatGPT", "Perplexity", "Gemini", "GEO", "Share of Voice"],
+    author: {
+      name: "Technavia Technology",
+      role: "Search & GEO Strategy",
+    },
+    keyTakeaways: [
+      "AI brand tracking measures how frequently AI assistants name, rank, describe, and cite your business across a repeatable panel of unbranded buyer questions.",
+      "Keep aided (branded) and unaided (category) prompts strictly separated—counting answers that already contain your brand name inflates visibility scores artificially.",
+      "Before chasing copy rewrites, verify that retrieval crawlers such as OAI-SearchBot, PerplexityBot, and Googlebot can access server-rendered HTML on your site.",
+      "ChatGPT, Perplexity, and Gemini update dynamically by user context and location, so repeatable monthly prompt sets outperform casual one-off searches.",
+    ],
+    content: [
+      "Checking how ChatGPT, Perplexity, or Gemini describes your business is very different from checking a Google keyword ranking. Search engines return ten blue links and expose click and impression data inside Google Search Console. Conversational answer engines typically synthesize a short shortlist of options and often drop links altogether unless grounded web retrieval is triggered.",
+      "If your evaluation consists of opening your personal ChatGPT history and asking about your own company name, you are measuring memory personalization and branded recall—not real discovery performance. This guide lays out a grounded methodology to track brand visibility across ChatGPT, Perplexity, and Gemini consistently.",
+    ],
+    sections: [
+      {
+        id: "what-is-ai-brand-tracking",
+        heading: "What is brand tracking in ChatGPT, Perplexity, and Gemini?",
+        paragraphs: [
+          "AI brand tracking is the structured process of running a fixed set of buyer questions across conversational answer engines to record whether your company is mentioned, how prominently it is positioned, whether sentiment is accurate, and which web URLs are cited as supporting evidence.",
+          "Unlike Google Search Console, answer platforms do not provide an official impression report segmented by every unbranded prompt a user types. Tracking therefore relies on repeatable prompt panels evaluated on a defined cadence, paired with server crawl checks to ensure pages are actually reachable—a foundation also covered in our primer on [how AEO and GEO improve AI brand clarity](/blogs/ranking-in-chatgpt-perplexity).",
+        ],
+        callout: {
+          title: "AI answers vary by context, prompt phrasing, and time",
+          body: "No tool or SEO agency can guarantee a fixed ranking inside generative models. Track directional consistency over a stable prompt library rather than reacting to a single chat transcript.",
+          tone: "lime",
+        },
+      },
+      {
+        id: "why-spot-checks-mislead",
+        heading: "Why do casual manual AI checks produce misleading metrics?",
+        paragraphs: [
+          "Three methodological errors spoil almost every informal audit we inspect. Each error turns real signal into noise and leads teams to celebrate flat performance—or panic over harmless math shifts.",
+        ],
+        subheadings: [
+          {
+            heading: "1. Blending aided and unaided prompts into one score",
+            paragraphs: [
+              "An unaided category query (such as evaluating service providers for commercial web performance) tests whether an assistant discovers you on merit. An aided prompt that already names your company only checks what the assistant says once prompted. Combining both into one visibility percentage exaggerates market presence.",
+            ],
+          },
+          {
+            heading: "2. Treating branded prompts as organic wins",
+            paragraphs: [
+              "Seeing your company summarized favorably when a buyer asks for pricing on your exact brand name confirms accuracy and entity health, not new demand capture. Keep branded accuracy tracking separate from competitive discovery tracking.",
+            ],
+          },
+          {
+            heading: "3. Misreading average position drops after gaining new mentions",
+            paragraphs: [
+              "Imagine your brand was previously cited #1 on only 2 prompts, then expands to #4 on 6 additional prompts. Average numerical rank changes from 1.0 to 3.25—which looks worse on a naive dashboard even though total visibility quadrupled. Always track total mentions and appearance rate beside position.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "core-metrics-to-measure",
+        heading: "Which metrics actually matter when tracking AI visibility?",
+        paragraphs: [
+          "Skip invented aggregate health scores whose weights nobody can explain. Track the five discrete outputs listed below, broken out cleanly per engine (ChatGPT, Perplexity, Gemini) and per prompt type.",
+        ],
+        table: {
+          caption: "Five Core Metrics for AI Brand Tracking Across ChatGPT, Perplexity & Gemini",
+          headers: ["Metric", "What It Measures", "Watch Out For"],
+          rows: [
+            [
+              "Unaided Visibility Rate",
+              "Share of category/problem prompts naming your brand.",
+              "Do not mix branded prompts into this denominator.",
+            ],
+            [
+              "Share of Voice (SoV)",
+              "Your brand mentions vs. named direct competitors on the same panel.",
+              "Verify competitors match actual category rivals, not forums.",
+            ],
+            [
+              "Prominence Position",
+              "Order your brand appears inside synthesized recommendations (1st, 2nd, etc.).",
+              "Read alongside mention count so new mentions don't look like drops.",
+            ],
+            [
+              "Citation Rate & URL Split",
+              "How often the engine links to your domain vs. third-party pages.",
+              "Separately classify owned pages vs. editorial, G2/Clutch, and forums.",
+            ],
+            [
+              "Factual Accuracy & Sentiment",
+              "Whether services, pricing model, and geography match verified reality.",
+              "Check for outdated legacy claims, wrong domains, or name collisions.",
+            ],
+          ],
+        },
+        chartSvg: {
+          title: "Repeatable AI Brand Tracking Architecture",
+          caption: "Keep crawler checks, unbranded prompt panels, branded accuracy checks, and citation classification isolated from each other.",
+          source: "Technavia Article Studio · AEO/GEO Measurement Framework",
+          svgMarkup: `<svg viewBox="0 0 640 240" role="img" aria-label="Four-lane AI brand tracking pipeline showing crawler access, unaided discovery prompts, branded accuracy prompts, and citation audit" style="max-width:100%;height:auto;font-family:var(--font-mono),monospace">
+  <rect x="8" y="14" width="144" height="212" rx="14" fill="#0B0D10" stroke="#D4F542" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="80" y="42" text-anchor="middle" font-size="11" font-weight="700" fill="#D4F542">1. CRAWL ACCESS</text>
+  <text x="80" y="74" text-anchor="middle" font-size="10" fill="#F8F8F5">OAI-SearchBot</text>
+  <text x="80" y="96" text-anchor="middle" font-size="10" fill="#F8F8F5">PerplexityBot</text>
+  <text x="80" y="118" text-anchor="middle" font-size="10" fill="#F8F8F5">Googlebot</text>
+  <text x="80" y="156" text-anchor="middle" font-size="9.5" fill="#A8B0BC">Server HTML &amp;</text>
+  <text x="80" y="172" text-anchor="middle" font-size="9.5" fill="#A8B0BC">robots.txt verified</text>
+
+  <line x1="152" y1="120" x2="168" y2="120" stroke="#D4F542" stroke-width="1.5"/>
+
+  <rect x="168" y="14" width="144" height="212" rx="14" fill="#0B0D10" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="240" y="42" text-anchor="middle" font-size="11" font-weight="700" fill="#7DD3FC">2. UNAIDED PANEL</text>
+  <text x="240" y="74" text-anchor="middle" font-size="10" fill="#F8F8F5">Category queries</text>
+  <text x="240" y="96" text-anchor="middle" font-size="10" fill="#F8F8F5">Problem queries</text>
+  <text x="240" y="118" text-anchor="middle" font-size="10" fill="#F8F8F5">Region qualifiers</text>
+  <text x="240" y="156" text-anchor="middle" font-size="9.5" fill="#A8B0BC">Yields Visibility %</text>
+  <text x="240" y="172" text-anchor="middle" font-size="9.5" fill="#A8B0BC">&amp; Share of Voice</text>
+
+  <line x1="312" y1="120" x2="328" y2="120" stroke="#38BDF8" stroke-width="1.5"/>
+
+  <rect x="328" y="14" width="144" height="212" rx="14" fill="#0B0D10" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.5"/>
+  <text x="400" y="42" text-anchor="middle" font-size="11" font-weight="700" fill="#F8F8F5">3. AIDED CHECKS</text>
+  <text x="400" y="74" text-anchor="middle" font-size="10" fill="#F8F8F5">"[Brand] pricing"</text>
+  <text x="400" y="96" text-anchor="middle" font-size="10" fill="#F8F8F5">"[Brand] reviews"</text>
+  <text x="400" y="118" text-anchor="middle" font-size="10" fill="#F8F8F5">"[Brand] vs X"</text>
+  <text x="400" y="156" text-anchor="middle" font-size="9.5" fill="#A8B0BC">Audits factual</text>
+  <text x="400" y="172" text-anchor="middle" font-size="9.5" fill="#A8B0BC">entity accuracy</text>
+
+  <line x1="472" y1="120" x2="488" y2="120" stroke="#D4F542" stroke-width="1.5"/>
+
+  <rect x="488" y="14" width="144" height="212" rx="14" fill="#0B0D10" stroke="#D4F542" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="560" y="42" text-anchor="middle" font-size="11" font-weight="700" fill="#D4F542">4. CITATION AUDIT</text>
+  <text x="560" y="74" text-anchor="middle" font-size="10" fill="#F8F8F5">Owned URLs</text>
+  <text x="560" y="96" text-anchor="middle" font-size="10" fill="#F8F8F5">Editorial press</text>
+  <text x="560" y="118" text-anchor="middle" font-size="10" fill="#F8F8F5">Directories/UGC</text>
+  <text x="560" y="156" text-anchor="middle" font-size="9.5" fill="#A8B0BC">Separates site work</text>
+  <text x="560" y="172" text-anchor="middle" font-size="9.5" fill="#A8B0BC">from off-site PR</text>
+</svg>`,
+        },
+      },
+      {
+        id: "engine-differences",
+        heading: "How do ChatGPT, Perplexity, and Gemini differ in tracking?",
+        paragraphs: [
+          "Although business buyers move back and forth among all three assistants, each system relies on different crawl controls and grounding paths according to official documentation from OpenAI, Perplexity, and Google.",
+        ],
+        table: {
+          caption: "Official Search Retrieval & Crawler Behavior by Platform",
+          headers: ["Platform", "Search Index Crawler", "Live User Fetcher", "Key Tracking Note"],
+          rows: [
+            [
+              "ChatGPT (OpenAI)",
+              "OAI-SearchBot (separate from GPTBot training crawler)",
+              "ChatGPT-User (on-demand user fetches)",
+              "Blocking GPTBot opts out of model training without removing your site from ChatGPT Search, provided OAI-SearchBot is allowed.",
+            ],
+            [
+              "Perplexity AI",
+              "PerplexityBot (discovery/index crawler)",
+              "Perplexity-User (live answer retrieval)",
+              "Citations lean heavily on inline source attribution, page freshness, and answer extractability across third-party and owned URLs.",
+            ],
+            [
+              "Google Gemini / AI Overviews",
+              "Googlebot (Search index & AI features)",
+              "Shared Google Search serving infrastructure",
+              "Google confirms AI Overviews and AI Mode build on core Search eligibility; blocking Google-Extended does not opt a page out of AI Overviews.",
+            ],
+          ],
+        },
+      },
+      {
+        id: "how-to-build-workflow",
+        heading: "How should your business set up a monthly AI brand tracking routine?",
+        paragraphs: [
+          "You do not need expensive enterprise software just to start tracking honestly. A focused routine combines four monthly checks tied directly to real buyer intent:",
+        ],
+        bullets: [
+          "Verify crawler reachability first: Inspect robots.txt, CDN/WAF rules, and raw served HTML to confirm pages do not depend solely on delayed client-side JavaScript to render core copy.",
+          "Lock a 20-to-35 prompt benchmark set: Draw questions from actual Search Console queries, sales calls, and service comparisons—keeping unaided and branded prompts in separate tabs.",
+          "Inspect the cited URLs, not just brand mentions: When a directory or industry guide outranks you inside citations, updating a generic blog post alone will not fix an off-site authority gap.",
+          "Pair AI checks with traditional metrics: Evaluate organic clicks, Search Console impressions, and qualified enquiries via our [Search Growth Partnership](/services/seo) and [transparent monthly plans](/pricing).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Does blocking GPTBot hide my website from ChatGPT Search?",
+        answer:
+          "No. Per OpenAI's official crawler documentation, GPTBot governs foundation model training while OAI-SearchBot governs inclusion in ChatGPT search results. Disallowing GPTBot keeps your content out of training datasets without blocking OAI-SearchBot search citations.",
+      },
+      {
+        question: "Why doesn't Google Search Console show exact ChatGPT or Perplexity rankings?",
+        answer:
+          "Google Search Console reports impressions, clicks, and positions exclusively across Google Search properties, including Google AI features integrated with Search. Third-party engines such as ChatGPT and Perplexity operate separate retrieval layers and require dedicated prompt testing.",
+      },
+      {
+        question: "Should we add branded prompts to raise our AI visibility percentage?",
+        answer:
+          "No. Adding prompts that already contain your brand name artificially lifts your average visibility score without reflecting how unfamiliar buyers discover you. Keep aided accuracy checks completely separate from unaided category prompts.",
+      },
+      {
+        question: "What happens if an AI assistant cites competitors instead of our site?",
+        answer:
+          "First check whether search bots can fetch plain HTML cleanly without WAF or JavaScript blocks. Next inspect the actual URLs the assistant cited: if third-party directories or comparison pages dominate, strengthen external profile consistency alongside clear [entity SEO and Schema.org foundations](/blogs/entity-graph-optimization-geo).",
+      },
+    ],
+    sources: [
+      {
+        title: "AI Features and Your Website",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+        retrievedDate: "2026-12-03",
+      },
+      {
+        title: "Overview of OpenAI Crawlers (OAI-SearchBot, GPTBot, ChatGPT-User)",
+        publisher: "OpenAI Platform Documentation",
+        url: "https://developers.openai.com/api/docs/bots",
+        retrievedDate: "2026-12-03",
+      },
+      {
+        title: "Perplexity Crawlers (PerplexityBot and Perplexity-User)",
+        publisher: "Perplexity AI Documentation",
+        url: "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+        retrievedDate: "2026-12-03",
+      },
+    ],
+  },
+  {
+    slug: "perplexity-ai-ranking-factors",
+    status: "draft",
+    type: "Guide",
+    category: "AI Visibility",
+    date: "December 2026",
+    lastUpdated: "December 3, 2026",
+    publishedIso: "2026-12-03",
+    updatedIso: "2026-12-03",
+    readTime: "7 min read",
+    title: "Perplexity AI Ranking Factors: What Matters Most",
+    subtitle: "How PerplexityBot and Perplexity-User select sources—and which page signals earn citations",
+    excerpt:
+      "See how PerplexityBot and Perplexity-User retrieve sources, plus the technical, freshness, and citation factors that matter most.",
+    coverImage: "/images/case-studies/night_pipeline.webp",
+    coverImageAlt: "Server pipeline and structured web architecture for Perplexity citation retrieval",
+    tags: ["Perplexity AI", "PerplexityBot", "AEO", "GEO", "Citations", "Technical SEO"],
+    author: {
+      name: "Technavia Technology",
+      role: "Technical SEO & GEO Engineering",
+    },
+    keyTakeaways: [
+      "Perplexity relies on real-time retrieval-augmented generation (RAG) powered by PerplexityBot for indexing and Perplexity-User for live answer fetches.",
+      "Allowing PerplexityBot in robots.txt and serving readable content in initial HTML are hard prerequisites—blocking the crawler prevents Perplexity from indexing page copy.",
+      "Unlike generic brand prose, Perplexity rewards clear answer-first openings, clean heading hierarchy, visible update timestamps with matching schema, and specific verifiable facts.",
+      "High domain authority across Google helps, but independent comparisons, documentation, and third-party directory corroboration heavily influence who gets cited inline.",
+    ],
+    content: [
+      "Perplexity operates differently from classic search engines: every answer is built in real time with numbered inline footnotes pointing directly back to source web pages. Because buyers routinely click those citation pills to verify pricing, technical specs, or vendor credibility, businesses naturally ask what determines whether Perplexity cites their page.",
+      "While Perplexity does not publish a numeric scoring algorithm, its official crawler documentation and observed retrieval behavior point to clear technical, editorial, and off-site foundations that consistently separate cited pages from invisible ones.",
+    ],
+    sections: [
+      {
+        id: "how-perplexity-retrieves-sources",
+        heading: "How does Perplexity choose which websites to rank and cite?",
+        paragraphs: [
+          "Perplexity combines index retrieval with live web fetching and neural reranking. When a user submits a query, the platform retrieves candidate URLs relevant to sub-questions, inspects extractable text passages, evaluates freshness and source reliability, and synthesizes a concise answer with numbered inline citations.",
+          "Notice the critical prerequisite: if a firewall, aggressive bot filter, or client-side rendering delay blocks crawlers from reading your page text at HTTP fetch time, no keyword tweak can win the citation. Keeping clean server-rendered HTML—just as we detail in our guide on [clean HTML structure and site speed](/blogs/nextjs-15-server-components-seo)—is step one.",
+        ],
+        chartSvg: {
+          title: "How Perplexity Moves From Query to Inline Citation",
+          caption: "Technical crawlability and initial HTML readability filter candidates before editorial extractability is ever evaluated.",
+          source: "Perplexity Official Crawler Docs & Technavia Technical GEO Audit Workflow",
+          svgMarkup: `<svg viewBox="0 0 640 210" role="img" aria-label="Four stage Perplexity retrieval pipeline: Query Expansion, PerplexityBot Crawl Check, Passage Extraction and Freshness Reranking, Inline Citation Output" style="max-width:100%;height:auto;font-family:var(--font-mono),monospace">
+  <rect x="10" y="25" width="142" height="160" rx="14" fill="#0B0D10" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.5"/>
+  <text x="81" y="55" text-anchor="middle" font-size="10.5" font-weight="700" fill="#7DD3FC">STAGE 01</text>
+  <text x="81" y="82" text-anchor="middle" font-size="11" font-weight="700" fill="#F8F8F5">Sub-Query</text>
+  <text x="81" y="98" text-anchor="middle" font-size="11" font-weight="700" fill="#F8F8F5">Retrieval</text>
+  <text x="81" y="132" text-anchor="middle" font-size="9.5" fill="#A8B0BC">Splits intent into</text>
+  <text x="81" y="148" text-anchor="middle" font-size="9.5" fill="#A8B0BC">focused web lookups</text>
+
+  <path d="M154 105 L170 105" stroke="#D4F542" stroke-width="2"/>
+
+  <rect x="170" y="25" width="142" height="160" rx="14" fill="#0B0D10" stroke="#D4F542" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="241" y="55" text-anchor="middle" font-size="10.5" font-weight="700" fill="#D4F542">STAGE 02</text>
+  <text x="241" y="82" text-anchor="middle" font-size="11" font-weight="700" fill="#F8F8F5">Crawler &amp; HTML</text>
+  <text x="241" y="98" text-anchor="middle" font-size="11" font-weight="700" fill="#F8F8F5">Access Gate</text>
+  <text x="241" y="132" text-anchor="middle" font-size="9.5" fill="#A8B0BC">PerplexityBot allowed;</text>
+  <text x="241" y="148" text-anchor="middle" font-size="9.5" fill="#A8B0BC">raw text in HTML</text>
+
+  <path d="M314 105 L330 105" stroke="#D4F542" stroke-width="2"/>
+
+  <rect x="330" y="25" width="142" height="160" rx="14" fill="#0B0D10" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.5"/>
+  <text x="401" y="55" text-anchor="middle" font-size="10.5" font-weight="700" fill="#7DD3FC">STAGE 03</text>
+  <text x="401" y="82" text-anchor="middle" font-size="11" font-weight="700" fill="#F8F8F5">Freshness &amp;</text>
+  <text x="401" y="98" text-anchor="middle" font-size="11" font-weight="700" fill="#F8F8F5">Fact Extraction</text>
+  <text x="401" y="132" text-anchor="middle" font-size="9.5" fill="#A8B0BC">Direct definitions,</text>
+  <text x="401" y="148" text-anchor="middle" font-size="9.5" fill="#A8B0BC">tables &amp; dateModified</text>
+
+  <path d="M474 105 L490 105" stroke="#D4F542" stroke-width="2"/>
+
+  <rect x="490" y="25" width="142" height="160" rx="14" fill="#0B0D10" stroke="#D4F542" stroke-opacity="0.65" stroke-width="1.5"/>
+  <text x="561" y="55" text-anchor="middle" font-size="10.5" font-weight="700" fill="#D4F542">STAGE 04</text>
+  <text x="561" y="82" text-anchor="middle" font-size="11" font-weight="700" fill="#F8F8F5">Inline Source</text>
+  <text x="561" y="98" text-anchor="middle" font-size="11" font-weight="700" fill="#F8F8F5">Footnote Link</text>
+  <text x="561" y="132" text-anchor="middle" font-size="9.5" fill="#A8B0BC">Attributed domain</text>
+  <text x="561" y="148" text-anchor="middle" font-size="9.5" fill="#A8B0BC">next to specific claim</text>
+</svg>`,
+        },
+      },
+      {
+        id: "perplexitybot-vs-perplexity-user",
+        heading: "PerplexityBot vs. Perplexity-User: Why crawler access comes first",
+        paragraphs: [
+          "According to Perplexity's official crawler documentation, the platform relies on two distinct user agents—neither of which is used to pre-train foundation models, and both of which publish verifiable JSON IP lists.",
+        ],
+        table: {
+          caption: "Perplexity User Agents & Robots.txt Behavior",
+          headers: ["User Agent", "Primary Purpose", "Robots.txt Handling", "Impact If Blocked"],
+          rows: [
+            [
+              "PerplexityBot",
+              "Indexing & surfacing websites across Perplexity search answers.",
+              "Honours robots.txt strictly (Allow / Disallow updates within ~24h).",
+              "Your domain may still appear by name or headline only, without indexed body text or deep citations.",
+            ],
+            [
+              "Perplexity-User",
+              "Real-time page visits triggered when an individual user asks a direct question.",
+              "Follows live user action rather than scheduled background crawling.",
+              "WAF / Cloudflare bot challenges blocking its IPs cause timeouts and dropped live answers.",
+            ],
+          ],
+        },
+        callout: {
+          title: "Watch silent CDN and security rule blocks",
+          body: "Many teams allow PerplexityBot in robots.txt while an overly strict WAF rule challenges automated fetchers at the server edge. Confirm real HTTP 200 delivery in server logs.",
+          tone: "warning",
+        },
+      },
+      {
+        id: "what-factors-matter-most",
+        heading: "Which on-page and off-site signals matter most for Perplexity?",
+        paragraphs: [
+          "Once retrieval access and indexation are confirmed, four practical qualities decide whether Perplexity lifts your passage cleanly instead of skipping to a competitor or third-party roundup.",
+        ],
+        subheadings: [
+          {
+            heading: "1. Answer-first openings and self-contained passages",
+            paragraphs: [
+              "Avoid delaying the main point behind three paragraphs of scene-setting prose. Open major H2 sections with a crisp 40-to-60 word factual answer that names the entity or product explicitly next to its capability so lifted sentences still make sense outside the full article.",
+            ],
+          },
+          {
+            heading: "2. Factual specificity backed by primary citations",
+            paragraphs: [
+              "Vague marketing adjectives cannot be cited cleanly as evidence. Concrete definitions, exact pricing or technical constraints, transparent methodologies, and inline attributions to Tier 1 primary sources give answer engines verifiable statements to quote.",
+            ],
+          },
+          {
+            heading: "3. Real freshness signals and matching schema dates",
+            paragraphs: [
+              "For rapidly moving software, search, and AI topics, up-to-date content carries visible weight. Display accurate publication and update dates on the visible page and mirror them honestly inside BlogPosting JSON-LD (datePublished and dateModified) only when meaningful material changes occur.",
+            ],
+          },
+          {
+            heading: "4. Corroboration across third-party sources",
+            paragraphs: [
+              "Perplexity rarely treats a brand's own sales page as sole proof for subjective queries like 'best provider' comparisons. Consistent entity profiles across LinkedIn, Crunchbase, Clutch, and credible independent articles corroborate what your own website claims—without relying on spammy directory dumps.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "what-does-not-work",
+        heading: "What myths waste time when optimizing for Perplexity?",
+        paragraphs: [
+          "Just as Google Search Central explicitly clarifies for AI search features, there is no secret Perplexity meta tag or special markdown trick that overrides weak page substance. Several popular shortcuts backfire directly:",
+        ],
+        bullets: [
+          "Creating dozens of near-identical location or synonym pages: Scaled thin pages trigger spam filters rather than citation trust.",
+          "Assuming an llms.txt file replaces crawlable HTML: llms.txt can serve as a helpful index summary, yet crawlers still inspect real rendered page content and structured markup.",
+          "Faking dateModified timestamps without substantive edits: Manipulating schema dates while leaving stale facts creates trust mismatches that hurt long-term authority.",
+          "Separating AI optimization from real SEO and conversion UX: If you want structured ongoing implementation, review our [Search Growth Partnership](/services/seo), [entity and Schema.org guide](/blogs/entity-graph-optimization-geo), or [monthly engagement scope](/pricing).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Does ranking #1 on Google guarantee a Perplexity citation?",
+        answer:
+          "No. Perplexity blends traditional web retrieval with neural reranking focused on passage relevance, freshness, and source clarity. Strong Google SEO is a major head start, yet structured, clearly sourced mid-ranking pages frequently earn citations over vague top-ranking pages.",
+      },
+      {
+        question: "Should I allow PerplexityBot in robots.txt?",
+        answer:
+          "Yes, if you want Perplexity to index full page copy and cite your guides with direct links. Per Perplexity's documentation, PerplexityBot is used strictly for search indexing rather than training foundation models.",
+      },
+      {
+        question: "Does Perplexity use structured data like Schema.org JSON-LD?",
+        answer:
+          "Structured JSON-LD (BlogPosting, Organization, BreadcrumbList, and visible FAQPage markup) helps clarify entity relationships, authorship, and update timestamps when those details visibly appear on the page.",
+      },
+      {
+        question: "How long does it take for robots.txt updates to affect Perplexity?",
+        answer:
+          "According to Perplexity's official crawler documentation, changes made to robots.txt directives typically take up to 24 hours to be reflected across their indexing systems.",
+      },
+    ],
+    sources: [
+      {
+        title: "Perplexity Crawlers Documentation (PerplexityBot & Perplexity-User)",
+        publisher: "Perplexity AI",
+        url: "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+        retrievedDate: "2026-12-03",
+      },
+      {
+        title: "AI Features and Your Website",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+        retrievedDate: "2026-12-03",
+      },
+      {
+        title: "Creating Helpful, Reliable, People-First Content",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+        retrievedDate: "2026-12-03",
+      },
     ],
   },
 ];

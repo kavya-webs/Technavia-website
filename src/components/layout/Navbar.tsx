@@ -146,6 +146,7 @@ export function Navbar() {
   };
 
   const isServicesActive = pathname.startsWith("/services");
+  const isPricingActive = pathname.startsWith("/pricing");
   const isResultsActive =
     pathname.startsWith("/results") ||
     pathname.startsWith("/case-studies") ||
@@ -177,8 +178,8 @@ export function Navbar() {
           />
         </Link>
 
-        {/* Desktop Navigation Links - Exact 5 Center Slots (No crowding or wrapping) */}
-        <nav className="hidden md:flex items-center gap-1 lg:gap-2">
+        {/* Desktop Navigation Links - Clean Single-Row Center Nav */}
+        <nav className="hidden md:flex items-center gap-0.5 lg:gap-1.5">
           {/* Slot 1: Services Dropdown */}
           <div
             className="relative"
@@ -187,7 +188,7 @@ export function Navbar() {
           >
             <Link
               href="/services"
-              className={`relative px-3 lg:px-4 py-2 rounded-full text-xs lg:text-sm font-medium transition-all duration-200 flex items-center gap-1.5 cursor-pointer ${
+              className={`relative px-2.5 lg:px-3.5 py-2 rounded-full text-xs lg:text-sm font-medium transition-all duration-200 flex items-center gap-1.5 cursor-pointer whitespace-nowrap ${
                 isServicesActive
                   ? "text-[#D4F542]"
                   : "text-[#F8F8F5] hover:bg-white hover:text-black"
@@ -244,7 +245,7 @@ export function Navbar() {
                     );
                   })}
 
-                  <div className="pt-2 mt-1 border-t border-white/[0.08] px-3 py-2 flex items-center justify-between">
+                  <div className="pt-2 mt-1 border-t border-white/[0.08] px-3 py-2 flex items-center justify-between gap-2">
                     <Link
                       href="/services"
                       className="text-xs font-mono text-[#D4F542] hover:underline flex items-center gap-1.5"
@@ -252,14 +253,32 @@ export function Navbar() {
                       <span>Compare All Services</span>
                       <span>→</span>
                     </Link>
-                    <span className="text-[10px] font-mono text-[#A8B0BC] uppercase">SEO · AEO · GEO FIRST</span>
+                    <Link
+                      href="/pricing"
+                      className="text-[11px] font-mono text-white/80 hover:text-[#D4F542] uppercase transition-colors"
+                    >
+                      Pricing →
+                    </Link>
                   </div>
                 </div>
               </div>
             )}
           </div>
 
-          {/* Slot 2: Results Dropdown */}
+          {/* Slot 2: Pricing */}
+          <Link
+            href="/pricing"
+            className={`relative px-2.5 lg:px-3.5 py-2 rounded-full text-xs lg:text-sm font-medium transition-all duration-200 text-[#F8F8F5] hover:bg-white hover:text-black flex flex-col items-center whitespace-nowrap ${
+              isPricingActive ? "text-[#D4F542]" : ""
+            }`}
+          >
+            <span>Pricing</span>
+            {isPricingActive && (
+              <span className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 w-1.5 h-1.5 rounded-full bg-[#D4F542] shadow-[0_0_8px_#D4F542]" />
+            )}
+          </Link>
+
+          {/* Slot 3: Results Dropdown */}
           <div
             className="relative"
             onMouseEnter={handleResultsEnter}
@@ -267,7 +286,7 @@ export function Navbar() {
           >
             <Link
               href="/results"
-              className={`relative px-3 lg:px-4 py-2 rounded-full text-xs lg:text-sm font-medium transition-all duration-200 flex items-center gap-1.5 cursor-pointer ${
+              className={`relative px-2.5 lg:px-3.5 py-2 rounded-full text-xs lg:text-sm font-medium transition-all duration-200 flex items-center gap-1.5 cursor-pointer whitespace-nowrap ${
                 isResultsActive
                   ? "text-[#D4F542]"
                   : "text-[#F8F8F5] hover:bg-white hover:text-black"
@@ -325,10 +344,10 @@ export function Navbar() {
             )}
           </div>
 
-          {/* Slot 3: How We Work */}
+          {/* How We Work */}
           <Link
             href="/process"
-            className={`relative px-3 lg:px-4 py-2 rounded-full text-xs lg:text-sm font-medium transition-all duration-200 text-[#F8F8F5] hover:bg-white hover:text-black flex flex-col items-center whitespace-nowrap ${
+            className={`relative px-2.5 lg:px-3.5 py-2 rounded-full text-xs lg:text-sm font-medium transition-all duration-200 text-[#F8F8F5] hover:bg-white hover:text-black flex flex-col items-center whitespace-nowrap ${
               isProcessActive ? "text-[#D4F542]" : ""
             }`}
           >
@@ -338,10 +357,10 @@ export function Navbar() {
             )}
           </Link>
 
-          {/* Slot 4: Insights */}
+          {/* Insights */}
           <Link
             href="/blogs"
-            className={`relative px-3 lg:px-4 py-2 rounded-full text-xs lg:text-sm font-medium transition-all duration-200 text-[#F8F8F5] hover:bg-white hover:text-black flex flex-col items-center whitespace-nowrap ${
+            className={`relative px-2.5 lg:px-3.5 py-2 rounded-full text-xs lg:text-sm font-medium transition-all duration-200 text-[#F8F8F5] hover:bg-white hover:text-black flex flex-col items-center whitespace-nowrap ${
               isBlogsActive ? "text-[#D4F542]" : ""
             }`}
           >
@@ -351,7 +370,7 @@ export function Navbar() {
             )}
           </Link>
 
-          {/* Slot 5: Company Dropdown */}
+          {/* Company Dropdown */}
           <div
             className="relative"
             onMouseEnter={handleCompanyEnter}
@@ -359,7 +378,7 @@ export function Navbar() {
           >
             <Link
               href="/about"
-              className={`relative px-3 lg:px-4 py-2 rounded-full text-xs lg:text-sm font-medium transition-all duration-200 flex items-center gap-1.5 cursor-pointer ${
+              className={`relative px-2.5 lg:px-3.5 py-2 rounded-full text-xs lg:text-sm font-medium transition-all duration-200 flex items-center gap-1.5 cursor-pointer whitespace-nowrap ${
                 isCompanyActive
                   ? "text-[#D4F542]"
                   : "text-[#F8F8F5] hover:bg-white hover:text-black"
@@ -499,18 +518,41 @@ export function Navbar() {
                       <span className="text-[11px] text-white/60 leading-tight">{sub.desc}</span>
                     </Link>
                   ))}
-                  <Link
-                    href="/services"
-                    onClick={() => setMobileMenuOpen(false)}
-                    className="text-xs font-mono text-[#D4F542] hover:underline pt-1.5 pl-1"
-                  >
-                    Compare All Services →
-                  </Link>
+                  <div className="flex items-center justify-between pt-1.5 pl-1">
+                    <Link
+                      href="/services"
+                      onClick={() => setMobileMenuOpen(false)}
+                      className="text-xs font-mono text-[#D4F542] hover:underline"
+                    >
+                      Compare All Services →
+                    </Link>
+                    <Link
+                      href="/pricing"
+                      onClick={() => setMobileMenuOpen(false)}
+                      className="text-xs font-mono text-white/80 hover:text-[#D4F542]"
+                    >
+                      Pricing →
+                    </Link>
+                  </div>
                 </div>
               )}
             </div>
 
-            {/* 2. Results Accordion */}
+            {/* 2. Pricing */}
+            <Link
+              href="/pricing"
+              onClick={() => setMobileMenuOpen(false)}
+              className={`flex items-center justify-between text-xl font-tight font-medium py-3 min-h-[48px] border-b border-white/[0.06] transition-colors ${
+                isPricingActive ? "text-[#D4F542]" : "text-white/90 hover:text-white"
+              }`}
+            >
+              <span>Pricing</span>
+              {isPricingActive && (
+                <span className="w-2 h-2 rounded-full bg-[#D4F542] shadow-[0_0_8px_#D4F542]" />
+              )}
+            </Link>
+
+            {/* 3. Results Accordion */}
             <div className="border-b border-white/[0.06] pb-1">
               <div className="flex items-center justify-between min-h-[48px] py-2">
                 <Link

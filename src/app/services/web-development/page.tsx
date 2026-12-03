@@ -77,27 +77,27 @@ const LIVE_BUILDS = [
   {
     slug: "seravolve",
     client: "Seravolve",
-    category: "D2C SKINCARE E-COMMERCE",
-    metric: "Production Storefront · Shopify Architecture",
-    summary: "Interactive 3-step skincare quiz and routine shopping experience engineered around mobile clarity and product education.",
+    category: "D2C SKINCARE · SHOPIFY BUILD",
+    metric: "184 ms TTFB · 1.96 s FCP · 3-Step Quiz",
+    summary: "Built from zero into a live D2C skincare store with interactive 3-step skin chemistry matching and guided routines.",
     previewImg: "/images/results/seravolve.webp",
     liveUrl: "https://seravolve.com/",
   },
   {
     slug: "tg-media",
-    client: "TG media",
-    category: "B2B GROWTH AGENCY",
-    metric: "Interactive Showcase · Concept Demo Build",
-    summary: "High-contrast digital showcase with case presentation and streamlined lead intake designed for agency prospects.",
+    client: "TGmedia",
+    category: "MARKETING AGENCY · NEXT.JS MIRROR",
+    metric: "30 ms Edge TTFB · 2.94 s Load · 0 Errors",
+    summary: "Built from zero as a Next.js agency flagship with creator showcases and streamlined intake (client-authorized hosted mirror).",
     previewImg: "/images/results/tg_media.webp",
     liveUrl: "https://marketing-agency-neon.vercel.app/",
   },
   {
     slug: "cosmo-solor",
-    client: "COSMO SOLOR",
-    category: "RENEWABLE ENERGY",
-    metric: "Commercial Platform · Concept Demo Build",
-    summary: "Clean informational and enquiry platform structuring commercial solar offerings and consultation paths clearly.",
+    client: "CosmoSolar",
+    category: "RENEWABLE ENERGY · NEXT.JS MIRROR",
+    metric: "30 ms Edge TTFB · 2.48 s Load · 26 Requests",
+    summary: "July 2026 clean-energy platform built in Next.js with structured solar solution hubs (client-authorized hosted mirror).",
     previewImg: "/images/results/cosmo_solor.webp",
     liveUrl: "https://concept-cosmoenergy.vercel.app/",
   },
@@ -418,14 +418,16 @@ export default function WebDevelopmentPage() {
           <div className="max-w-2xl mx-auto w-full rounded-2xl bg-[#14161A]/80 border border-[#D4F542]/30 px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div className="flex items-center gap-2.5 text-xs sm:text-sm text-[#F8F8F5]">
               <Sparkles className="w-4 h-4 text-[#D4F542] shrink-0" aria-hidden="true" />
-              <span>Want consistent organic visibility alongside a stronger website?</span>
+              <span>Looking for Growth &amp; Conversion optimization (₹35,000/mo) or a custom website quote?</span>
             </div>
-            <Link
-              href="/services/seo"
-              className="font-mono text-xs text-[#D4F542] hover:underline font-semibold shrink-0"
-            >
-              Explore Search Growth Partnership →
-            </Link>
+            <div className="flex flex-wrap items-center gap-4 font-mono text-xs shrink-0">
+              <Link href="/pricing" className="text-[#D4F542] hover:underline font-semibold">
+                View Pricing →
+              </Link>
+              <Link href="/services/seo" className="text-white/80 hover:text-[#D4F542]">
+                Search Growth →
+              </Link>
+            </div>
           </div>
         </div>
       </section>

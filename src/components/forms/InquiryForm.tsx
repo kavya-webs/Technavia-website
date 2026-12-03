@@ -27,8 +27,12 @@ export function InquiryForm({
 
   // Determine initial service from query param or prop
   const paramService = searchParams.get("service") || searchParams.get("type");
+  const paramPlan = searchParams.get("plan");
   const initialService: ServiceType = (() => {
     if (paramService) {
+      if (paramService.includes("custom") || paramService.includes("multi")) {
+        return "Multiple Growth Capabilities";
+      }
       if (paramService.includes("seo") || paramService.includes("llm") || paramService.includes("aeo") || paramService.includes("geo") || paramService.includes("growth")) {
         return "Search Growth Partnership (SEO, AEO & GEO)";
       }
@@ -116,7 +120,11 @@ export function InquiryForm({
           websiteUrl: websiteUrl.trim(),
           services: [selectedService],
           bottleneck: bottleneck.trim() || undefined,
-          projectBrief: bottleneck.trim() ? `Bottleneck: ${bottleneck.trim()}` : "Growth consultation requested",
+          projectBrief: bottleneck.trim()
+            ? `${paramPlan ? `[Plan: ${paramPlan}] ` : ""}Bottleneck: ${bottleneck.trim()}`
+            : paramPlan
+              ? `Pricing enquiry for plan: ${paramPlan}`
+              : "Growth consultation requested",
           sourcePage,
           utm_source: utmSource,
           utm_medium: utmMedium,

@@ -63,7 +63,7 @@ export function EvidenceScreenshotFrame({
           <button
             type="button"
             onClick={() => setIsOpen(true)}
-            className="relative aspect-[16/7] w-full bg-white overflow-hidden group cursor-zoom-in block text-left"
+            className="relative aspect-[16/7] w-full bg-[#F7F8FA] overflow-hidden group cursor-zoom-in block text-left"
             aria-label={`Open full size screenshot: ${slot.title}`}
           >
             <Image

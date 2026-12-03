@@ -60,34 +60,54 @@ const RESULT_SERVICE_MAP: Record<
   string,
   Array<{ label: string; href: string }>
 > = {
+  "seravolve-seo": [
+    {
+      label: "Explore Search Growth Partnership →",
+      href: "/services/seo",
+    },
+    {
+      label: "View Seravolve Web Dev Case Study →",
+      href: "/results/seravolve",
+    },
+  ],
   seravolve: [
     {
       label: "Explore Website Development →",
       href: "/services/web-development",
     },
     {
+      label: "View Seravolve SEO Case Study →",
+      href: "/results/seravolve-seo",
+    },
+  ],
+  "tg-media-seo": [
+    {
       label: "Explore Search Growth Partnership →",
       href: "/services/seo",
     },
-  ],
-  "cosmo-solor": [
     {
-      label: "Explore Search Growth (SEO, AEO & GEO) →",
-      href: "/services/seo",
-    },
-    {
-      label: "Explore Website Development →",
-      href: "/services/web-development",
+      label: "View TGmedia Web Dev Case Study →",
+      href: "/results/tg-media",
     },
   ],
   "tg-media": [
     {
-      label: "Explore AI & Workflow Automation →",
-      href: "/services/ai-automations",
+      label: "Explore Website Development →",
+      href: "/services/web-development",
     },
+    {
+      label: "View TGmedia SEO Case Study →",
+      href: "/results/tg-media-seo",
+    },
+  ],
+  "cosmo-solor": [
     {
       label: "Explore Website Development →",
       href: "/services/web-development",
+    },
+    {
+      label: "Explore Search Growth (SEO, AEO & GEO) →",
+      href: "/services/seo",
     },
   ],
 };
@@ -106,7 +126,12 @@ export default async function ResultDetailPage({
 
   const serviceLinks =
     RESULT_SERVICE_MAP[res.id] || RESULT_SERVICE_MAP.seravolve;
-  const otherResults = RESULTS.filter((r) => r.id !== res.id);
+  const relatedByCategory = RESULTS.filter(
+    (r) => r.category === res.category && r.id !== res.id
+  );
+  const companionResult = res.companionSlug
+    ? RESULTS.find((r) => r.id === res.companionSlug)
+    : undefined;
   const relatedArticles = ARTICLES.filter((a) =>
     res.relatedArticleSlugs.includes(a.slug)
   );
@@ -151,9 +176,21 @@ export default async function ResultDetailPage({
 
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
           <div className="max-w-3xl">
-            <span className="text-xs font-mono text-[#D4F542] uppercase tracking-widest font-semibold">
-              PROJECT {res.num} / 03 · {res.packageUsed}
-            </span>
+            <div className="flex flex-wrap items-center gap-3 mb-2">
+              <Link
+                href={`/case-studies?category=${encodeURIComponent(res.category)}`}
+                className={`px-3 py-1 rounded-full border text-[11px] font-mono font-bold uppercase tracking-wider transition-colors ${
+                  res.category === "SEO"
+                    ? "bg-[#D4F542] text-[#0B0D10] border-[#D4F542] hover:bg-[#e1fa6e]"
+                    : "bg-[#38BDF8]/15 text-[#7DD3FC] border-[#38BDF8]/45 hover:bg-[#38BDF8]/25"
+                }`}
+              >
+                {res.category}
+              </Link>
+              <span className="text-xs font-mono text-[#D4F542] uppercase tracking-widest font-semibold">
+                CASE STUDY {res.num} / {String(RESULTS.length).padStart(2, "0")} · {res.packageUsed}
+              </span>
+            </div>
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-tight font-semibold text-[#F8F8F5] tracking-tight leading-[0.98] mt-3">
               {res.client}
             </h1>
@@ -448,9 +485,11 @@ export default async function ResultDetailPage({
         </div>
       </section>
 
-      {/* Post-Dossier Verification, Other Case Studies, FAQs & Related Blueprints */}
+      {/* Post-Dossier Verification, Related Category Case Studies, FAQs & Insights */}
       <CaseStudyTrustSection
-        otherResults={otherResults}
+        currentCategory={res.category}
+        otherResults={relatedByCategory}
+        companionResult={companionResult}
         faqs={relatedFaqs}
         articles={relatedArticles}
       />

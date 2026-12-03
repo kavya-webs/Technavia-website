@@ -80,14 +80,14 @@ export const FAQ_CLUSTERS: FaqCluster[] = [
         num: 7,
         question: "How do pricing and commercial scope work at Technavia?",
         answer:
-          "Our Search Growth Partnership is structured as a recurring monthly engagement, with the scope and monthly investment tailored to your industry competition, current website condition, target regions, and growth priorities. Website Development and AI & Workflow Automation are scoped separately as projects based on the specific pages, integrations, or workflows your business needs.",
+          "Technavia offers clear monthly plans on our Pricing page: Search Visibility at ₹25,000/month (SEO, AEO, GEO & reporting) and Growth & Conversion at ₹35,000/month (adding greater execution capacity and ongoing conversion-focused website optimization based on agreed scope). Custom Growth Systems, new website builds, and AI automation projects are scoped separately based on requirements.",
       },
       {
         id: "q8",
         num: 8,
-        question: "Do you sell fixed SEO tiers or cookie-cutter monthly bundles?",
+        question: "How do businesses choose between Search Visibility, Growth & Conversion, and Custom Growth Systems?",
         answer:
-          "No. Different businesses start from very different technical baselines, market competition levels, and buyer research journeys. After reviewing your website and goals, we recommend a practical monthly Search Growth scope aligned to what will actually move the needle for your business rather than forcing you into a generic checklist.",
+          "Choose Search Visibility if your existing website works well and you want structured SEO, AEO, and GEO momentum; choose Growth & Conversion if your site drives important leads and needs ongoing conversion optimization alongside search growth; or choose Custom Growth Systems if you need custom website development, CRM/API integrations, or AI workflow automation.",
       },
       {
         id: "q9",

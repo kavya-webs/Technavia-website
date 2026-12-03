@@ -34,9 +34,14 @@ export interface CaseStudyStrategyPhase {
   items: { label: string; detail: string }[];
 }
 
+export type CaseStudyCategory = "SEO" | "WEBSITE DEVELOPMENT" | "BUSINESS AUTOMATION";
+
 export interface ResultItem {
   id: string;
   num: string;
+  category: CaseStudyCategory;
+  companionSlug?: string;
+  engagementScope: string;
   client: string;
   industry: string;
   year: string;
@@ -148,9 +153,9 @@ export const WORKFLOWS: WorkflowItem[] = [
     result: "Steadier qualified search impressions, clearer AI brand comprehension, and sustainable enquiry growth.",
     img: "/images/office/seo-studio.webp",
     caseStudy: {
-      client: "COSMO SOLOR",
-      metric: "Search Structure · Platform Demo",
-      quote: "Restructured commercial solar offerings, mobile layout, and entity clarity into one cohesive platform.",
+      client: "Seravolve & TGmedia",
+      metric: "June – Oct 2026 · Zero to Growth",
+      quote: "Built search visibility from zero—scaling Seravolve to 1.2K keywords (DR 32) and TGmedia to 13.4K monthly traffic (DR 29).",
     },
   },
   {
@@ -175,9 +180,9 @@ export const WORKFLOWS: WorkflowItem[] = [
     result: "Faster mobile experiences, clearer product/service positioning, and smoother enquiry paths.",
     img: "/images/case-studies/insights_4.webp",
     caseStudy: {
-      client: "Seravolve",
-      metric: "Interactive Quiz · Production Store",
-      quote: "Structured a 3-step skincare quiz and routine storefront experience tailored to mobile shoppers.",
+      client: "Seravolve & CosmoSolar",
+      metric: "Shopify & Next.js · Live Telemetry",
+      quote: "Launched Seravolve's 3-step skincare quiz storefront (184 ms TTFB) and CosmoSolar's Next.js clean-energy build (30 ms edge TTFB).",
     },
   },
   {
@@ -202,9 +207,9 @@ export const WORKFLOWS: WorkflowItem[] = [
     result: "Consistent enquiry handling, cleaner CRM records, and fewer dropped follow-ups.",
     img: "/images/case-studies/insights_3.webp",
     caseStudy: {
-      client: "TG media",
-      metric: "Interactive Showcase · Lead Flow Demo",
-      quote: "Built a self-hosted agency showcase concept pairing rich media framing with streamlined intake.",
+      client: "B2B Lead Intake Architecture",
+      metric: "Scoped Workflow · CRM Sync",
+      quote: "Structured webhook capture, CRM logging, and instant team notifications engineered around existing client tools.",
     },
   },
 ];
@@ -214,467 +219,725 @@ export const WORKFLOWS: WorkflowItem[] = [
 // -------------------------------------------------------------
 export const RESULTS: ResultItem[] = [
   {
-    id: "seravolve",
+    id: "seravolve-seo",
     num: "01",
+    category: "SEO",
+    companionSlug: "seravolve",
+    engagementScope: "Website Development + SEO from zero (June – Oct 2026)",
     client: "Seravolve",
-    industry: "D2C E-COMMERCE",
-    year: "2025",
-    badge: "PRODUCTION BUILD · D2C SKINCARE",
-    headline: "Interactive 3-step skincare quiz and routine shopping experience built around mobile clarity.",
-    metric: "PRODUCTION",
-    metricSub: "GUIDED STOREFRONT UX",
-    summary: "Built a structured 3-step skincare quiz, guided routine flow, and cleaner product-page hierarchy.",
-    before: "Heavy storefront template with unguided collection browsing and unnecessary mobile friction.",
-    after: "Guided skincare routine builder with cleaner mobile flows and search-ready product structure.",
-    workflowUsed: "WEBSITE DEV + UX",
+    industry: "D2C SKINCARE",
+    year: "2026",
+    badge: "SEO CASE STUDY · JUNE – OCT 2026",
+    headline: "From 0 organic traffic and 1 keyword in June 2026 to 1.2K ranked keywords and 1.5K monthly visits by October.",
+    metric: "1 → 1.2K",
+    metricSub: "RANKED KEYWORDS (JUNE – OCT 2026)",
+    summary: "Scaled search authority and organic skincare discovery from a zero-traffic starting point (DR 4.3 to DR 32, 0 to 1.5K monthly traffic).",
+    before: "June 2026 baseline: DR 4.3, 18 backlinks across 17 domains, 1 keyword, and 0 estimated organic traffic.",
+    after: "October 2026 Ahrefs: DR 32 (+1), 8K backlinks across 2K domains, 1.2K keywords, and 1.5K traffic ($1.2K value).",
+    workflowUsed: "SEARCH GROWTH · SEO + AEO",
     highlights: [
-      "3-Step Skincare Quiz",
-      "Guided Routine Builder",
-      "Mobile Storefront UX",
+      "DR 4.3 → DR 32",
+      "Keywords 1 → 1.2K",
+      "Traffic 0 → 1.5K",
     ],
     url: "https://seravolve.com/",
     ctaText: "View Live Store ↗",
-    previewImg: "/images/results/seravolve.webp",
+    previewImg: "/images/case-studies/seravolve-ahrefs-after.webp",
     quote: {
-      text: "Rebuilt the storefront around an interactive 3-step skincare quiz and cleaner routine navigation so mobile shoppers reach the right products with less friction.",
-      author: "Seravolve Build Overview",
-      role: "Production D2C Storefront",
+      text: "Starting in June 2026 with no website and no organic visibility, Seravolve built foundational domain authority (DR 32) and 1.2K ranking skincare keywords by October 2026.",
+      author: "Seravolve SEO Growth Dossier",
+      role: "June – Oct 2026 · Ahrefs Verified",
     },
-    packageUsed: "Website Development & Conversion Architecture",
-    timeframe: "Project Engagement",
-    locationScope: "D2C E-Commerce",
+    packageUsed: "Search Growth Partnership (SEO & Technical Foundation)",
+    timeframe: "June – Oct 2026 (5 Months)",
+    locationScope: "India · D2C Skincare Market",
     overview:
-      "Seravolve is a direct-to-consumer skincare storefront focused on curated routines. Technavia worked on simplifying mobile product discovery through an interactive 3-step quiz and guided routine structure designed to reduce browsing hesitation.",
+      "Seravolve came to Technavia in June 2026 starting completely from scratch—with no existing website and no SEO footprint. While launching the Shopify storefront, Technavia executed foundational technical SEO, skincare category intent mapping, on-page optimization, and ethical authority building through October 2026.",
     challenges: [
       {
-        label: "Template Complexity",
-        detail: "Default storefront layouts packed excessive scripts and unfocused navigation onto small mobile screens.",
+        label: "Zero Starting Search Footprint",
+        detail: "June 2026 Ahrefs snapshot showed just 1 ranking keyword, 0 monthly organic visits, and minimal domain authority (DR 4.3).",
       },
       {
-        label: "Choice Friction on Collections",
-        detail: "First-time visitors faced dozens of standalone SKUs without clear step-by-step routine guidance.",
+        label: "High-Competition Skincare SERPs",
+        detail: "Competing against established national D2C brands required clear ingredient and routine-intent pages rather than generic product tags.",
       },
       {
-        label: "Scattered Routine Discovery",
-        detail: "Shoppers needed an easier path from identifying skin goals to adding compatible routine items together.",
+        label: "Brand-New Domain Trust Deficit",
+        detail: "With only 17 referring domains in June, building relevant backlinks and clean indexable hierarchy from scratch was essential.",
       },
     ],
     kpis: [
-      { metric: "3-Step Quiz", label: "Guided Routine Matching" },
-      { metric: "Mobile UX", label: "Streamlined Add-to-Bag Flow" },
-      { metric: "SEO Markup", label: "Structured Collection Pages" },
-      { metric: "100% Owned", label: "Client Storefront Assets" },
+      { metric: "4.3 → 32", label: "Ahrefs Domain Rating (June → Oct)" },
+      { metric: "1 → 1.2K", label: "Organic Keywords Ranked" },
+      { metric: "0 → 1.5K", label: "Monthly Organic Visits" },
+      { metric: "$0 → $1.2K", label: "Estimated Traffic Value / Mo" },
     ],
     baselineScreenshot: {
       slotId: "01",
-      toolLabel: "BASELINE SNAPSHOT · PRE-OPTIMIZATION CAPTURE",
-      title: "Slot #01 — Baseline Speed & Funnel Evidence (Verified Analytics Pending)",
-      dimensionHint: "Recommended: 1280 × 520 WebP/PNG (PageSpeed or Analytics Export)",
+      toolLabel: "AHREFS SITE EXPLORER · JUNE 2026 BASELINE",
+      title: "Seravolve Before (June 2026) — DR 4.3 · 1 Keyword · 0 Traffic",
+      dimensionHint: "1024 × 341 WebP (Ahrefs Baseline Capture)",
+      src: "/images/case-studies/seravolve-ahrefs-before.webp",
       caption:
-        "Reserved space for verified pre-project PageSpeed or storefront analytics screenshots once approved for public display.",
+        "June 2026 baseline capture for seravolve.com: Domain Rating 4.3, UR 1.3, 18 backlinks, 17 referring domains, 1 organic keyword, and 0 organic traffic.",
     },
     auditInsights: [
       {
-        label: "Heavy Theme Overhead",
-        detail: "Third-party storefront scripts slowed down initial visual readiness across mobile connections.",
+        label: "Zero Non-Branded Visibility",
+        detail: "At launch in June 2026, only 1 keyword appeared in Ahrefs index with $0 estimated traffic value.",
       },
       {
-        label: "Guided Selection Opportunity",
-        detail: "Matching skincare questions directly to product bundles simplified customer decision-making.",
+        label: "Thin Category Targeting",
+        detail: "Skincare shoppers search by concern, skin type, and routine steps—requiring dedicated intent-matched collections.",
       },
       {
-        label: "Inline Drawer Convenience",
-        detail: "Streamlined cart interaction kept shoppers focused without disruptive full-page redirects.",
+        label: "Crawl & Schema Readiness",
+        detail: "Launching on a clean URL taxonomy with JSON-LD product schema enabled search engines to categorize SKUs immediately.",
       },
       {
-        label: "Structured Product Clarity",
-        detail: "Clear ingredient descriptions and category structure supported better search understanding.",
+        label: "Referring Domain Gap",
+        detail: "Expanding from 17 referring domains toward broad topical authority was critical to earn DR momentum.",
       },
     ],
     strategyPhases: [
       {
-        phase: "Stage 01",
-        title: "Conversion UX & Storefront Restructuring",
+        phase: "June 2026 · Phase 01",
+        title: "Technical SEO Launch & Search-Intent Taxonomy",
         items: [
           {
-            label: "Focused Frontend Flow",
-            detail: "Trimmed unnecessary storefront scripts and prioritized clean mobile visual hierarchy.",
+            label: "Clean Collection Architecture",
+            detail: "Structured skincare category pages, routine pages, and JSON-LD markup from day one of launch.",
           },
           {
-            label: "3-Step Skin Quiz",
-            detail: "Designed an interactive step-by-step routine selector guiding visitors to compatible products.",
+            label: "Ingredient & Concern Keyword Mapping",
+            detail: "Mapped non-branded Indian skincare search intent across cleansers, barrier care, and routine bundles.",
           },
         ],
       },
       {
-        phase: "Stage 02",
-        title: "Routine Bundler & Technical Clarity",
+        phase: "Jul – Aug 2026 · Phase 02",
+        title: "On-Page Optimization & Content Depth",
         items: [
           {
-            label: "Custom Routine Drawer",
-            detail: "Added clear bundle presentation with clean add-to-bag actions.",
+            label: "Editorial Blog & FAQ Hubs",
+            detail: "Published plain-English skincare education supporting commercial routine and collection internal links.",
           },
           {
-            label: "Product Metadata & Structure",
-            detail: "Organized product headings, category context, and structured markup cleanly.",
+            label: "Technical Health & Internal Linking",
+            detail: "Maintained clean crawl paths and balanced Health Score (43) across growing catalog pages.",
           },
         ],
       },
       {
-        phase: "Stage 03",
-        title: "Cross-Device Testing & Handover",
+        phase: "Sep – Oct 2026 · Phase 03",
+        title: "Authority Development & Growth Tracking",
         items: [
           {
-            label: "Responsive QA & Handover",
-            detail: "Tested key flows across mobile and desktop viewports with clear team documentation.",
+            label: "Referring Domain Expansion",
+            detail: "Grew referring domains from 17 to 2K and backlinks from 18 to 8K by October 2026.",
           },
         ],
       },
     ],
     outcomeScreenshot: {
       slotId: "02",
-      toolLabel: "OUTCOME SNAPSHOT · POST-LAUNCH TELEMETRY",
-      title: "Slot #02 — Verified Post-Launch Analytics / Speed Screenshot (Pending Approval)",
-      dimensionHint: "Recommended: 1280 × 520 WebP/PNG (Verified Telemetry Screenshot)",
+      toolLabel: "AHREFS SITE EXPLORER · OCT 2026 OUTCOME",
+      title: "Seravolve After (Oct 2026) — DR 32 · 1.2K Keywords · 1.5K Traffic",
+      dimensionHint: "1024 × 341 WebP (Ahrefs Outcome Capture)",
+      src: "/images/case-studies/seravolve-ahrefs-after.webp",
       caption:
-        "Reserved space for verified post-launch telemetry once client-approved metrics are cleared for publishing.",
+        "October 2026 outcome capture for seravolve.com: Health Score 43, DR 32, 8K backlinks across 2K referring domains, 1.2K organic keywords, 1.5K monthly visits, and $1.2K traffic value.",
     },
     resultsAchieved: [
       {
-        category: "Storefront Experience",
+        category: "Organic Visibility Growth (June → Oct 2026)",
         items: [
           {
-            label: "Streamlined Mobile Discovery",
-            detail: "Replaced generic grid browsing with an interactive 3-step routine finder.",
+            label: "1 to 1.2K Organic Keywords",
+            detail: "Expanded from a single indexed keyword in June 2026 to 1.2K ranking skincare queries by October 2026.",
+          },
+          {
+            label: "0 to 1.5K Monthly Organic Traffic ($1.2K Value)",
+            detail: "Built consistent non-paid search acquisition alongside ongoing D2C campaigns.",
           },
         ],
       },
       {
-        category: "Technical Foundations",
+        category: "Domain & Link Authority",
         items: [
           {
-            label: "Cleaner Code & Structure",
-            detail: "Organized product metadata and shopping flows for usability and search readiness.",
+            label: "DR 4.3 → DR 32 · Referring Domains 17 → 2K",
+            detail: "Strengthened domain credibility from near-zero to 8K backlinks and 2K referring domains.",
           },
         ],
       },
     ],
     summaryText:
-      "By restructuring catalog browsing around an interactive 3-step skincare quiz, clearer routine grouping, and cleaner mobile flows, Technavia built a more guided shopping experience for Seravolve.",
-    relatedArticleSlugs: ["core-web-vitals-100-guide", "nextjs-15-server-components-seo"],
-    relatedFaqIndices: [0, 3, 5],
+      "Between June and October 2026, Technavia took Seravolve from 0 traffic and 1 keyword to DR 32, 1.2K ranked keywords, and 1.5K monthly organic visits—working alongside the custom Shopify storefront.",
+    relatedArticleSlugs: ["ranking-in-chatgpt-perplexity", "entity-graph-optimization-geo"],
+    relatedFaqIndices: [0, 2, 4],
   },
   {
-    id: "tg-media",
+    id: "seravolve",
     num: "02",
-    client: "TG media",
-    industry: "MARKETING AGENCY",
-    year: "2025",
-    badge: "CONCEPT DEMO BUILD · AGENCY SHOWCASE",
-    headline: "Editorial agency showcase concept pairing structured service cards with streamlined consultation intake.",
-    metric: "DEMO BUILD",
-    metricSub: "INTERACTIVE SHOWCASE",
-    summary: "Self-hosted demonstration concept showcasing creative reel previews, structured service framing, and lead intake.",
-    before: "Static presentation decks with heavy uncompressed embeds and disorganized enquiry handoffs.",
-    after: "Structured interactive concept preview with cleaner media pacing and direct enquiry capture.",
-    workflowUsed: "WEB DESIGN + WORKFLOW CONCEPT",
+    category: "WEBSITE DEVELOPMENT",
+    companionSlug: "seravolve-seo",
+    engagementScope: "Website Development + SEO from zero (June – Oct 2026)",
+    client: "Seravolve",
+    industry: "D2C E-COMMERCE",
+    year: "2026",
+    badge: "WEBSITE DEVELOPMENT · LIVE PRODUCTION",
+    headline: "Built from zero into a live Shopify skincare storefront with an interactive 3-step skin chemistry quiz and guided routines.",
+    metric: "184 ms",
+    metricSub: "TTFB · 1.96s FCP · SHOPIFY",
+    summary: "Engineered from scratch on Shopify with a 3-step skin assessment, guided day/night routine flow, JSON-LD markup, and 184 ms live server TTFB.",
+    before: "No existing website, no online storefront, and no structured digital product discovery flow in June 2026.",
+    after: "Live D2C Shopify storefront serving an interactive 3-step skin quiz, 184 ms TTFB, 1.96 s FCP, and 3.28 s full load.",
+    workflowUsed: "WEBSITE DEVELOPMENT · SHOPIFY UX",
     highlights: [
-      "Interactive Media Masonry",
-      "Structured Bento Services",
-      "Streamlined Lead Form",
+      "3-Step Skincare Quiz",
+      "184 ms Live TTFB",
+      "Shopify + JSON-LD",
     ],
-    url: "https://marketing-agency-neon.vercel.app/",
-    ctaText: "Inspect Concept Build ↗",
-    previewImg: "/images/results/tg_media.webp",
+    url: "https://seravolve.com/",
+    ctaText: "View Live Store ↗",
+    previewImg: "/images/results/seravolve.webp",
     quote: {
-      text: "Interactive agency demonstration concept built to show how structured media, clear positioning, and simplified enquiry forms replace static slide decks.",
-      author: "TG media Concept Overview",
-      role: "Interactive Concept & Mirror Build",
+      text: "Launched Seravolve from scratch with an interactive 3-step skincare chemistry quiz and structured day/night routine flow built for mobile shoppers.",
+      author: "Seravolve Build Overview",
+      role: "Production Shopify Storefront · Live Telemetry",
     },
-    packageUsed: "Website Showcase Concept + Workflow Pattern",
-    timeframe: "Concept Build",
-    locationScope: "Creative & Growth Agency Model",
+    packageUsed: "Website Development & Storefront Architecture",
+    timeframe: "June – Oct 2026",
+    locationScope: "India · D2C E-Commerce",
     overview:
-      "TG media is a hosted interactive demonstration build created to illustrate how creative and growth agencies can showcase portfolio reels, structure offers cleanly, and organize inbound consultation requests without slow static decks.",
+      "Seravolve partnered with Technavia in June 2026 starting with no website. We designed and launched their production Shopify storefront (`seravolve.com`) featuring an above-the-fold 3-step interactive skincare quiz (`Find Your Exact Skincare Chemistry.`), dedicated Routine workflows, Indian currency & shipping localization, and clean search-ready product markup.",
     challenges: [
       {
-        label: "Disorganized Lead Intake",
-        detail: "Creative teams often lose prospect context when enquiries arrive via scattered forms without routing.",
+        label: "Zero Existing Web Presence",
+        detail: "Launching a new D2C skincare brand required an approachable storefront that builds clinical-meets-Ayurvedic trust on first visit.",
       },
       {
-        label: "Heavy Video & Asset Embeds",
-        detail: "Unoptimized campaign reels slow down initial page interaction on everyday mobile connections.",
+        label: "Catalog Selection Paralysis",
+        detail: "First-time skincare buyers need clear guidance by skin type (`Oily`, `Dry`, `Combination`, `Sensitive`) rather than generic product grids.",
       },
       {
-        label: "Weak Offer Hierarchy",
-        detail: "Unclear agency service summaries leave prospective buyers unsure what an engagement includes.",
+        label: "Mobile Storefront Usability",
+        detail: "Needed fast initial server response and straightforward routine browsing tailored to smartphone shoppers across India.",
       },
     ],
     kpis: [
-      { metric: "Interactive UI", label: "Masonry Showcase Layout" },
-      { metric: "Bento Cards", label: "Clear Service Framing" },
-      { metric: "Structured Intake", label: "Routed Consultation Form" },
-      { metric: "Live Mirror", label: "Publicly Inspectable Demo" },
+      { metric: "184 ms", label: "Measured Server TTFB (Live)" },
+      { metric: "1.96 s", label: "First Contentful Paint (FCP)" },
+      { metric: "3.28 s", label: "Full Page Load (Shopify Assets)" },
+      { metric: "3-Step Quiz", label: "Interactive Routine Matching" },
     ],
     baselineScreenshot: {
-      slotId: "03",
-      toolLabel: "BASELINE SLOT · BEFORE / REFERENCE STATE",
-      title: "Slot #03 — Reference Performance Snapshot (Placeholder / Optional)",
-      dimensionHint: "Recommended: 1280 × 520 WebP/PNG",
+      slotId: "01",
+      toolLabel: "LIVE PRODUCTION INTERFACE · SERAVOLVE.COM",
+      title: "Seravolve Storefront & Interactive 3-Step Skin Quiz",
+      dimensionHint: "Live Capture (seravolve.com — Desktop)",
+      src: "/images/results/seravolve.webp",
       caption:
-        "Space reserved for benchmark comparison screenshots when published from live client analytics.",
+        "Live hero interface at seravolve.com showcasing the 3-step skincare chemistry finder, routine builder CTA, and clean navigation.",
     },
     auditInsights: [
       {
-        label: "Media Pacing Discipline",
-        detail: "Separating above-the-fold layout speed from heavy media playback keeps scrolling smooth.",
+        label: "Fast Edge Server Response (184 ms)",
+        detail: "Live Chrome browser telemetry measured 184 ms Time to First Byte on seravolve.com initial document delivery.",
       },
       {
-        label: "Direct Consultation Context",
-        detail: "Capturing priority goals inline reduces back-and-forth email triage.",
+        label: "Sub-2s First Contentful Paint (1.96 s)",
+        detail: "Above-the-fold hero typography and 3-step quiz render at 1,956 ms FCP before secondary assets finish.",
       },
       {
-        label: "Visual Service Clarity",
-        detail: "Grouping deliverables in clean bento modules makes capabilities scannable in seconds.",
+        label: "2.24 s DOM Readiness / 3.28 s Full Load",
+        detail: "Across 1,515 KB of Shopify scripts and media, DOMContentLoaded completes at 2,242 ms with Schema JSON-LD intact.",
       },
       {
-        label: "Consistent Routing Pattern",
-        detail: "Structured webhook intake illustrates how enquiries can feed team alerts and CRMs reliably.",
+        label: "Guided Above-the-Fold Quiz",
+        detail: "Placed skin-type selection directly in the hero section so visitors engage immediately without extra clicks.",
       },
     ],
     strategyPhases: [
       {
-        phase: "Stage 01",
-        title: "Visual Showcase & Positioning Architecture",
+        phase: "June 2026 · Phase 01",
+        title: "Storefront Setup, IA & Quiz UX",
         items: [
           {
-            label: "Reel Masonry & Bento Grid",
-            detail: "Structured creative highlights and service scopes into a clean high-contrast grid.",
+            label: "Interactive 3-Step Quiz",
+            detail: "Built skin type, concern, and seasonal routine matching right into the homepage flow.",
           },
           {
-            label: "Scannable Proof Layout",
-            detail: "Paired visual samples alongside direct consultation calls to action.",
+            label: "Shopify Information Architecture",
+            detail: "Structured Home, Shop, Routines, About, Blog, and Contact journeys with clear CTAs.",
           },
         ],
       },
       {
-        phase: "Stage 02",
-        title: "Structured Intake & Routing Pattern",
+        phase: "Jul – Oct 2026 · Phase 02",
+        title: "Structured Metadata, Speed & Store Refinement",
         items: [
           {
-            label: "Focused Lead Capture",
-            detail: "Designed lightweight form steps capturing project goals with minimal friction.",
+            label: "Structured Product Schema",
+            detail: "Embedded valid JSON-LD structured data supporting clean rich snippet eligibility.",
           },
           {
-            label: "CRM & Alert Ready",
-            detail: "Structured payloads cleanly so team notifications and follow-up tools integrate smoothly.",
+            label: "Companion SEO Alignment",
+            detail: "Paired storefront URLs and blog content directly with Seravolve's SEO campaign for cohesive organic discovery.",
+          },
+        ],
+      },
+    ],
+    outcomeScreenshot: {
+      slotId: "02",
+      toolLabel: "SEO SYNERGY · OCT 2026 AHREFS SNAPSHOT",
+      title: "Companion SEO Foundation After Store Launch (Oct 2026)",
+      dimensionHint: "1024 × 341 WebP (Ahrefs Overview)",
+      src: "/images/case-studies/seravolve-ahrefs-after.webp",
+      caption:
+        "Launching on a clean, crawlable Shopify foundation supported Seravolve reaching DR 32 and 1.2K ranked keywords by October 2026.",
+    },
+    resultsAchieved: [
+      {
+        category: "Measured Live Performance (Chrome Telemetry)",
+        items: [
+          {
+            label: "184 ms TTFB · 1.96 s FCP · 2.24 s DOMContentLoaded",
+            detail: "Observed directly on https://seravolve.com/ across live production Shopify catalog assets (3.28 s full load).",
+          },
+          {
+            label: "Quiz-Led Conversion Experience",
+            detail: "Replaced passive collection browsing with a 3-step skin chemistry assessment.",
+          },
+        ],
+      },
+    ],
+    summaryText:
+      "Starting from no website in June 2026, Technavia built Seravolve's complete Shopify store (`184 ms TTFB`, `1.96 s FCP`), guided 3-step routine quiz, and structured foundation supporting rapid organic growth.",
+    relatedArticleSlugs: ["core-web-vitals-100-guide", "nextjs-15-server-components-seo"],
+    relatedFaqIndices: [1, 3, 5],
+  },
+  {
+    id: "tg-media-seo",
+    num: "03",
+    category: "SEO",
+    companionSlug: "tg-media",
+    engagementScope: "Website Development + SEO from zero (June 2026 onward)",
+    client: "TGmedia",
+    industry: "MARKETING AGENCY",
+    year: "2026",
+    badge: "SEO CASE STUDY · ZERO TO 13.4K TRAFFIC",
+    headline: "Built SEO authority from 0 keywords and 0 traffic in June to DR 29, 1.3K keywords, and 13.4K monthly visits.",
+    metric: "0 → 13.4K",
+    metricSub: "MONTHLY TRAFFIC (0 → 1.3K KW)",
+    summary: "Took TGmedia from DR 0 and 0 organic keywords in June to DR 29, 1.9K referring domains, 39 Top-3 rankings, and $5.6K traffic value.",
+    before: "June 2026 baseline: DR 0, UR 2.1, 9 backlinks across 8 domains, 0 keywords, and 0 organic traffic.",
+    after: "Post-campaign Ahrefs: DR 29, UR 34, 8.6K backlinks across 1.9K domains, 1.3K keywords (39 Top 3), and 13.4K traffic ($5.6K value).",
+    workflowUsed: "SEARCH GROWTH · SEO FROM ZERO",
+    highlights: [
+      "DR 0 → DR 29",
+      "Traffic 0 → 13.4K",
+      "39 Top-3 Keywords",
+    ],
+    url: "https://marketing-agency-neon.vercel.app/",
+    ctaText: "Inspect Hosted Site ↗",
+    previewImg: "/images/case-studies/tgmedia-ahrefs-after.webp",
+    quote: {
+      text: "Starting in June with no website and no SEO history (DR 0, 0 keywords), TGmedia scaled to 1.3K ranked keywords, 39 Top-3 positions, and 13.4K monthly organic traffic.",
+      author: "TGmedia SEO Growth Dossier",
+      role: "Domain Protected · Ahrefs Verified Before/After",
+    },
+    packageUsed: "Search Growth Partnership (Full Zero-to-Scale SEO)",
+    timeframe: "June 2026 Onward",
+    locationScope: "Client Domain Protected (Hosted Preview Authorized)",
+    overview:
+      "TGmedia engaged Technavia in June starting from zero—with neither a website nor an SEO footprint. Note: Per client privacy agreement, their live production domain and corporate name are kept confidential and redacted in proof captures, while our self-hosted demonstration of the agency site is linked with permission.",
+    challenges: [
+      {
+        label: "Ground-Zero Domain Authority (DR 0)",
+        detail: "June Ahrefs baseline recorded DR 0, UR 2.1, only 9 backlinks, and zero ranking keywords.",
+      },
+      {
+        label: "Competitive Agency Search Landscape",
+        detail: "Digital and social marketing terms are heavily contested by established regional and global agencies.",
+      },
+      {
+        label: "Confidential Client Identity",
+        detail: "Required strict redaction of production URL details while showcasing verifiable Ahrefs growth progression.",
+      },
+    ],
+    kpis: [
+      { metric: "0 → 29", label: "Domain Rating (Protected Domain)" },
+      { metric: "0 → 1.3K", label: "Keywords (39 in Top 3)" },
+      { metric: "0 → 13.4K", label: "Monthly Organic Visits" },
+      { metric: "$0 → $5.6K", label: "Estimated Traffic Value / Mo" },
+    ],
+    baselineScreenshot: {
+      slotId: "03",
+      toolLabel: "AHREFS BASELINE · JUNE (DOMAIN REDACTED)",
+      title: "TGmedia Before — DR 0 · 0 Keywords · 0 Traffic (Domain Protected)",
+      dimensionHint: "1024 × 342 WebP (Redacted Ahrefs Capture)",
+      src: "/images/case-studies/tgmedia-ahrefs-before.webp",
+      caption:
+        "June baseline Ahrefs capture (client domain masked): DR 0, UR 2.1, 9 backlinks, 8 referring domains, 0 keywords, and 0 monthly traffic.",
+    },
+    auditInsights: [
+      {
+        label: "Clean Slate Technical Setup",
+        detail: "No legacy crawl debt allowed Technavia to design clean URLs, service hubs, and metadata from day one.",
+      },
+      {
+        label: "Service + Trend Topic Clusters",
+        detail: "Paired commercial service pages with topical editorial content targeting agency buyers and decision-makers.",
+      },
+      {
+        label: "Referring Domain Acceleration",
+        detail: "Grew referring domains from 8 to 1.9K to establish sustainable authority across competitive SERPs.",
+      },
+      {
+        label: "High-Intent Top-3 Capture",
+        detail: "Reached 39 Top-3 keyword positions alongside 1.3K total ranking terms.",
+      },
+    ],
+    strategyPhases: [
+      {
+        phase: "June 2026 · Phase 01",
+        title: "Zero-Baseline Architecture & Technical Launch",
+        items: [
+          {
+            label: "Search-Ready Site Architecture",
+            detail: "Launched clean semantic structure covering agency services, proof impact, and insights.",
+          },
+          {
+            label: "Competitor & Keyword Mapping",
+            detail: "Identified realistic non-branded service and trend queries to target early traction.",
           },
         ],
       },
       {
-        phase: "Stage 03",
-        title: "Cross-Browser Verification",
+        phase: "Phase 02",
+        title: "Authority Building & On-Page Expansion",
         items: [
           {
-            label: "Public Preview Deployment",
-            detail: "Hosted cleanly for responsive testing across mobile and desktop viewports.",
+            label: "Referring Domains: 8 → 1.9K",
+            detail: "Built 8.6K backlinks across 1.9K referring domains, lifting DR from 0 to 29 and UR from 2.1 to 34.",
+          },
+          {
+            label: "Top-3 Visibility & Traffic Value",
+            detail: "Scaled to 1.3K keywords (39 in Top 3) and 13.4K estimated monthly visits ($5.6K traffic value).",
           },
         ],
       },
     ],
     outcomeScreenshot: {
       slotId: "04",
-      toolLabel: "OUTCOME SLOT · PRODUCTION METRICS",
-      title: "Slot #04 — Verified Analytics / Workflow Telemetry (Pending Live Data)",
-      dimensionHint: "Recommended: 1280 × 520 WebP/PNG",
+      toolLabel: "AHREFS OUTCOME · GROWTH SNAPSHOT (DOMAIN REDACTED)",
+      title: "TGmedia After — DR 29 · 1.3K Keywords · 13.4K Traffic (Domain Protected)",
+      dimensionHint: "1024 × 342 WebP (Redacted Ahrefs Capture)",
+      src: "/images/case-studies/tgmedia-ahrefs-after.webp",
       caption:
-        "Reserved slot for verified live client metrics; current build is presented transparently as an interactive showcase.",
+        "Post-growth Ahrefs capture (client domain masked): DR 29, UR 34, 8.6K backlinks, 1.9K referring domains, 1.3K keywords (39 Top 3), 13.4K organic traffic, and $5.6K traffic value.",
     },
     resultsAchieved: [
       {
-        category: "Showcase Structure",
+        category: "Organic Visibility Growth (From Zero)",
         items: [
           {
-            label: "Clear Service Framing",
-            detail: "Organized agency services and case visuals into a scannable digital experience.",
+            label: "0 → 1.3K Keywords (39 Top 3)",
+            detail: "Grew from zero indexed terms in June to 1.3K organic keywords with 39 ranking in the top 3 results.",
           },
           {
-            label: "Streamlined Enquiry Path",
-            detail: "Replaced generic multi-page PDF decks with direct in-browser inspection and intake.",
+            label: "0 → 13.4K Traffic ($5.6K Estimated Value)",
+            detail: "Generated substantial organic traffic equity across a domain that started at zero.",
           },
         ],
       },
       {
-        category: "Technical Layout",
+        category: "Domain Authority Trajectory",
         items: [
           {
-            label: "Responsive Asset Loading",
-            detail: "Tuned card hierarchy and viewport sizing across desktop and smartphone screens.",
+            label: "DR 0 → 29 · Referring Domains 8 → 1.9K",
+            detail: "Established strong search authority with UR rising from 2.1 to 34.",
           },
         ],
       },
     ],
     summaryText:
-      "Built as a live interactive demonstration build, the TG media concept illustrates how agencies can pair strong service clarity with responsive showcase UX and structured consultation intake.",
-    relatedArticleSlugs: ["automating-b2b-lead-pipeline", "autonomous-crm-sync-agents"],
-    relatedFaqIndices: [2, 3, 5],
+      "Starting from zero in June, TGmedia scaled from DR 0 and 0 keywords to DR 29, 1.3K organic keywords (39 Top 3), and 13.4K monthly visits—backed by clean technical foundations.",
+    relatedArticleSlugs: ["ranking-in-chatgpt-perplexity", "automating-b2b-lead-pipeline"],
+    relatedFaqIndices: [0, 2, 4],
   },
   {
-    id: "cosmo-solor",
-    num: "03",
-    client: "COSMO SOLOR",
-    industry: "RENEWABLE ENERGY",
-    year: "2025",
-    badge: "CONCEPT DEMO BUILD · CLEAN ENERGY",
-    headline: "Commercial solar platform concept engineered around structured service clarity and search-ready pages.",
-    metric: "DEMO BUILD",
-    metricSub: "SEARCH & WEB STRUCTURE",
-    summary: "Self-hosted renewable energy concept demonstrating 6-service clarity, clean hierarchy, and structured quote capture.",
-    before: "Outdated corporate energy layouts lacking mobile clarity, dedicated solution hubs, and search structure.",
-    after: "Search-ready layout organizing residential & commercial solar services into clear enquiry paths.",
-    workflowUsed: "WEB & SEARCH ARCHITECTURE",
+    id: "tg-media",
+    num: "04",
+    category: "WEBSITE DEVELOPMENT",
+    companionSlug: "tg-media-seo",
+    engagementScope: "Website Development + SEO from zero (June 2026)",
+    client: "TGmedia",
+    industry: "MARKETING AGENCY",
+    year: "2026",
+    badge: "WEBSITE DEVELOPMENT · HOSTED MIRROR",
+    headline: "Built from zero into a Next.js editorial agency platform delivering 30 ms edge TTFB and 0 console errors.",
+    metric: "30 ms",
+    metricSub: "EDGE TTFB · NEXT.JS · 0 ERRORS",
+    summary: "Custom Next.js agency build hosted at marketing-agency-neon.vercel.app with 30 ms TTFB, 2.94 s load, interactive media showcase, and structured intake.",
+    before: "No existing website or digital portfolio presence when partnering with Technavia in June 2026.",
+    after: "Live Next.js platform serving editorial creator cards, clean navigation, 30 ms edge TTFB, and 2.94 s load.",
+    workflowUsed: "WEBSITE DEVELOPMENT · NEXT.JS",
     highlights: [
-      "6-Solution Solar Grid",
-      "Search-Friendly Hierarchy",
-      "Structured Quote Flow",
+      "30 ms Edge TTFB",
+      "Next.js Architecture",
+      "Hosted Client Mirror",
     ],
-    url: "https://concept-cosmoenergy.vercel.app/",
-    ctaText: "Inspect Concept Build ↗",
-    previewImg: "/images/results/cosmo_solor.webp",
+    url: "https://marketing-agency-neon.vercel.app/",
+    ctaText: "Inspect Hosted Site ↗",
+    previewImg: "/images/results/tg_media.webp",
     quote: {
-      text: "Renewable energy concept platform demonstrating how dedicated service hubs, plain-English explanations, and schema structure present complex technical offerings clearly.",
-      author: "COSMO SOLOR Concept Overview",
-      role: "Renewable Energy Web Architecture Demo",
+      text: "Engineered a custom Next.js agency platform with 30 ms edge response times and an editorial media layout—shown here via our authorized hosted mirror.",
+      author: "TGmedia Website Overview",
+      role: "Authorized Hosted Build (Real Domain Confidential)",
     },
-    packageUsed: "Search Structure & Web Architecture Pattern",
-    timeframe: "Concept Build",
-    locationScope: "Commercial & Residential Solar Model",
+    packageUsed: "Website Development & Editorial Showcase",
+    timeframe: "June 2026 Build",
+    locationScope: "Hosted Mirror Authorized (Domain Protected)",
     overview:
-      "COSMO SOLOR is an interactive concept build showing how commercial and residential solar engineering firms can move past dated brochure sites toward structured service hubs, plain-English clarity, and responsive quote capture.",
+      "Alongside their SEO program starting in June, TGmedia had zero website in place. Technavia built their custom Next.js platform pairing editorial video/creator showcase tiles with clean Services, Benefits, Impact, Blog, and Contact routing. Per client confidentiality, we present the authorized self-hosted build at marketing-agency-neon.vercel.app.",
     challenges: [
       {
-        label: "Fragmented Service Explanations",
-        detail: "Complex industrial solar and battery options often sit in dense brochures instead of structured web pages.",
+        label: "No Existing Website",
+        detail: "The agency needed a credible, high-contrast digital flagship built from scratch to support outbound and organic traffic.",
       },
       {
-        label: "Dated Mobile Usability",
-        detail: "Legacy corporate sites struggle with responsive sizing and scannability for busy facility buyers.",
+        label: "Media-Rich Editorial Layout",
+        detail: "Showcasing vertical social video creative without sluggish script blocking on desktop or mobile viewports.",
       },
       {
-        label: "Weak Entity & Schema Clarity",
-        detail: "Search engines and AI assistants need structured service context to categorize regional energy providers.",
+        label: "Clear Client Conversion Flow",
+        detail: "Directing visitors cleanly from visual work samples into direct consultation enquiries.",
       },
     ],
     kpis: [
-      { metric: "6 Solutions", label: "Structured Service Blocks" },
-      { metric: "Clean HTML", label: "Search-Crawlable Layout" },
-      { metric: "Entity Schema", label: "Clear Service Metadata" },
-      { metric: "Live Mirror", label: "Inspectable Concept Site" },
+      { metric: "30 ms", label: "Measured Server TTFB (Vercel Edge)" },
+      { metric: "2.86 s", label: "First Contentful Paint (FCP)" },
+      { metric: "2.94 s", label: "DOM & Full Page Load (49 Req)" },
+      { metric: "0 Errors", label: "Runtime Console Errors" },
     ],
     baselineScreenshot: {
-      slotId: "05",
-      toolLabel: "BASELINE SLOT · PRE-LAUNCH BENCHMARK",
-      title: "Slot #05 — Search Console Baseline Slot (Verified Live Data Pending)",
-      dimensionHint: "Recommended: 1280 × 520 WebP/PNG",
+      slotId: "03",
+      toolLabel: "HOSTED MIRROR UI · NEXT.JS BUILD",
+      title: "TGmedia Live Hosted Build (marketing-agency-neon.vercel.app)",
+      dimensionHint: "Live Capture (Hosted Mirror — Domain Redacted)",
+      src: "/images/results/tg_media.webp",
       caption:
-        "Reserved slot for before-and-after Google Search Console telemetry on live commercial deployments.",
+        "Authorized self-hosted mirror showing the Next.js agency hero, creator showcase grid, and streamlined navigation bar.",
     },
     auditInsights: [
       {
-        label: "Mobile Readability Improvements",
-        detail: "Clean viewport scaling and spacing let commercial decision-makers evaluate options on phone or tablet.",
+        label: "30 ms Edge Document TTFB",
+        detail: "Next.js deployment on Vercel delivers HTML initial bytes in 30 ms.",
       },
       {
-        label: "Service-Level Context",
-        detail: "Separating distinct commercial, industrial, and storage systems strengthens topical clarity.",
+        label: "2.94 s Full Load · 49 Resources",
+        detail: "Even with visual showcase tiles and fonts, DOMContentLoaded finishes at 2,940 ms and load at 2,941 ms.",
       },
       {
-        label: "Comparison & Trust Framing",
-        detail: "Structured process blocks explain installation stages without heavy technical jargon.",
+        label: "Zero Browser Console Errors",
+        detail: "Verified clean hydration and runtime behavior across desktop inspection with zero JS console errors.",
       },
       {
-        label: "Internal Linking Paths",
-        detail: "Logical navigation guides visitors cleanly from capability summaries to consultation requests.",
+        label: "Search-Connected Navigation",
+        detail: "Dedicated Services, Impact, and Blog paths directly supported TGmedia's companion SEO expansion.",
       },
     ],
     strategyPhases: [
       {
-        phase: "Stage 01",
-        title: "Information Architecture & Solution Layout",
+        phase: "June 2026 · Phase 01",
+        title: "Next.js Setup & Visual Storytelling Grid",
         items: [
           {
-            label: "Clean Page Structure",
-            detail: "Organized corporate, commercial, and residential energy information cleanly above and below the fold.",
+            label: "Editorial Hero & Creator Grid",
+            detail: "Built visual portfolio cards showcasing social campaign formats right above the fold.",
           },
           {
-            label: "6-Solution Grid",
-            detail: "Gave each distinct energy solution clear visibility and an obvious next step.",
+            label: "Edge Hosting on Vercel",
+            detail: "Configured fast static/edge routing delivering 30 ms document TTFB.",
           },
         ],
       },
       {
-        phase: "Stage 02",
-        title: "Search Readiness & Plain-English Positioning",
+        phase: "Phase 02",
+        title: "Conversion Paths & SEO Readiness",
         items: [
           {
-            label: "Semantic Headings & Metadata",
-            detail: "Structured semantic headings, descriptive alt text, and search-friendly page hierarchy.",
+            label: "Clean Information Architecture",
+            detail: "Structured Services, Benefits, Impact, Blog, Feedback, and Contact sections for clarity.",
+          },
+        ],
+      },
+    ],
+    outcomeScreenshot: {
+      slotId: "04",
+      toolLabel: "SEO SYNERGY · HOSTED SITE FOUNDATION",
+      title: "Companion Search Authority Growth (Protected Domain)",
+      dimensionHint: "1024 × 342 WebP (Redacted Ahrefs Capture)",
+      src: "/images/case-studies/tgmedia-ahrefs-after.webp",
+      caption:
+        "Launching from zero with a search-friendly website architecture supported TGmedia scaling to DR 29 and 1.3K keywords.",
+    },
+    resultsAchieved: [
+      {
+        category: "Measured Live Telemetry (Chrome)",
+        items: [
+          {
+            label: "30 ms TTFB · 2.86 s FCP · 2.94 s Load",
+            detail: "Observed directly on https://marketing-agency-neon.vercel.app/ across 49 requests with 0 console errors.",
+          },
+        ],
+      },
+    ],
+    summaryText:
+      "Built from zero in June 2026, TGmedia's Next.js website delivers 30 ms edge TTFB, clean service hierarchy, and a showcase-driven layout—presented via an authorized hosted preview.",
+    relatedArticleSlugs: ["nextjs-15-server-components-seo", "core-web-vitals-100-guide"],
+    relatedFaqIndices: [1, 3, 5],
+  },
+  {
+    id: "cosmo-solor",
+    num: "05",
+    category: "WEBSITE DEVELOPMENT",
+    engagementScope: "Website Development (July 2026 — Iran Client · Hosted Mirror)",
+    client: "CosmoSolar",
+    industry: "RENEWABLE ENERGY",
+    year: "2026",
+    badge: "WEBSITE DEVELOPMENT · HOSTED MIRROR",
+    headline: "Commercial and residential solar website built for an Iranian clean-energy provider—delivering 30 ms TTFB and 2.48 s full load.",
+    metric: "30 ms",
+    metricSub: "TTFB · 2.48s LOAD · 26 REQ",
+    summary: "Engineered in July 2026 as a custom Next.js solar platform (26 requests, 1,783 KB, 0 console errors), shown via client-approved hosted link.",
+    before: "Needed a clean, modern digital platform from July 2026 to present residential and commercial solar solutions clearly.",
+    after: "Deployed lightweight Next.js build at concept-cosmoenergy.vercel.app (30 ms TTFB, 2.41 s FCP, 2.48 s full load).",
+    workflowUsed: "WEBSITE DEVELOPMENT · NEXT.JS",
+    highlights: [
+      "30 ms Edge TTFB",
+      "26 Total Requests",
+      "Residential & Commercial Solar",
+    ],
+    url: "https://concept-cosmoenergy.vercel.app/",
+    ctaText: "Inspect Hosted Site ↗",
+    previewImg: "/images/results/cosmo_solor.webp",
+    quote: {
+      text: "Built in July 2026 to help homeowners and commercial buyers explore solar solutions cleanly—delivering 30 ms edge response and 2.48 s full load via an authorized hosted mirror.",
+      author: "CosmoSolar Web Build Overview",
+      role: "July 2026 Website Development · Domain Confidential",
+    },
+    packageUsed: "Website Development & Architecture",
+    timeframe: "July 2026 Build",
+    locationScope: "Iran · Clean Energy (Hosted Preview Authorized)",
+    overview:
+      "CosmoSolar partnered with Technavia in July 2026 specifically for Website Development. Based in Iran, the client authorized showcasing our engineering work via a self-hosted Vercel deployment (`concept-cosmoenergy.vercel.app`) while keeping their local production domain confidential. Built with Next.js, the site presents residential and business solar solutions with a streamlined consultation CTA and lightweight asset footprint.",
+    challenges: [
+      {
+        label: "Communicating Technical Solar Offerings",
+        detail: "Both homeowners and commercial facility managers needed quick clarity across solar solutions, installation steps, and FAQs.",
+      },
+      {
+        label: "Lightweight Cross-Network Delivery",
+        detail: "Minimizing network requests and payload size ensures clean loading across varied regional internet connections.",
+      },
+      {
+        label: "Client Domain Confidentiality",
+        detail: "Production Iranian domain stays private while full interactive UX remains testable on Technavia's hosted mirror.",
+      },
+    ],
+    kpis: [
+      { metric: "30 ms", label: "Measured Edge TTFB" },
+      { metric: "2.41 s", label: "First Contentful Paint (FCP)" },
+      { metric: "2.48 s", label: "Full Page Load (26 Requests)" },
+      { metric: "1,783 KB", label: "Lightweight Asset Footprint" },
+    ],
+    baselineScreenshot: {
+      slotId: "05",
+      toolLabel: "HOSTED MIRROR UI · NEXT.JS SOLAR PLATFORM",
+      title: "CosmoSolar Hosted Website (concept-cosmoenergy.vercel.app)",
+      dimensionHint: "Live Capture (Hosted Mirror — July 2026 Build)",
+      src: "/images/results/cosmo_solor.webp",
+      caption:
+        "Live hosted build displaying CosmoSolar's clean architectural aesthetic, trust callout, and direct consultation flow.",
+    },
+    auditInsights: [
+      {
+        label: "Lean Request Budget (26 Requests)",
+        detail: "Clean Next.js bundling keeps total resource count at 26 requests and total transferred weight at 1,783 KB.",
+      },
+      {
+        label: "Fast Initial Document Delivery (30 ms TTFB)",
+        detail: "Vercel edge serving delivers initial HTML in 30 ms, with DOMContentLoaded at 2,310 ms and FCP at 2,408 ms.",
+      },
+      {
+        label: "Zero Console Errors",
+        detail: "Verified clean runtime behavior across interactive consultation prompts and navigation links.",
+      },
+      {
+        label: "Modular Service Sections",
+        detail: "Organized Home, About, Solution, Projects, FAQ, and Get Consultation into a clear narrative sequence.",
+      },
+    ],
+    strategyPhases: [
+      {
+        phase: "July 2026 · Phase 01",
+        title: "Clean Energy Positioning & Next.js UI",
+        items: [
+          {
+            label: "Focused Architectural Hero",
+            detail: "Paired clean solar residence photography with direct consultation calls to action.",
           },
           {
-            label: "Clear Consultation Prompts",
-            detail: "Placed plain-English enquiry paths alongside key technical sections.",
+            label: "Residential & Commercial Solution Hubs",
+            detail: "Separated distinct solar offerings cleanly so buyers scan relevant services effortlessly.",
           },
         ],
       },
       {
-        phase: "Stage 03",
-        title: "Responsive Verification & Hosting",
+        phase: "July 2026 · Phase 02",
+        title: "Lightweight Optimization & Hosted Delivery",
         items: [
           {
-            label: "Cross-Viewport Deployment",
-            detail: "Verified responsive grids and accessible navigation across desktop and mobile viewports.",
+            label: "Disciplined Request Footprint",
+            detail: "Achieved 2.48 s full page load across just 26 requests with 0 runtime errors.",
           },
         ],
       },
     ],
     outcomeScreenshot: {
       slotId: "06",
-      toolLabel: "OUTCOME SLOT · SEARCH CONSOLE / AI BENCHMARK",
-      title: "Slot #06 — Verified Search Visibility Screenshot (Pending Live Client Data)",
-      dimensionHint: "Recommended: 1280 × 520 WebP/PNG",
+      toolLabel: "PERFORMANCE TELEMETRY · CHROME RUNTIME CHECK",
+      title: "CosmoSolar — Reserve Slot for Regional CrUX / Lighthouse Audit",
+      dimensionHint: "Recommended: 1280 × 520 WebP/PNG (Optional Additional Report)",
       caption:
-        "Reserved slot for verified post-launch search console growth once live deployment metrics are cleared.",
+        "Runtime measurements verified via live Chrome evaluation on concept-cosmoenergy.vercel.app (30 ms TTFB, 2.41 s FCP, 2.48 s load, 26 requests).",
     },
     resultsAchieved: [
       {
-        category: "Clarity & Navigation",
+        category: "Measured Website Engineering Telemetry",
         items: [
           {
-            label: "Structured Service Hierarchy",
-            detail: "Transformed complex energy services into clean, scannable solution sections.",
-          },
-          {
-            label: "Clear Enquiry Flows",
-            detail: "Provided direct consultation intake paths tailored to commercial property teams.",
-          },
-        ],
-      },
-      {
-        category: "Search Readiness",
-        items: [
-          {
-            label: "Crawlable Web Architecture",
-            detail: "Clean semantic HTML and clear headings ready for ongoing SEO, AEO, and GEO campaigns.",
+            label: "30 ms TTFB · 2.31 s DOMContentLoaded · 2.48 s Full Load",
+            detail: "Measured directly on https://concept-cosmoenergy.vercel.app/ across 26 clean requests (1,783 KB total, 0 errors).",
           },
         ],
       },
     ],
     summaryText:
-      "Designed as a live architectural concept build, COSMO SOLOR demonstrates how renewable and B2B industrial firms can combine responsive web clarity with search-friendly service structure.",
-    relatedArticleSlugs: ["ranking-in-chatgpt-perplexity", "entity-graph-optimization-geo"],
-    relatedFaqIndices: [0, 1, 3],
+      "Built in July 2026 as a dedicated Website Development engagement, CosmoSolar demonstrates fast, lightweight Next.js engineering (`30 ms TTFB`, `2.48 s load`, `26 requests`) hosted transparently via an approved mirror.",
+    relatedArticleSlugs: ["core-web-vitals-100-guide", "nextjs-15-server-components-seo"],
+    relatedFaqIndices: [1, 3, 5],
   },
 ];
+
+export const WEB_DEVELOPMENT_RESULTS: ResultItem[] = RESULTS.filter(
+  (item) => item.category === "WEBSITE DEVELOPMENT"
+);
 
 // -------------------------------------------------------------
 // SECTORS & CLIENT TYPES
@@ -705,7 +968,7 @@ export const INDUSTRIES: IndustryItem[] = [
     share: "Core Focus",
     workflows: ["AEO & GEO Clarity", "Case Structure", "CRM Intake"],
     description: "Clear capability structure and search visibility helping specialist agencies earn qualified buyer enquiries.",
-    exampleClient: "TG media (Concept Demo)",
+    exampleClient: "TGmedia (Hosted Mirror)",
   },
   {
     id: "ecommerce-brands",
@@ -821,9 +1084,9 @@ export const FAQS: FaqItem[] = [
   {
     num: "04",
     category: "PRICING & SCOPE",
-    question: "Do you sell cookie-cutter monthly SEO tiers?",
+    question: "How are Technavia's monthly plans and custom projects priced?",
     answer:
-      "No. Rather than forcing every company into rigid one-size-fits-all tiers, we review your website condition, market competition, target geographies, and priorities first, then define a realistic monthly Search Growth scope or project quote.",
+      "Monthly plans start with Search Visibility (₹25,000/month for SEO, AEO & GEO) and Growth & Conversion (₹35,000/month adding ongoing conversion optimization and agreed minor site improvements). Custom Growth Systems, full website builds, and AI automations are scoped individually—see our Pricing page for full details.",
   },
   {
     num: "05",

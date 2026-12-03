@@ -14,15 +14,34 @@ const VERIFIED_DIRECTORIES = [
 ];
 
 export function CaseStudyTrustSection({
+  currentCategory,
   otherResults,
+  companionResult,
   faqs,
   articles,
 }: {
+  currentCategory: ResultItem["category"];
   otherResults: ResultItem[];
+  companionResult?: ResultItem;
   faqs: FaqItem[];
   articles: ArticleItem[];
 }) {
   const [openFaq, setOpenFaq] = useState<number>(0);
+
+  const suggestedResults: Array<{ item: ResultItem; relationLabel: string }> = [
+    ...otherResults.map((item) => ({
+      item,
+      relationLabel: `Related · ${item.category}`,
+    })),
+    ...(companionResult && otherResults.length < 2
+      ? [
+          {
+            item: companionResult,
+            relationLabel: `Companion · ${companionResult.category}`,
+          },
+        ]
+      : []),
+  ];
 
   return (
     <section className="py-16 md:py-24 px-6 md:px-14 max-w-[1280px] mx-auto w-full flex flex-col gap-16 border-t border-white/[0.08]">
@@ -54,68 +73,90 @@ export function CaseStudyTrustSection({
         </div>
       </div>
 
-      {/* 2. More Selected Work */}
+      {/* 2. Related Case Studies by Category */}
       <div className="flex flex-col gap-8">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
           <div>
             <span className="text-xs font-mono uppercase tracking-widest text-[#D4F542] font-semibold block mb-2">
-              MORE SELECTED WORK
+              RELATED {currentCategory} CASE STUDIES
             </span>
             <h2 className="text-2xl sm:text-4xl font-tight font-semibold text-[#F8F8F5] tracking-tight">
-              Inspect other builds and concept demonstrations
+              More case studies in {currentCategory === "SEO" ? "SEO & Search Growth" : "Website Development"}
             </h2>
           </div>
           <Link
-            href="/case-studies"
+            href={`/case-studies?category=${encodeURIComponent(currentCategory)}`}
             className="text-xs font-mono text-[#D4F542] hover:underline uppercase tracking-wider inline-flex items-center gap-1.5"
           >
-            <span>Explore All Case Studies</span>
+            <span>Filter All {currentCategory} Studies</span>
             <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
           </Link>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {otherResults.map((item) => (
-            <Link
-              key={item.id}
-              href={`/results/${item.id}`}
-              className="group rounded-3xl bg-[#14161A] border border-white/[0.1] hover:border-[#D4F542]/50 overflow-hidden flex flex-col justify-between transition-all shadow-xl"
-            >
-              <div className="relative aspect-[16/9] w-full overflow-hidden border-b border-white/[0.08] bg-zinc-900">
-                <Image
-                  src={item.previewImg}
-                  alt={`${item.client} Live Production Build`}
-                  fill
-                  sizes="(max-width: 768px) 100vw, 600px"
-                  loading="lazy"
-                  decoding="async"
-                  className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#14161A] via-transparent to-transparent" />
-                <span className="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-[#0B0D10]/90 border border-[#D4F542]/40 text-[10.5px] font-mono text-[#D4F542] font-semibold uppercase tracking-wider">
-                  {item.workflowUsed}
-                </span>
-              </div>
+          {suggestedResults.map(({ item, relationLabel }) => {
+            const isSeo = item.category === "SEO";
+            return (
+              <Link
+                key={item.id}
+                href={`/results/${item.id}`}
+                className="group rounded-3xl bg-[#14161A] border border-white/[0.1] hover:border-[#D4F542]/50 overflow-hidden flex flex-col justify-between transition-all shadow-xl"
+              >
+                <div
+                  className={`relative aspect-[16/9] w-full overflow-hidden border-b border-white/[0.08] ${
+                    isSeo ? "bg-[#F7F8FA]" : "bg-zinc-900"
+                  }`}
+                >
+                  <Image
+                    src={item.previewImg}
+                    alt={`${item.client} ${item.category} Case Study`}
+                    fill
+                    sizes="(max-width: 768px) 100vw, 600px"
+                    loading="lazy"
+                    decoding="async"
+                    className={
+                      isSeo
+                        ? "object-contain p-3 group-hover:scale-105 transition-transform duration-500"
+                        : "object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                    }
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#14161A]/85 via-transparent to-transparent pointer-events-none" />
+                  <div className="absolute top-3.5 left-3.5 flex flex-wrap items-center gap-2">
+                    <span
+                      className={`px-3 py-1 rounded-full border text-[10.5px] font-mono font-bold uppercase tracking-wider ${
+                        isSeo
+                          ? "bg-[#D4F542] text-[#0B0D10] border-[#D4F542]"
+                          : "bg-[#0B0D10]/90 text-[#7DD3FC] border-[#38BDF8]/50"
+                      }`}
+                    >
+                      {item.category}
+                    </span>
+                    <span className="px-2.5 py-1 rounded-full bg-[#0B0D10]/85 border border-white/[0.12] text-[10px] font-mono text-white/80 uppercase tracking-wider">
+                      {relationLabel}
+                    </span>
+                  </div>
+                </div>
 
-              <div className="p-6 flex flex-col gap-3">
-                <div className="flex items-baseline justify-between gap-4">
-                  <h3 className="text-2xl font-tight font-bold text-[#F8F8F5] group-hover:text-[#D4F542] transition-colors">
-                    {item.client}
-                  </h3>
-                  <span className="font-mono text-sm font-bold text-[#D4F542] shrink-0">
-                    {item.metric} · {item.metricSub}
+                <div className="p-6 flex flex-col gap-3">
+                  <div className="flex items-baseline justify-between gap-4">
+                    <h3 className="text-2xl font-tight font-bold text-[#F8F8F5] group-hover:text-[#D4F542] transition-colors">
+                      {item.client}
+                    </h3>
+                    <span className="font-mono text-xs sm:text-sm font-bold text-[#D4F542] shrink-0 text-right">
+                      {item.metric} · {item.metricSub}
+                    </span>
+                  </div>
+                  <p className="text-xs sm:text-sm text-[#A8B0BC] font-sans leading-relaxed">
+                    {item.headline}
+                  </p>
+                  <span className="pt-2 text-xs font-mono text-white/80 group-hover:text-[#D4F542] inline-flex items-center gap-1.5 transition-colors">
+                    <span>Inspect {item.category} Case Study</span>
+                    <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
                   </span>
                 </div>
-                <p className="text-xs sm:text-sm text-[#A8B0BC] font-sans leading-relaxed">
-                  {item.headline}
-                </p>
-                <span className="pt-2 text-xs font-mono text-white/80 group-hover:text-[#D4F542] inline-flex items-center gap-1.5 transition-colors">
-                  <span>View Project Breakdown</span>
-                  <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
-                </span>
-              </div>
-            </Link>
-          ))}
+              </Link>
+            );
+          })}
         </div>
       </div>
 

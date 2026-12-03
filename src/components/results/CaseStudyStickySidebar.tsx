@@ -7,17 +7,32 @@ export function CaseStudyStickySidebar({ res }: { res: ResultItem }) {
   return (
     <aside className="rounded-3xl bg-[#14161A] border border-white/[0.12] p-5 sm:p-6 flex flex-col gap-4 shadow-[0_24px_60px_rgba(0,0,0,0.65)]">
       {/* Header */}
-      <div className="pb-3 border-b border-dashed border-[#D4F542]/35">
-        <span className="text-[10.5px] font-mono uppercase tracking-[0.16em] text-[#D4F542] font-semibold block mb-1">
+      <div className="pb-3 border-b border-dashed border-[#D4F542]/35 flex flex-col gap-2">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <Link
+            href={`/case-studies?category=${encodeURIComponent(res.category)}`}
+            className={`px-3 py-1 rounded-full border text-[10.5px] font-mono uppercase tracking-wider font-bold w-fit transition-colors ${
+              res.category === "SEO"
+                ? "bg-[#D4F542] text-[#0B0D10] border-[#D4F542]"
+                : "bg-[#38BDF8]/15 text-[#7DD3FC] border-[#38BDF8]/45"
+            }`}
+          >
+            {res.category}
+          </Link>
+          <span className="text-[10.5px] font-mono text-[#A8B0BC] uppercase tracking-wider">
+            {res.timeframe}
+          </span>
+        </div>
+        <span className="text-[10.5px] font-mono uppercase tracking-[0.14em] text-[#D4F542] font-semibold block">
           {res.packageUsed}
         </span>
         <h2 className="text-xl sm:text-2xl font-tight font-bold text-[#F8F8F5] tracking-tight">
           {res.client}
         </h2>
-        <div className="mt-1.5 flex flex-wrap items-center gap-2 text-[11px] font-mono text-[#A8B0BC]">
+        <div className="flex flex-wrap items-center gap-2 text-[11px] font-mono text-[#A8B0BC]">
           <span>{res.industry}</span>
           <span>·</span>
-          <span>{res.timeframe}</span>
+          <span>{res.engagementScope}</span>
         </div>
       </div>
 

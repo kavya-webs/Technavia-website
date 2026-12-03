@@ -6,9 +6,9 @@ import { BookSection } from "@/components/sections/BookSection";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Portfolio — Live Websites, Stores & Interactive Systems",
+  title: "Portfolio — Production Websites & Concept Demonstrations",
   description:
-    "Browse live production websites, D2C stores, and interactive growth platforms built by Technavia Technology.",
+    "Browse live production websites and concept demonstrations built by Technavia Technology for search clarity, speed, and customer enquiries.",
   alternates: {
     canonical: "https://technaviatechnology.com/portfolio",
   },
@@ -48,18 +48,18 @@ export default function PortfolioPage() {
 
       <SubpageHero
         pageName="PORTFOLIO"
-        parentCrumb={{ label: "Results", href: "/results" }}
-        titleLine1="Live websites,"
-        titleLine2="built to convert."
+        parentCrumb={{ label: "Selected Work", href: "/results" }}
+        titleLine1="Websites built for"
+        titleLine2="search and clarity."
         highlightLine2={true}
-        subtitle="Open any live site below to test mobile speed and conversion clarity yourself—or request a private walkthrough of upcoming SEO & web builds."
-        primaryCta={{ label: "Get Free 5-Min Audit", href: "/services/seo#service-book" }}
+        subtitle="Open any project preview below to inspect responsive layouts, user journeys, and technical foundations across production websites and concept demonstrations."
+        primaryCta={{ label: "Discuss Your Growth Goals", href: "/services/seo#service-book" }}
         secondaryCta={{ label: "View Case Studies", href: "/case-studies" }}
         backgroundImage="/images/case-studies/insights_4.webp"
         wireframeNumber="03"
         statusPills={[
-          { text: "LIVE PRODUCTION BUILDS", variant: "brass" },
-          { text: "< 1.0S MOBILE LOAD", variant: "ghost" },
+          { text: "PRODUCTION & CONCEPT WORK", variant: "brass" },
+          { text: "RESPONSIVE LAYOUTS", variant: "ghost" },
           { text: "SEO + CONVERSION READY", variant: "outline" },
         ]}
       />

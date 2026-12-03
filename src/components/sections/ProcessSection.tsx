@@ -19,57 +19,57 @@ interface ProcessStep {
 const STEPS: ProcessStep[] = [
   {
     step: "01",
-    week: "DAYS 1–2",
-    title: "Audit & Architecture",
-    headline: "Audit & Offer Blueprint",
+    week: "STAGE 01",
+    title: "Discovery & Priorities",
+    headline: "Website, Search & Market Review",
     description:
-      "We dissect your current site, competitors, search gaps, and AI visibility—then lock in your conversion architecture and wireframes.",
+      "We inspect your website, current organic visibility, key competitors, and business priorities to define an honest monthly Search Growth plan or project scope.",
     clientRole:
-      "A 60-minute discovery call; access to search console and current workflow blueprints.",
+      "Share core services, target markets, and access to analytics or Search Console.",
     img: "/images/case-studies/night_pipeline.webp",
   },
   {
     step: "02",
-    week: "DAYS 3–5",
-    title: "Google SEO & Schema",
-    headline: "Google & Local Search Foundation",
+    week: "STAGE 02",
+    title: "Technical Foundations",
+    headline: "Crawlability, Structure & On-Page SEO",
     description:
-      "We fix page speed, titles, local signals, and structured data so search engines index your key pages cleanly and stop skipping your offer.",
+      "We strengthen page hierarchy, technical indexing, speed fundamentals, headings, and internal links so Google understands every core page cleanly.",
     clientRole:
-      "Quick sign-off on priority keywords, target cities, and offer pages.",
+      "Review priority services, regions, and approved updates.",
     img: "/images/case-studies/tools_architecture.webp",
   },
   {
     step: "03",
-    week: "DAYS 6–11",
-    title: "AI Search Visibility",
-    headline: "ChatGPT, Gemini & Perplexity Setup",
+    week: "STAGE 03",
+    title: "AEO & GEO Clarity",
+    headline: "Question Hubs, Entity Signals & Schema",
     description:
-      "We structure your brand facts, FAQs, and off-site signals so ChatGPT and Perplexity recommend your company when buyers ask for help.",
+      "We clarify your brand facts across your site, appropriate Schema.org markup, and consistent profiles, and track a consistent prompt set over time.",
     clientRole:
-      "Review real buyer prompt test results and comparison statements.",
+      "Confirm factual claims, credentials, and positioning details.",
     img: "/images/office/seo-studio.webp",
   },
   {
     step: "04",
-    week: "DAYS 12–16",
-    title: "Conversion & Speed",
-    headline: "Fast Pages & Lead Capture Tuning",
+    week: "STAGE 04",
+    title: "Websites & Workflows",
+    headline: "Conversion Experience & Lead Handoff",
     description:
-      "Need faster landing pages or custom storefront upgrades to convert the traffic? We tune layout, copy, and mobile speed so clicks turn into inquiries.",
+      "When scoped as supporting projects, we improve website UX, page clarity, and practical enquiry workflows connecting forms, notifications, and CRMs.",
     clientRole:
-      "Review updated staging preview on desktop and phone.",
+      "Test staging page flows or lead notification handoffs.",
     img: "/images/tech/web_dev_seo.webp",
   },
   {
     step: "05",
-    week: "DAYS 17–21",
-    title: "Automation & Launch",
-    headline: "CRM Automation, QA & Handover",
+    week: "STAGE 05",
+    title: "Monthly Iteration",
+    headline: "Content, Ethical Authority & Reporting",
     description:
-      "We wire instant lead alerts & CRM automations, verify live rankings & speed scores, and hand over 100% ownership with clear plain-English tracking.",
+      "Each month we refine content, pursue relevant ethical backlinks, review conversion and analytics telemetry, and adjust priorities as your market moves.",
     clientRole:
-      "15-minute live walkthrough of your new search & lead dashboard.",
+      "Monthly check-in on leads, visibility trends, and next priorities.",
     img: "/images/case-studies/insights_3.webp",
   },
 ];
@@ -167,15 +167,15 @@ export function ProcessSection() {
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-[#D4F542] shadow-[0_0_8px_#D4F542]" />
             <span className="text-[11px] font-mono uppercase tracking-[0.14em] text-[#D4F542] font-semibold">
-              OUR 21-DAY PROCESS (5 DAYS WEBSITE + 16 DAYS SEO)
+              HOW WE WORK · SEARCH, WEB &amp; AUTOMATION
             </span>
           </div>
           <p className="text-3xl sm:text-4xl font-tight font-semibold tracking-[-0.04em] text-[#F8F8F5] leading-[1.05]">
-            From silent website <br />
-            <span className="text-[#D4F542]">to automated pipeline in 21 days.</span>
+            Clear priorities first. <br />
+            <span className="text-[#D4F542]">Steady execution month by month.</span>
           </p>
           <p className="text-xs sm:text-sm text-white/70 leading-relaxed font-sans">
-            5 days to launch your high-converting website, followed by 16 days of deep technical SEO, AI citation graphs, and automated pipelines.
+            Ongoing Search Growth (SEO, AEO &amp; GEO) pairs cleanly with separately scoped Website Development or workflow improvements when needed.
           </p>
         </div>
 
@@ -351,8 +351,8 @@ export function ProcessSection() {
                 </button>
               </div>
 
-              <Button href="/book?type=audit" variant="ghost" hasArrow={false} hasLamp={true} className="!h-[36px] !text-[11px] !px-3.5">
-                Get 48-Hour Blueprint
+              <Button href="/book" variant="ghost" hasArrow={false} hasLamp={true} className="!h-[36px] !text-[11px] !px-3.5">
+                Discuss Your Goals
               </Button>
             </div>
           </motion.div>
@@ -375,22 +375,22 @@ export function ProcessSection() {
                 <div className="flex items-center gap-2">
                   <span className="w-2 h-2 rounded-full bg-[#D4F542] shadow-[0_0_8px_#D4F542]" />
                   <span className="text-[11px] font-mono uppercase tracking-[0.14em] text-[#D4F542] font-semibold">
-                    OUR 21-DAY PROCESS (5 DAYS WEBSITE + 16 DAYS SEO)
+                    HOW WE WORK · DISCOVERY TO ITERATION
                   </span>
                 </div>
 
                 <h2 className="text-3xl sm:text-5xl lg:text-[54px] font-tight font-semibold tracking-[-0.04em] text-[#F8F8F5] leading-[1.04]">
-                  From silent website <br />
-                  <span className="text-[#D4F542]">to automated pipeline in 21 days.</span>
+                  Structured foundations. <br />
+                  <span className="text-[#D4F542]">Compounding monthly growth.</span>
                 </h2>
 
                 <p className="text-sm sm:text-base text-white/70 leading-relaxed font-sans max-w-sm">
-                  5 days to launch your high-converting website, followed by 16 days of deep technical SEO, AI citation graphs, and automated pipelines.
+                  Ongoing SEO, AEO &amp; GEO customized to your market—with separate Website Development and Workflow Automation scoped cleanly when your site needs support.
                 </p>
 
                 <div className="pt-2">
-                  <Button href="/book?type=audit" variant="ghost" hasArrow={false} hasLamp={true} className="!h-[44px] !text-xs">
-                    Get Your 48-Hour Audit Blueprint
+                  <Button href="/book" variant="ghost" hasArrow={false} hasLamp={true} className="!h-[44px] !text-xs">
+                    Discuss Your Growth Goals
                   </Button>
                 </div>
               </motion.div>

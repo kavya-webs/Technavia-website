@@ -56,54 +56,54 @@ export function Hero() {
             top: cursorPos.y,
           }}
         >
-          RANK #1 ON GOOGLE &amp; AI
+          SEARCH GROWTH &middot; WEBSITES &middot; AI
         </div>
       )}
 
-      {/* Main Two-Column Hero Content: Left Headline + Right Audit Micro-Form */}
+      {/* Main Two-Column Hero Content: Left Headline + Right Growth Goals Micro-Form */}
       <div className="relative z-20 max-w-[1280px] w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-end pointer-events-none">
         {/* Left Column */}
         <div className="lg:col-span-7 flex flex-col gap-4 pointer-events-auto">
           <div className="inline-flex items-center gap-2.5 px-3 py-1 rounded-full bg-white/[0.06] border border-white/[0.12] w-fit">
             <LitDot />
             <span className="text-[10.5px] sm:text-[11px] font-mono uppercase tracking-[0.12em] text-[#F8F8F5]/90 font-medium">
-              GOOGLE SEO &middot; CHATGPT &amp; AI SEARCH VISIBILITY &middot; GROWTH SYSTEMS
+              SEARCH VISIBILITY &middot; BETTER WEBSITES &middot; SMARTER GROWTH SYSTEMS
             </span>
           </div>
 
-          <h1 className="text-3xl sm:text-5xl lg:text-[54px] xl:text-[58px] font-tight font-semibold tracking-[-0.035em] text-[#F8F8F5] leading-[1.03]">
-            When buyers ask Google or ChatGPT who to hire, make sure they{" "}
-            <span className="text-[#D4F542]">pick you</span>—not your competitor.
+          <h1 className="text-3xl sm:text-5xl lg:text-[52px] xl:text-[56px] font-tight font-semibold tracking-[-0.035em] text-[#F8F8F5] leading-[1.04]">
+            Get found in search. Earn trust in{" "}
+            <span className="text-[#D4F542]">AI answers</span>. Turn more visits into enquiries.
           </h1>
 
           <p className="text-sm sm:text-base text-[#F8F8F5]/80 font-normal max-w-2xl leading-relaxed font-sans">
-            Technavia Technology is an SEO &amp; AI Search Visibility studio. We put your business at the top of Google and inside ChatGPT, Gemini, and Perplexity recommendations—and we also build high-speed websites and AI lead automations to convert every click.
+            Technavia Technology is a digital growth partner helping businesses grow online through recurring Search Growth Partnerships (SEO, AEO &amp; GEO), supported by conversion-focused Website Development and practical AI &amp; Workflow Automation.
           </p>
 
           <div className="flex flex-wrap items-center gap-3 pt-1">
-            <Button href="/services/seo#seo-packages" variant="quiet">
-              Explore 3 SEO Packages
+            <Button href="/book" variant="quiet">
+              Discuss Your Growth Goals
             </Button>
             <Button href="#case-studies" variant="ghost" hasArrow={false} hasLamp={true} className="!h-[42px] !text-[12.5px]">
-              See Case Studies ↓
+              View Our Work ↓
             </Button>
             <Link
               href="/services"
               className="text-[12px] font-mono text-white/75 hover:text-[#D4F542] transition-colors uppercase tracking-wider flex items-center gap-1 px-2 py-1"
             >
-              All Services →
+              Explore Our Services →
             </Link>
           </div>
         </div>
 
-        {/* Right Column: Top Free 5-Min Audit Micro-Form */}
+        {/* Right Column: Top Enquiry Micro-Form */}
         <div className="lg:col-span-5 pointer-events-auto w-full max-w-md lg:max-w-none mx-auto">
           <TopAuditMicroForm
-            headline="Get Your Free 5-Min Google & ChatGPT Audit"
-            subhead="See why competitors show up first—and the exact fixes to win page 1 and AI recommendations."
-            serviceName="SEO & AI Search Visibility"
+            headline="Discuss Your Growth Goals"
+            subhead="Share your details and optional website URL. We'll review your search visibility, website experience, and priorities directly."
+            serviceName="Search Growth Partnership (SEO, AEO & GEO)"
             sourcePage="/"
-            submitLabel="Send My Free Audit →"
+            submitLabel="Discuss Your Growth Goals →"
           />
         </div>
       </div>

@@ -13,7 +13,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const post = ARTICLES.find((a) => a.slug === slug);
-  if (!post) return { title: "Blueprint Not Found" };
+  if (!post) return { title: "Guide Not Found" };
 
   const fullImageUrl = post.coverImage.startsWith("http")
     ? post.coverImage
@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       canonical: `https://technaviatechnology.com/blogs/${slug}`,
     },
     openGraph: {
-      title: `${post.title} | Technavia Technology Blueprints`,
+      title: `${post.title} | Technavia Technology Insights`,
       description: post.excerpt,
       url: `https://technaviatechnology.com/blogs/${slug}`,
       type: "article",
@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     },
     twitter: {
       card: "summary_large_image",
-      title: `${post.title} | Technavia Technology Blueprints`,
+      title: `${post.title} | Technavia Technology Insights`,
       description: post.excerpt,
       images: [fullImageUrl],
     },
@@ -58,15 +58,15 @@ const CATEGORY_SERVICE_MAP: Record<
   },
   "AI Visibility": {
     href: "/services/seo",
-    badge: "SEO & AI SEARCH VISIBILITY · FLAGSHIP",
-    label: "Explore Basic, Advanced & Enterprise SEO Packages →",
-    summary: "Win #1 on Google and get recommended by ChatGPT, Gemini, and Perplexity without guessing.",
+    badge: "SEARCH GROWTH PARTNERSHIP · FLAGSHIP",
+    label: "Explore Monthly Search Growth (SEO, AEO & GEO) →",
+    summary: "Improve your visibility on Google and clarity inside AI answers with a monthly scope built around your business.",
   },
   "AI Automations": {
     href: "/services/ai-automations",
-    badge: "CUSTOM AI AUTOMATIONS · SUPPORTING SERVICE",
-    label: "Explore Custom B2B AI Automations →",
-    summary: "Sub-60s lead enrichment, AI qualification, and automated CRM routing without recurring Zapier markups.",
+    badge: "AI & WORKFLOW AUTOMATION · PROJECT SERVICE",
+    label: "Explore AI & Workflow Automation →",
+    summary: "Connect inbound enquiries, team alerts, and CRM records cleanly without fragile manual copy-pasting.",
   },
 };
 
@@ -101,7 +101,7 @@ export default async function BlogDetailPage({
       <BreadcrumbJsonLd
         items={[
           { name: "Home", item: "/" },
-          { name: "Blueprints", item: "/blogs" },
+          { name: "Insights", item: "/blogs" },
           { name: post.title, item: `/blogs/${slug}` },
         ]}
       />
@@ -122,7 +122,7 @@ export default async function BlogDetailPage({
           </Link>
           <span>/</span>
           <Link href="/blogs" className="hover:text-white transition-colors">
-            Blogs
+            Insights
           </Link>
           <span>/</span>
           <Link
@@ -206,7 +206,7 @@ export default async function BlogDetailPage({
         <div className="p-6 sm:p-8 rounded-2xl bg-[#14161A] border border-[#D4F542]/40 shadow-xl flex flex-col gap-3">
           <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-[#D4F542]">
             <span className="w-1.5 h-1.5 rounded-full bg-[#D4F542]" />
-            EXECUTIVE ARCHITECTURE SUMMARY
+            KEY TAKEAWAY
           </div>
           <p className="text-sm sm:text-base text-white/90 leading-relaxed font-sans">
             {post.excerpt}
@@ -239,34 +239,34 @@ export default async function BlogDetailPage({
           </div>
         </div>
 
-        {/* Blueprint Callout */}
+        {/* Consultation Callout */}
         <div className="p-6 rounded-2xl bg-white/[0.03] border border-white/[0.08] flex flex-col sm:flex-row sm:items-center justify-between gap-4 mt-6">
           <div className="flex flex-col gap-1">
             <span className="text-xs font-mono text-[#D4F542] uppercase tracking-wider">
-              Want this engineered for your company?
+              Want to apply this to your business?
             </span>
             <span className="text-sm text-white/80 font-medium">
-              We implement this exact architecture in 3-to-5 week fixed engineering sprints.
+              We tailor monthly Search Growth Partnerships and project builds around your website and priorities.
             </span>
           </div>
-          <Button href="/book" variant="quiet" className="shrink-0">
-            Book an audit
+          <Button href="/book" variant="quiet" className="shrink-0 whitespace-nowrap">
+            Discuss Your Growth Goals
           </Button>
         </div>
       </article>
 
-      {/* Two Related Blueprints */}
+      {/* Two Related Guides */}
       <section className="py-20 px-6 md:px-8 lg:px-14 border-t border-white/[0.08] max-w-[1280px] mx-auto w-full">
         <div className="flex flex-col gap-8">
           <div className="flex items-center justify-between">
             <h3 className="text-2xl sm:text-3xl font-tight font-semibold text-white">
-              Related engineering blueprints
+              Related insights &amp; guides
             </h3>
             <Link
               href="/blogs"
               className="text-xs font-mono text-[#D4F542] hover:underline uppercase tracking-wider"
             >
-              Browse all blueprints →
+              Read all Insights →
             </Link>
           </div>
 
@@ -288,7 +288,7 @@ export default async function BlogDetailPage({
                   {rel.excerpt}
                 </p>
                 <div className="text-xs font-mono text-[#D4F542] group-hover:translate-x-1.5 transition-transform flex items-center gap-1 font-semibold pt-2 border-t border-white/[0.06]">
-                  Read blueprint →
+                  Read guide →
                 </div>
               </Link>
             ))}

@@ -6,10 +6,10 @@ import { SectionLabel } from "../ui/SectionLabel";
 import { ArrowRight, ArrowLeft, CheckCircle2, Loader2, AlertCircle } from "lucide-react";
 
 const SERVICE_OPTIONS = [
-  "SEO & AI Search (Basic / Advanced / Enterprise)",
-  "Web Development",
-  "Custom AI Automations",
-  "Full Growth System",
+  "Search Growth Partnership (SEO, AEO & GEO)",
+  "Website Development & Optimization",
+  "AI & Workflow Automation",
+  "Multiple Growth Capabilities",
 ] as const;
 
 type ServiceType = (typeof SERVICE_OPTIONS)[number];
@@ -20,7 +20,7 @@ export function BookSection({ defaultService }: { defaultService?: string }) {
       const match = SERVICE_OPTIONS.find((s) => s.toLowerCase().includes(defaultService.toLowerCase()));
       if (match) return match;
     }
-    return "SEO & AI Search (Basic / Advanced / Enterprise)";
+    return "Search Growth Partnership (SEO, AEO & GEO)";
   })();
 
   const [step, setStep] = useState<1 | 2>(1);
@@ -77,7 +77,7 @@ export function BookSection({ defaultService }: { defaultService?: string }) {
           email: email.trim(),
           websiteUrl: websiteUrl.trim(),
           services: [selectedService],
-          projectBrief: `Homepage 20-min audit brief for: ${selectedService}`,
+          projectBrief: `Homepage growth enquiry for: ${selectedService}`,
           sourcePage: "/",
           website_hp: websiteHp,
         }),
@@ -130,27 +130,27 @@ export function BookSection({ defaultService }: { defaultService?: string }) {
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
           className="lg:col-span-6 flex flex-col gap-6"
         >
-          <SectionLabel>START YOUR UPGRADE</SectionLabel>
+          <SectionLabel>START THE CONVERSATION</SectionLabel>
           <h2 className="text-3xl sm:text-5xl lg:text-[58px] font-tight font-semibold tracking-[-0.04em] text-[#F8F8F5] leading-[1.02]">
-            Get a free 5-minute audit <br />
-            <span className="text-[#D4F542]">or book a 20-min build call.</span>
+            Ready for steady search growth? <br />
+            <span className="text-[#D4F542]">Let&apos;s discuss your goals.</span>
           </h2>
           <p className="text-base sm:text-lg text-white/70 leading-relaxed font-sans max-w-lg">
-            No pitch decks or pushy sales reps. Pick your primary focus area and drop your URL. We&apos;ll inspect your setup and share actionable insights within 48 hours.
+            Share what you are trying to grow. Pick your primary focus area and optional website URL—we&apos;ll review your priorities and share honest, plain-English recommendations on where to focus first.
           </p>
 
           <div className="flex flex-wrap items-center gap-6 pt-2 text-xs font-mono text-white/50">
             <span className="flex items-center gap-2">
               <span className="w-1.5 h-1.5 rounded-full bg-[#D4F542]" />
-              Direct Senior Engineer
+              Monthly Search Growth (SEO · AEO · GEO)
             </span>
             <span className="flex items-center gap-2">
               <span className="w-1.5 h-1.5 rounded-full bg-[#D4F542]" />
-              Zero Pushy Follow-Up
+              Websites &amp; Workflow Projects
             </span>
             <span className="flex items-center gap-2">
               <span className="w-1.5 h-1.5 rounded-full bg-[#D4F542]" />
-              100% Free
+              Zero Obligation
             </span>
           </div>
         </motion.div>
@@ -169,7 +169,7 @@ export function BookSection({ defaultService }: { defaultService?: string }) {
           {/* Card Header */}
           <div className="flex items-center justify-between pb-3 sm:pb-4 border-b border-white/[0.08] mb-4">
             <span className="text-xs sm:text-sm font-semibold font-tight text-white uppercase tracking-wider">
-              {isSuccess ? "Brief Submitted" : step === 1 ? "01 · Pick Service Focus" : "02 · Where to send audit"}
+              {isSuccess ? "Enquiry Submitted" : step === 1 ? "01 · Pick Primary Focus" : "02 · Contact Details"}
             </span>
             {!isSuccess && (
               <span className="text-[11px] sm:text-xs font-mono text-[#D4F542] font-medium">
@@ -185,10 +185,12 @@ export function BookSection({ defaultService }: { defaultService?: string }) {
                 <CheckCircle2 className="w-6 h-6" />
               </div>
               <h3 className="text-lg sm:text-xl font-tight font-semibold text-[#F8F8F5]">
-                Audit Request Received
+                Enquiry Received
               </h3>
               <p className="text-xs text-white/70 max-w-sm mx-auto leading-relaxed">
-                Thank you, <span className="text-white font-medium">{fullName}</span>. We will analyze <span className="text-[#D4F542] font-mono">{websiteUrl}</span> for <span className="text-white font-medium">{selectedService}</span> and send your custom assessment within 48 hours.
+                Thank you, <span className="text-white font-medium">{fullName}</span>. We will review{" "}
+                {websiteUrl ? <span className="text-[#D4F542] font-mono">{websiteUrl}</span> : "your notes"}{" "}
+                regarding <span className="text-white font-medium">{selectedService}</span> and follow up directly to discuss next steps.
               </p>
               <button
                 type="button"
@@ -223,7 +225,7 @@ export function BookSection({ defaultService }: { defaultService?: string }) {
                     className="flex flex-col gap-3"
                   >
                     <span className="text-[11px] sm:text-xs font-mono text-white/60 uppercase tracking-widest">
-                      What are we fixing on this 20-min call?
+                      What would you like to improve first?
                     </span>
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
@@ -346,18 +348,18 @@ export function BookSection({ defaultService }: { defaultService?: string }) {
                         {isSubmitting ? (
                           <>
                             <Loader2 className="w-4 h-4 animate-spin" />
-                            <span>Dispatching Brief...</span>
+                            <span>Submitting Enquiry...</span>
                           </>
                         ) : (
                           <>
-                            <span>Book My 20-Min Audit Call</span>
+                            <span>Discuss Your Growth Goals</span>
                             <ArrowRight className="w-4 h-4" />
                           </>
                         )}
                       </button>
 
                       <div className="text-[10px] font-mono text-[#A8B0BC] text-center">
-                        No pitch deck · Live screen-share audit · Zero obligation
+                        Clear scope · Practical recommendations · Zero obligation
                       </div>
                     </div>
                   </motion.div>

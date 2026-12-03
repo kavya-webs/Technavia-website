@@ -13,18 +13,18 @@ interface ServiceBookingFormProps {
 
 const SERVICE_CONFIGS = {
   seo: {
-    serviceName: "SEO & AI Search Visibility",
-    headline: "Get a Free Check of Your Google Rankings & What ChatGPT Says About You",
+    serviceName: "Search Growth Partnership (SEO, AEO & GEO)",
+    headline: "Discuss Your Search Growth Priorities",
     subhead:
-      "Pick your package fit below and tell us how to reach you. We'll run real searches on Google, ChatGPT & Perplexity and walk through your custom game plan live.",
-    group1Label: "Select SEO Package:",
-    group1Options: ["Basic SEO", "Advanced SEO", "Enterprise SEO", "Not Sure Yet"],
-    group2Label: "What's your biggest priority right now?",
+      "Share your business context and search priorities below. We review your website, competition, and market before recommending a monthly partnership scope.",
+    group1Label: "Current Website Situation:",
+    group1Options: ["Established Business Website", "E-Commerce Store", "Multi-Location or Regional", "Launching or Rebuilding Soon"],
+    group2Label: "What matters most right now?",
     group2Options: [
-      "Rank #1 on Google Maps & Local",
-      "Get Recommended on ChatGPT & Perplexity",
-      "Outrank Bigger Competitors",
-      "Grow E-Commerce / Organic Sales",
+      "Increase Qualified Google Search Traffic",
+      "Strengthen AEO & AI Search Clarity",
+      "Fix Technical SEO & Site Structure",
+      "Build Authority & Useful Content",
     ],
     nameLabel: "Your Name",
     emailLabel: "WhatsApp / Phone or Email",
@@ -33,18 +33,18 @@ const SERVICE_CONFIGS = {
     competitorLabel: "Top Competitor Name or URL (Optional)",
     competitorPlaceholder: "e.g. competitor.com",
     hasCompetitorField: true,
-    submitLabel: "Book My Free 20-Min SEO Audit →",
-    trustLine: "Zero obligation · Plain-English breakdown · Real live search proof",
+    submitLabel: "Discuss Your Growth Goals →",
+    trustLine: "Custom monthly scope · Plain-English plan · Zero obligation",
   },
   "web-development": {
-    serviceName: "Web Development",
-    headline: "Get a Free 5-Minute Review of Your Store or Website",
+    serviceName: "Website Development & Optimization",
+    headline: "Discuss Your Website Goals",
     subhead:
-      "Tell us a little about your business. We'll show you what is slowing down your sales or ad clicks and how a fast custom build fixes it.",
+      "Tell us what your website needs to do better today—whether clarifying your offer, improving mobile usability, or building a search-friendly foundation.",
     group1Label: "What best describes your site today?",
-    group1Options: ["Shopify / E-Commerce Store", "WordPress / Wix / Framer", "Custom Website", "Don't Have One Yet"],
-    group2Label: "What's your #1 goal right now?",
-    group2Options: ["Turn More Ad Clicks Into Sales", "Fix Slow Mobile Speed", "Fresh Modern Redesign", "Ready to Pair With SEO"],
+    group1Options: ["E-Commerce Store", "Business / Service Website", "WordPress or Template Site", "Planning a New Website"],
+    group2Label: "Main priority right now:",
+    group2Options: ["Turn More Visits Into Enquiries", "Improve Speed & Mobile Usability", "Clearer Messaging & Redesign", "Support Future SEO Growth"],
     nameLabel: "Your Name",
     emailLabel: "WhatsApp / Phone or Email",
     websiteLabel: "Website URL (Optional)",
@@ -52,18 +52,18 @@ const SERVICE_CONFIGS = {
     competitorLabel: "",
     competitorPlaceholder: "",
     hasCompetitorField: false,
-    submitLabel: "Book My Free 20-Min Website Call →",
-    trustLine: "No tech jargon · No hard sales pitch · Free custom game plan",
+    submitLabel: "Discuss Your Growth Goals →",
+    trustLine: "Separately scoped project · Plain-English scope · Full asset ownership",
   },
   "ai-automations": {
-    serviceName: "Custom AI Automations",
-    headline: "Get Your Custom 20-Min B2B Automation Blueprint",
+    serviceName: "AI & Workflow Automation",
+    headline: "Discuss Your Lead & Workflow Systems",
     subhead:
-      "Once your SEO and ads bring in inquiries, make sure none go cold. Show us where manual follow-up is slowing you down—we'll map the workflow live.",
-    group1Label: "First Workflow to Automate:",
-    group1Options: ["Instant Lead Follow-Up (< 60s)", "CRM Sync & Data Entry", "AI Lead Qualification", "Client Onboarding & Reporting"],
-    group2Label: "Current CRM / Tools:",
-    group2Options: ["HubSpot", "Salesforce / GoHighLevel", "Google Sheets / Notion", "Other / None Yet"],
+      "Show us where manual enquiry handling, follow-up coordination, or CRM updates are slowing your team down so we can scope a practical workflow.",
+    group1Label: "First Workflow to Streamline:",
+    group1Options: ["Instant Enquiry Notifications & Routing", "CRM Sync & Lead Updates", "Structured Intake & Triage", "Internal Reporting & Handoffs"],
+    group2Label: "Tools Currently in Use:",
+    group2Options: ["Email / WhatsApp + Spreadsheets", "CRM Software", "Website Forms / Ad Leads", "Mixed or Not Set Up Yet"],
     nameLabel: "Full Name",
     emailLabel: "WhatsApp / Phone or Email",
     websiteLabel: "Website URL (Optional)",
@@ -71,8 +71,8 @@ const SERVICE_CONFIGS = {
     competitorLabel: "",
     competitorPlaceholder: "",
     hasCompetitorField: false,
-    submitLabel: "Book My 20-Min Automation Call →",
-    trustLine: "No sales pitch · Live workflow mapping · 100% custom blueprint",
+    submitLabel: "Discuss Your Growth Goals →",
+    trustLine: "Practical project scope · Clear logging · Optional ongoing support",
   },
 } as const;
 
@@ -203,7 +203,7 @@ export function ServiceBookingForm({ serviceType, preselectedOption }: ServiceBo
 
           <div className="flex flex-col gap-2">
             <h3 className="text-2xl sm:text-3xl font-tight font-semibold text-[#F8F8F5]">
-              Audit Reserved Successfully
+              Growth Enquiry Received
             </h3>
             <p className="text-xs sm:text-sm text-white/70 max-w-md mx-auto leading-relaxed">
               Thank you, <span className="text-white font-medium">{fullName}</span>. Our team will review{" "}
@@ -212,7 +212,7 @@ export function ServiceBookingForm({ serviceType, preselectedOption }: ServiceBo
               ) : (
                 "your business details"
               )}{" "}
-              and send your custom {pill1} audit within 24 hours.
+              and follow up directly regarding <span className="text-white font-medium">{pill1}</span>.
             </p>
           </div>
 
@@ -222,7 +222,7 @@ export function ServiceBookingForm({ serviceType, preselectedOption }: ServiceBo
               onClick={handleReset}
               className="text-xs font-mono text-[#D4F542] hover:underline cursor-pointer"
             >
-              ← Submit another audit inquiry
+              ← Submit another enquiry
             </button>
           </div>
         </motion.div>
@@ -353,7 +353,7 @@ export function ServiceBookingForm({ serviceType, preselectedOption }: ServiceBo
                     onClick={handleNext}
                     className="w-full h-12 rounded-xl bg-[#D4F542] hover:bg-[#D4F542]/90 text-black font-mono font-semibold text-xs tracking-wider uppercase flex items-center justify-center gap-2 transition-transform active:scale-[0.99] cursor-pointer shadow-[0_0_24px_rgba(212,245,66,0.3)]"
                   >
-                    <span>Next Step: Where to Send Your Audit</span>
+                    <span>Next Step: Contact Details</span>
                     <ArrowRight className="w-4 h-4" />
                   </button>
                 </div>
@@ -459,7 +459,7 @@ export function ServiceBookingForm({ serviceType, preselectedOption }: ServiceBo
                     {isSubmitting ? (
                       <>
                         <Loader2 className="w-4 h-4 animate-spin" />
-                        <span>Reserving Your Free Audit...</span>
+                        <span>Submitting Enquiry...</span>
                       </>
                     ) : (
                       <span>{config.submitLabel}</span>

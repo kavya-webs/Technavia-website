@@ -19,32 +19,32 @@ const LEFT_TOOLS: ToolCardData[] = [
   {
     id: "architecture",
     num: "01",
-    category: "ARCHITECTURE",
-    name: "Next.js & React",
+    category: "WEBSITES",
+    name: "Modern Web Frameworks",
     description:
-      "Server-rendered, statically generated edge performance with sub-second LCP and zero client-side bloat.",
-    connectsTo: "TypeScript, Vercel, TailwindCSS",
-    meta: "WEB FRAMEWORK • PRODUCTION GRADE",
+      "Clean, responsive frontends built for usability, fast rendering, and straightforward team editing.",
+    connectsTo: "Next.js, TypeScript, CMS Platforms",
+    meta: "WEB DEVELOPMENT • PROJECT SCOPED",
   },
   {
     id: "search",
     num: "03",
-    category: "SEARCH",
+    category: "SEARCH SEO",
     name: "Technical SEO & Schema",
     description:
-      "Rich entity graphs, JSON-LD microdata, and Core Web Vitals optimization to win top organic positions.",
-    connectsTo: "Google Search Console, Schema.org, Ahrefs",
-    meta: "ORGANIC INDEXING • CONTINUOUS",
+      "Crawlable site structures, search-intent architecture, and JSON-LD structured data applied where helpful.",
+    connectsTo: "Search Console, Analytics, Schema.org",
+    meta: "SEARCH VISIBILITY • MONTHLY PARTNERSHIP",
   },
   {
     id: "reasoning",
     num: "05",
-    category: "REASONING",
-    name: "OpenAI & Claude",
+    category: "AI TESTING",
+    name: "Consistent AI Prompt Benchmarking",
     description:
-      "Generative AI reasoning engines analyzing user queries, enriching content, and qualifying inbound leads.",
-    connectsTo: "GPT-4o, Claude 3.5 Sonnet, Gemini Pro",
-    meta: "INTELLIGENCE LAYER • ACTIVE",
+      "Periodic prompt-set checks across leading AI assistants to observe brand mentions and citations honestly over time.",
+    connectsTo: "ChatGPT, Gemini, Perplexity",
+    meta: "GEO MONITORING • BENCHMARKING",
   },
 ];
 
@@ -52,32 +52,32 @@ const RIGHT_TOOLS: ToolCardData[] = [
   {
     id: "visibility",
     num: "02",
-    category: "VISIBILITY",
-    name: "Perplexity & AEO",
+    category: "AEO CLARITY",
+    name: "Answer & Entity Structure",
     description:
-      "Entity mapping and answer engine citations so AI assistants cite and recommend your brand first.",
-    connectsTo: "Perplexity API, SearchGPT, Bing IndexNow",
+      "Question-led content blocks and aligned business profiles making your expertise easy to summarize accurately.",
+    connectsTo: "FAQ Hubs, Entity Profiles, Citations",
     meta: "ANSWER ENGINE OPTIMIZATION",
   },
   {
     id: "automation",
     num: "04",
     category: "AUTOMATION",
-    name: "n8n & Workflow Bus",
+    name: "Workflow & CRM Connectors",
     description:
-      "Mission-critical webhook pipelines routing leads, scheduling demos, and syncing systems on autopilot.",
-    connectsTo: "n8n, Make, Zapier, Webhooks",
-    meta: "PIPELINE ORCHESTRATION • 24/7",
+      "Practical enquiry routing, CRM syncing, and automated notifications wired around tools your business already uses.",
+    connectsTo: "n8n, Webhooks, CRMs & Mailboxes",
+    meta: "LEAD WORKFLOWS • PROJECT SCOPED",
   },
   {
     id: "knowledge",
     num: "06",
-    category: "KNOWLEDGE",
-    name: "Vector & Semantic DB",
+    category: "MEASUREMENT",
+    name: "Analytics & Conversion Tracking",
     description:
-      "High-dimensional vector embeddings powering custom domain knowledge retrieval and RAG architectures.",
-    connectsTo: "Pinecone, Supabase, pgvector",
-    meta: "SEMANTIC MEMORY • REAL-TIME",
+      "Practical tracking of search impressions, core web vitals, and real visitor enquiries without vanity noise.",
+    connectsTo: "GA4, Search Console, Event Logs",
+    meta: "REPORTING • TRANSPARENT REVIEW",
   },
 ];
 
@@ -214,18 +214,18 @@ export function ToolsStack() {
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8">
           <div className="max-w-2xl">
-            <SectionLabel>UNDER THE HOOD</SectionLabel>
+            <SectionLabel>CAPABILITIES &amp; TOOLING</SectionLabel>
             <h2 className="text-3xl sm:text-5xl lg:text-[68px] font-tight font-semibold tracking-[-0.04em] text-[#F8F8F5] leading-[1.02]">
-              Production architecture, <br />
-              <span className="text-[#D4F542]">not fragile agency templates.</span>
+              Practical search &amp; web stack, <br />
+              <span className="text-[#D4F542]">matched to your goals.</span>
             </h2>
           </div>
           <div className="flex flex-col items-start md:items-end gap-5 max-w-md">
             <p className="text-base text-white/60 leading-relaxed font-sans md:text-right">
-              We engineer modern Jamstack code connected to leading AI reasoning models and automation buses — built for speed, rankings, and conversions.
+              We use search analytics, structured data, clean web architecture, and workflow tools selectively based on what your business already runs and where growth is constrained.
             </p>
-            <Button href="/book?type=audit" variant="ghost" hasArrow={false} hasLamp={true} className="!h-[42px] !text-xs">
-              Request a Stack Audit
+            <Button href="/book" variant="ghost" hasArrow={false} hasLamp={true} className="!h-[42px] !text-xs">
+              Discuss Your Growth Goals
             </Button>
           </div>
         </div>

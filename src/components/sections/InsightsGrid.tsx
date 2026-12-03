@@ -26,16 +26,16 @@ export function InsightsGrid() {
           <div className="max-w-2xl">
             <SectionLabel>Insights</SectionLabel>
             <h2 className="text-4xl sm:text-6xl lg:text-[76px] font-tight font-semibold tracking-[-0.04em] text-[#F8F8F5] leading-[1]">
-              Engineering notes <br />
-              <span className="text-[#D4F542]">for web & AI dominance.</span>
+              Practical guides <br />
+              <span className="text-[#D4F542]">for search, AI &amp; websites.</span>
             </h2>
           </div>
           <div className="flex flex-col items-start md:items-end gap-6 max-w-md">
             <p className="text-base text-white/60 leading-relaxed font-sans md:text-right">
-              Actionable blueprints on high-speed web architecture, LLM citation algorithms, and autonomous business workflows.
+              Plain-English breakdowns explaining Google SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), website conversion, and workflow systems.
             </p>
             <Button href="/blogs" variant="ghost" hasArrow={false} hasLamp={true}>
-              All blogs & blueprints
+              Read the Insights
             </Button>
           </div>
         </div>

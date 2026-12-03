@@ -20,11 +20,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const res = RESULTS.find((r) => r.id === slug);
   if (!res) return { title: "Result Not Found" };
 
-  const ogTitle = `${res.client}: ${res.metric} ${res.metricSub} | Technavia Technology Case Study`;
-  const description = `${res.headline} Built with ${res.workflowUsed} for ${res.industry} achieving ${res.metricSub}.`;
+  const ogTitle = `${res.client} | Technavia Technology Selected Work`;
+  const description = `${res.headline} Built with ${res.workflowUsed} for ${res.industry}.`;
 
   return {
-    title: `${res.client}: ${res.metric} ${res.metricSub}`,
+    title: `${res.client} — ${res.packageUsed}`,
     description,
     alternates: {
       canonical: `https://technaviatechnology.com/results/${slug}`,
@@ -62,31 +62,31 @@ const RESULT_SERVICE_MAP: Record<
 > = {
   seravolve: [
     {
-      label: "Explore Web Development →",
+      label: "Explore Website Development →",
       href: "/services/web-development",
     },
     {
-      label: "Explore SEO & AI Search Packages →",
+      label: "Explore Search Growth Partnership →",
       href: "/services/seo",
     },
   ],
   "cosmo-solor": [
     {
-      label: "Explore SEO & AI Search Visibility →",
+      label: "Explore Search Growth (SEO, AEO & GEO) →",
       href: "/services/seo",
     },
     {
-      label: "Explore Web Development →",
+      label: "Explore Website Development →",
       href: "/services/web-development",
     },
   ],
   "tg-media": [
     {
-      label: "Explore Custom AI Automations →",
+      label: "Explore AI & Workflow Automation →",
       href: "/services/ai-automations",
     },
     {
-      label: "Explore Web Development →",
+      label: "Explore Website Development →",
       href: "/services/web-development",
     },
   ],
@@ -119,7 +119,7 @@ export default async function ResultDetailPage({
       <BreadcrumbJsonLd
         items={[
           { name: "Home", item: "/" },
-          { name: "Results", item: "/results" },
+          { name: "Selected Work", item: "/results" },
           { name: res.client, item: `/results/${res.id}` },
         ]}
       />
@@ -139,7 +139,7 @@ export default async function ResultDetailPage({
           </Link>
           <span>/</span>
           <Link href="/results" className="hover:text-white transition-colors">
-            Results
+            Selected Work
           </Link>
           <span>/</span>
           <Link href="/case-studies" className="hover:text-white transition-colors">
@@ -152,10 +152,10 @@ export default async function ResultDetailPage({
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
           <div className="max-w-3xl">
             <span className="text-xs font-mono text-[#D4F542] uppercase tracking-widest font-semibold">
-              CASE STUDY {res.num} / 03 · {res.packageUsed}
+              PROJECT {res.num} / 03 · {res.packageUsed}
             </span>
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-tight font-semibold text-[#F8F8F5] tracking-tight leading-[0.98] mt-3">
-              Case Study: {res.client}
+              {res.client}
             </h1>
             <p className="mt-5 text-lg sm:text-xl text-white/85 font-tight font-medium max-w-2xl leading-relaxed">
               {res.headline}
@@ -184,7 +184,7 @@ export default async function ResultDetailPage({
               {res.ctaText}
             </a>
             <Button href="/results" variant="ghost">
-              All results
+              All selected work
             </Button>
           </div>
         </div>
@@ -285,7 +285,7 @@ export default async function ResultDetailPage({
             <article className="p-7 sm:p-9 rounded-3xl bg-[#14161A] border border-white/[0.1] flex flex-col gap-5">
               <div className="pb-3 border-b border-[#D4F542]/30">
                 <h2 className="text-xl sm:text-2xl font-tight font-bold uppercase tracking-wide text-[#F8F8F5]">
-                  03 · Initial Audit Insights (Day-0 Report)
+                  03 · Initial Website &amp; Search Findings
                 </h2>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -356,7 +356,7 @@ export default async function ResultDetailPage({
             <article className="p-7 sm:p-9 rounded-3xl bg-[#14161A] border border-[#D4F542]/30 flex flex-col gap-5 shadow-[0_0_30px_rgba(212,245,66,0.06)]">
               <div className="pb-3 border-b border-[#D4F542]/30 flex flex-wrap items-center justify-between gap-2">
                 <h2 className="text-xl sm:text-2xl font-tight font-bold uppercase tracking-wide text-[#F8F8F5]">
-                  05 · Results Achieved
+                  05 · Key Improvements &amp; Focus
                 </h2>
                 <span className="text-xs font-mono font-semibold text-[#D4F542]">
                   {res.metric} · {res.metricSub}
@@ -395,13 +395,13 @@ export default async function ResultDetailPage({
               </div>
             </article>
 
-            {/* 9. Client Testimonial */}
+            {/* 9. Project Summary Note */}
             <article className="p-7 sm:p-10 rounded-3xl bg-[#14161A] border border-white/[0.12] flex flex-col gap-5">
               <div className="flex items-center justify-between gap-4 pb-3 border-b border-white/[0.08]">
                 <span className="text-xs font-mono uppercase tracking-widest text-[#D4F542] font-semibold">
-                  06 · Client Testimonial
+                  06 · Project Notes
                 </span>
-                <span className="text-[11px] font-mono text-white/50">VERIFIED DEPLOYMENT</span>
+                <span className="text-[11px] font-mono text-white/50">{res.packageUsed}</span>
               </div>
               <blockquote className="text-xl sm:text-3xl font-tight font-semibold text-white leading-snug">
                 &ldquo;{res.quote.text}&rdquo;
@@ -436,13 +436,13 @@ export default async function ResultDetailPage({
                   href="/process"
                   className="px-4 py-2.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.1] border border-white/[0.1] text-xs font-mono text-white/85 hover:text-white transition-colors"
                 >
-                  See Our 21-Day Build Process →
+                  See How We Work →
                 </Link>
               </div>
             </article>
 
             <div className="p-4 rounded-2xl bg-black/40 border border-white/[0.08] text-xs font-mono text-white/50 leading-relaxed">
-              Client mirrors are self-hosted with permission to preserve domain privacy while letting you inspect live engineering speed and UI quality.
+              Interactive previews highlight structure, clarity, and user experience across live client builds and Technavia demonstration concepts.
             </div>
           </div>
         </div>

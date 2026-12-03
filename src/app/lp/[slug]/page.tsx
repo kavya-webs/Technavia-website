@@ -10,9 +10,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   return {
-    title: `High-Growth B2B System (${slug})`,
+    title: `Growth Partnership Overview (${slug})`,
     description:
-      "Turn your website into a Google, AI-search, and lead-automation engine in 21 days (5-day website build + 16-day SEO sprint).",
+      "Search Growth Partnerships (SEO, AEO & GEO) supported by conversion-focused websites and practical workflow automation.",
     robots: {
       index: false,
       follow: false,
@@ -37,91 +37,91 @@ export default async function PaidLandingPage({
 
   return (
     <div className="min-h-screen bg-[#0B0D10] text-[#F8F8F5] flex flex-col justify-between selection:bg-[#D4F542] selection:text-black">
-      {/* Distraction-Free Header (Logo only, zero exit navigation) */}
+      {/* Distraction-Free Header */}
       <header className="w-full h-20 px-6 md:px-14 flex items-center justify-between border-b border-white/[0.08] bg-[#0B0D10]/90 backdrop-blur-md sticky top-0 z-30">
         <TechnaviaLogo variant="horizontal" symbolSize={28} wordmarkHeight={18} />
         <div className="flex items-center gap-2 px-3 py-1 rounded-full bg-white/[0.06] border border-white/[0.1] text-xs font-mono text-[#D4F542]">
           <span className="w-2 h-2 rounded-full bg-[#D4F542] shadow-[0_0_8px_#D4F542] animate-pulse" />
-          <span>21-DAY SPRINT (5D WEB + 16D SEO)</span>
+          <span>SEARCH GROWTH · WEBSITES · AI</span>
         </div>
       </header>
 
       {/* Main Single-Funnel Content */}
       <main className="flex-1 max-w-[1100px] mx-auto w-full px-6 md:px-8 py-12 md:py-20 flex flex-col gap-16">
-        {/* 1. Ad-Matched Headline & Subhead */}
+        {/* 1. Headline & Subhead */}
         <div className="flex flex-col gap-5 text-center max-w-3xl mx-auto">
           <div className="inline-flex items-center gap-2.5 px-3.5 py-1 rounded-full bg-white/[0.06] border border-white/[0.12] w-fit mx-auto">
             <span className="w-2 h-2 rounded-full bg-[#D4F542] shadow-[0_0_8px_#D4F542]" />
             <span className="text-[11px] font-mono uppercase tracking-widest text-[#D4F542] font-semibold">
-              ENGINEERED FOR HIGH-GROWTH B2B ({slug.toUpperCase()})
+              TECHNAVIA TECHNOLOGY · ({slug.toUpperCase()})
             </span>
           </div>
 
-          <h1 className="text-3xl sm:text-5xl lg:text-[62px] font-tight font-semibold tracking-[-0.035em] text-[#F8F8F5] leading-[1.04]">
-            Turn your website into a <span className="text-[#D4F542]">Google, AI-search & lead engine</span> in 21 days (5-day web + 16-day SEO).
+          <h1 className="text-3xl sm:text-5xl lg:text-[58px] font-tight font-semibold tracking-[-0.035em] text-[#F8F8F5] leading-[1.04]">
+            Get found in search. Earn trust in <span className="text-[#D4F542]">AI answers</span>. Turn more visits into enquiries.
           </h1>
 
           <p className="text-base sm:text-lg text-white/70 font-sans leading-relaxed max-w-2xl mx-auto">
-            Stop losing qualified pipeline to slow templates and manual follow-ups. We engineer sub-second B2B sites built to rank, get recommended by ChatGPT, and auto-qualify inbound leads into your CRM.
+            Technavia Technology helps growing businesses strengthen Google SEO, AEO &amp; GEO clarity, website conversion, and inbound enquiry workflows—scoped honestly around your priorities.
           </p>
         </div>
 
-        {/* 2. 3-Bullet Pain / Outcome Strip */}
+        {/* 2. 3-Bullet Capability Strip */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="p-6 rounded-2xl bg-[#0E1116] border border-white/[0.1] flex flex-col gap-2">
-            <span className="text-xs font-mono text-[#D4F542] font-bold">01 · SUB-SECOND SPEED</span>
-            <div className="text-xl font-tight font-bold text-white">&lt; 1.0s Mobile LCP</div>
+            <span className="text-xs font-mono text-[#D4F542] font-bold">01 · SEARCH GROWTH</span>
+            <div className="text-xl font-tight font-bold text-white">SEO, AEO &amp; GEO</div>
             <p className="text-xs text-white/60 leading-relaxed font-sans">
-              95+ Core Web Vitals guarantee. Zero slow agency bloat, instantaneous edge rendering.
+              Technical health, intent-aligned content, ethical authority, and structured answers tested consistently over time.
             </p>
           </div>
 
           <div className="p-6 rounded-2xl bg-[#0E1116] border border-white/[0.1] flex flex-col gap-2">
-            <span className="text-xs font-mono text-[#D4F542] font-bold">02 · AEO / GEO VISIBILITY</span>
-            <div className="text-xl font-tight font-bold text-white">ChatGPT & Perplexity</div>
+            <span className="text-xs font-mono text-[#D4F542] font-bold">02 · WEBSITES</span>
+            <div className="text-xl font-tight font-bold text-white">Conversion &amp; Usability</div>
             <p className="text-xs text-white/60 leading-relaxed font-sans">
-              Structured entity graphs and quotable answer blocks so AI assistants cite your brand first.
+              Project-scoped websites engineered to explain your value clearly and perform smoothly on desktop and mobile.
             </p>
           </div>
 
           <div className="p-6 rounded-2xl bg-[#0E1116] border border-white/[0.1] flex flex-col gap-2">
-            <span className="text-xs font-mono text-[#D4F542] font-bold">03 · AUTONOMOUS OPS</span>
-            <div className="text-xl font-tight font-bold text-white">&lt; 60s Lead Response</div>
+            <span className="text-xs font-mono text-[#D4F542] font-bold">03 · AUTOMATION</span>
+            <div className="text-xl font-tight font-bold text-white">Lead &amp; CRM Workflows</div>
             <p className="text-xs text-white/60 leading-relaxed font-sans">
-              Automated data enrichment, LLM lead scoring, calendar booking, and CRM synchronization.
+              Practical routing, notifications, and CRM syncing built around tools your business already uses.
             </p>
           </div>
         </div>
 
-        {/* 3. Hormozi Offer Stack + Guarantee */}
+        {/* 3. Scope Overview */}
         <div className="p-8 sm:p-12 rounded-3xl bg-[#0E1116] border border-[#D4F542]/30 flex flex-col gap-8 shadow-2xl">
           <div className="flex flex-col gap-2">
             <span className="text-xs font-mono uppercase tracking-widest text-[#D4F542] font-semibold">
-              THE 21-DAY SPRINT (5 DAYS WEBSITE + 16 DAYS SEO)
+              CUSTOMIZED PARTNERSHIP ARCHITECTURE
             </span>
             <h2 className="text-2xl sm:text-4xl font-tight font-semibold text-white">
-              Everything required to scale your inbound pipeline.
+              Focused growth support without rigid lock-in.
             </h2>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-white/85 font-sans">
             <div className="flex items-center gap-3">
-              <span className="text-[#D4F542] font-bold">✓</span> Full Next.js & React 19 conversion website
+              <span className="text-[#D4F542] font-bold">✓</span> Monthly SEO, AEO &amp; GEO scope tailored to competition
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[#D4F542] font-bold">✓</span> Hormozi-style conversion copy & offer architecture
+              <span className="text-[#D4F542] font-bold">✓</span> Technical SEO, internal linking &amp; content strategy
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[#D4F542] font-bold">✓</span> Organization, Service & FAQ JSON-LD schemas
+              <span className="text-[#D4F542] font-bold">✓</span> Entity alignment &amp; structured Schema.org data
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[#D4F542] font-bold">✓</span> Perplexity, Claude & SearchGPT citation readiness
+              <span className="text-[#D4F542] font-bold">✓</span> Separate Website Development &amp; Optimization when needed
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[#D4F542] font-bold">✓</span> Production n8n lead enrichment & CRM sync
+              <span className="text-[#D4F542] font-bold">✓</span> Separate AI &amp; Workflow Automation with optional support
             </div>
             <div className="flex items-center gap-3">
-              <span className="text-[#D4F542] font-bold">✓</span> 100% source code ownership & documentation
+              <span className="text-[#D4F542] font-bold">✓</span> Full ownership of published content, site &amp; workflows
             </div>
           </div>
 
@@ -129,30 +129,30 @@ export default async function PaidLandingPage({
             <div className="flex items-center gap-3 text-xs font-mono text-white/80">
               <span className="w-2.5 h-2.5 rounded-full bg-[#D4F542] shadow-[0_0_10px_#D4F542]" />
               <span>
-                <strong>Our Guarantee:</strong> 95+ Mobile Core Web Vitals or we optimize it free until it does.
+                <strong>Honest Standards:</strong> Clear priorities, realistic expectations, and monthly visibility reviews.
               </span>
             </div>
             <span className="text-[#D4F542] font-mono text-xs font-bold whitespace-nowrap hidden sm:inline">
-              ZERO RISK
+              TRANSPARENT SCOPE
             </span>
           </div>
         </div>
 
-        {/* 4. Single Inline Audit / Booking Form */}
+        {/* 4. Single Inline Brief Form */}
         <div id="audit-form" className="flex flex-col gap-8 pt-4">
           <div className="text-center max-w-xl mx-auto flex flex-col gap-2">
             <h3 className="text-2xl sm:text-3xl font-tight font-semibold text-white">
-              Request Your 5-Minute Custom Video Tear-Down
+              Discuss Your Growth Goals
             </h3>
             <p className="text-sm text-white/60 font-sans">
-              No sales reps or pressure. We will inspect your current site, search positioning, and AI visibility and deliver a personalized Loom audit within 48 hours.
+              Share your priorities and optional website URL. We&apos;ll review your search visibility, site experience, and recommended starting scope.
             </p>
           </div>
 
           <Suspense
             fallback={
               <div className="py-12 text-center text-xs font-mono text-white/50 animate-pulse">
-                INITIALIZING AUDIT BRIEF FORM...
+                INITIALIZING ENQUIRY FORM...
               </div>
             }
           >
@@ -161,9 +161,9 @@ export default async function PaidLandingPage({
         </div>
       </main>
 
-      {/* Minimal Footer (No exit links) */}
+      {/* Minimal Footer */}
       <footer className="w-full py-8 px-6 text-center border-t border-white/[0.08] text-xs font-mono text-white/40">
-        <div>© 2026 Technavia Technology · BUILT TO RANK · AUTOMATED TO SCALE</div>
+        <div>© 2026 Technavia Technology · SEARCH VISIBILITY · BETTER WEBSITES · SMARTER GROWTH SYSTEMS</div>
       </footer>
     </div>
   );

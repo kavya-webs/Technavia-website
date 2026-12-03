@@ -24,66 +24,60 @@ export const INDUSTRY_ITEMS: IndustryItem[] = [
     id: "clinics",
     num: "01",
     name: "Clinics",
-    outcomeTag: "24/7 patient inquiry capture & local SEO",
-    typicalWorkflows: "Appointment reminders, intake forms, recall lists",
-    workflowsList: ["Appointment reminders", "Intake forms", "Recall lists", "Deposit collection"],
-    description: "Dental practices, physio centers and medical clinics reclaiming front desk time from repetitive scheduling calls.",
-    exampleClient: "Harbour Dental",
+    outcomeTag: "Local search visibility & clear appointment enquiry paths",
+    typicalWorkflows: "Service page clarity, local SEO, booking & reminder handoffs",
+    workflowsList: ["Local & treatment SEO", "Patient FAQ hubs", "Enquiry confirmations", "Schedule routing"],
+    description: "Dental, dermatology, and medical clinics helping local patients find clear answers and request appointments without friction.",
     img: "/images/industries/clinics.webp",
   },
   {
     id: "agencies",
     num: "02",
     name: "Agencies",
-    outcomeTag: "High-converting offer pages & automated lead routing",
-    typicalWorkflows: "Proposal to contract, client onboarding, timesheet to invoice",
-    workflowsList: ["Proposal to contract", "Client onboarding", "Timesheet to invoice", "Review requests"],
-    description: "Design studios, software consultancies and marketing teams automating billing, timesheets and project kickoffs.",
-    exampleClient: "Northcode Studio",
+    outcomeTag: "Clear positioning, case structure & lead intake routing",
+    typicalWorkflows: "Capability pages, GEO entity clarity, CRM enquiry tracking",
+    workflowsList: ["Case study architecture", "B2B search intent", "Proposal & CRM routing", "Intake triage"],
+    description: "B2B consultancies, creative teams, and service firms clarifying expertise so qualified prospects reach out directly.",
     img: "/images/industries/agencies.webp",
   },
   {
     id: "ecommerce",
     num: "03",
     name: "E-commerce",
-    outcomeTag: "Headless speed & rich product schema indexing",
-    typicalWorkflows: "Order updates, returns, low-stock alerts",
-    workflowsList: ["Order updates", "Automated returns", "Low-stock alerts", "Review syndication"],
-    description: "Shopify and WooCommerce brands automating order triage, shipping updates, inventory reorders and customer tickets.",
-    exampleClient: "Norden Objects",
+    outcomeTag: "Category search growth & cleaner product experiences",
+    typicalWorkflows: "Collection SEO, product schema, mobile UX optimization",
+    workflowsList: ["Collection & product SEO", "Buying guide AEO", "Mobile speed & UX", "Checkout clarity"],
+    description: "Online stores and D2C brands improving organic discovery across category searches and making buying simpler on mobile.",
     img: "/images/industries/ecommerce.webp",
   },
   {
     id: "logistics",
     num: "04",
     name: "Logistics",
-    outcomeTag: "Automated job dispatch & customer updates",
-    typicalWorkflows: "Job dispatch, proof of delivery, customer updates",
-    workflowsList: ["Job dispatch", "Proof of delivery", "Customer updates", "Driver scheduling"],
-    description: "Depots, freight forwarders and courier operators eliminating manual spreadsheet entry and dispatch status calls.",
-    exampleClient: "Crosslane Freight",
+    outcomeTag: "Regional B2B search capture & structured quote workflows",
+    typicalWorkflows: "Route & service pages, quote routing, team alerts",
+    workflowsList: ["B2B capability SEO", "Quote request routing", "CRM & team alerts", "Regional clarity"],
+    description: "Freight, warehousing, and distribution companies helping commercial buyers verify capabilities and request quotes quickly.",
     img: "/images/industries/logistics.webp",
   },
   {
     id: "legal",
     num: "05",
     name: "Legal",
-    outcomeTag: "Strict privacy compliance & intake qualification",
-    typicalWorkflows: "Matter intake, conflict checks, time to bill",
-    workflowsList: ["Matter intake", "Conflict checks", "Time to bill", "Document generation"],
-    description: "Boutique law firms, conveyancers and corporate counsels automating document intake, conflict indexing and billing runs.",
-    exampleClient: "Vanguard Legal",
+    outcomeTag: "Trusted authority content, entity clarity & careful intake",
+    typicalWorkflows: "Practice-area AEO, structured bios, clean enquiry intake",
+    workflowsList: ["Practice-area SEO", "Plain-English AEO FAQs", "Entity & profile trust", "Structured intake"],
+    description: "Law practices and advisory firms presenting credentials, practice areas, and clear client guidance that search engines and buyers trust.",
     img: "/images/industries/legal.webp",
   },
   {
     id: "real-estate",
     num: "06",
     name: "Real estate",
-    outcomeTag: "High-intent property landing systems",
-    typicalWorkflows: "Viewing bookings, valuation follow-ups, vendor updates",
-    workflowsList: ["Viewing bookings", "Valuation follow-ups", "Vendor updates", "Portal lead sync"],
-    description: "Estate agencies and property management desks connecting portal leads directly to negotiator calendars in seconds.",
-    exampleClient: "Aldgate Estates",
+    outcomeTag: "Location-focused search pages & faster viewing follow-up",
+    typicalWorkflows: "Location guides, project landing pages, enquiry syncing",
+    workflowsList: ["Neighborhood search SEO", "Property landing UX", "Enquiry notifications", "CRM lead logging"],
+    description: "Property developers and agencies connecting buyers across local searches to clear project pages and responsive viewing handoffs.",
     img: "/images/industries/real_estate.webp",
   },
 ];
@@ -130,15 +124,15 @@ export function IndustriesSection({ variant = "list", showHeader = true }: Indus
         {showHeader && (
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-8">
             <div className="max-w-2xl">
-              <SectionLabel>BUILT FOR HIGH-TICKET B2B</SectionLabel>
+              <SectionLabel>BUILT FOR REAL-WORLD BUSINESSES</SectionLabel>
               <h2 className="text-3xl sm:text-5xl lg:text-[62px] font-tight font-semibold tracking-[-0.04em] text-[#F8F8F5] leading-[1.05]">
-                Tailored systems <br className="hidden sm:block" />
+                Search &amp; conversion systems <br className="hidden sm:block" />
                 <span className="text-[#D4F542]">for service and growth teams.</span>
               </h2>
             </div>
             <div className="flex flex-col items-start md:items-end gap-4 max-w-md">
               <p className="text-sm sm:text-base text-white/70 leading-relaxed md:text-right font-sans">
-                Every sector has its own conversion bottlenecks and operational friction. We replace generic templates with custom web engineering, verified schema, and automated lead routing.
+                Every industry has distinct search intent, trust hurdles, and follow-up friction. We adapt our Search Growth strategy, websites, and workflows around how buyers actually evaluate you.
               </p>
             </div>
           </div>

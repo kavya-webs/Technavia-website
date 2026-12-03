@@ -4,18 +4,18 @@ import React, { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 
 const TOOLS = [
-  "Next.js",
-  "TypeScript",
-  "Vercel",
+  "Google Search",
   "Google Search Console",
+  "Google Analytics",
   "Schema.org",
-  "OpenAI",
-  "Claude",
+  "ChatGPT & AI Search",
   "Perplexity",
-  "n8n",
-  "Make",
-  "HubSpot",
-  "Stripe",
+  "Gemini",
+  "Next.js",
+  "Shopify",
+  "WordPress",
+  "CRM Workflows",
+  "Webhooks",
 ];
 
 export function WorksWithStrip() {
@@ -40,7 +40,7 @@ export function WorksWithStrip() {
         <div className="flex items-center gap-2.5">
           <span className="w-2.5 h-2.5 rounded-full bg-[#D4F542] shadow-[0_0_10px_#D4F542,0_0_20px_rgba(212,245,66,0.8)]" />
           <span className="text-xs font-mono uppercase tracking-[0.16em] text-white/80 font-semibold">
-            WORKS WITH
+            ECOSYSTEM &amp; PLATFORMS
           </span>
         </div>
       </div>

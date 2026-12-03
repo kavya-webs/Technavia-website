@@ -16,33 +16,33 @@ interface ServiceSubItem {
 const SERVICE_ITEMS: ServiceSubItem[] = [
   {
     num: "01",
-    name: "SEO & AI Search Visibility",
-    desc: "Flagship · Basic, Advanced & Enterprise packages",
+    name: "Search Growth Partnership",
+    desc: "Flagship monthly SEO, AEO & GEO tailored to your market",
     href: "/services/seo",
   },
   {
     num: "02",
-    name: "Web Development",
-    desc: "Supporting · Fast e-commerce & B2B websites",
+    name: "Website Development & Optimization",
+    desc: "Project-scoped sites built for speed & enquiries",
     href: "/services/web-development",
   },
   {
     num: "03",
-    name: "Custom AI Automations",
-    desc: "Supporting · Sub-60s B2B lead & CRM workflows",
+    name: "AI & Workflow Automation",
+    desc: "Practical lead routing, CRM sync & workflow systems",
     href: "/services/ai-automations",
   },
 ];
 
 const RESULTS_ITEMS = [
   {
-    name: "Results",
-    desc: "Verified client growth & ROI",
+    name: "Selected Work",
+    desc: "Live builds & technical breakdowns",
     href: "/results",
   },
   {
     name: "Case Studies",
-    desc: "Deep-dive ranking & revenue breakdowns",
+    desc: "Client challenges, architecture & outcomes",
     href: "/case-studies",
   },
   {
@@ -55,12 +55,12 @@ const RESULTS_ITEMS = [
 const COMPANY_ITEMS = [
   {
     name: "About Technavia Technology",
-    desc: "Studio story & engineering principles",
+    desc: "Who we are & how we work",
     href: "/about",
   },
   {
     name: "Contact",
-    desc: "Direct inquiries & partnerships",
+    desc: "Direct enquiries & growth discussions",
     href: "/contact",
   },
 ];
@@ -252,7 +252,7 @@ export function Navbar() {
                       <span>Compare All Services</span>
                       <span>→</span>
                     </Link>
-                    <span className="text-[10px] font-mono text-[#A8B0BC] uppercase">SEO FIRST · 21 DAYS</span>
+                    <span className="text-[10px] font-mono text-[#A8B0BC] uppercase">SEO · AEO · GEO FIRST</span>
                   </div>
                 </div>
               </div>
@@ -325,27 +325,27 @@ export function Navbar() {
             )}
           </div>
 
-          {/* Slot 3: Process */}
+          {/* Slot 3: How We Work */}
           <Link
             href="/process"
-            className={`relative px-3 lg:px-4 py-2 rounded-full text-xs lg:text-sm font-medium transition-all duration-200 text-[#F8F8F5] hover:bg-white hover:text-black flex flex-col items-center ${
+            className={`relative px-3 lg:px-4 py-2 rounded-full text-xs lg:text-sm font-medium transition-all duration-200 text-[#F8F8F5] hover:bg-white hover:text-black flex flex-col items-center whitespace-nowrap ${
               isProcessActive ? "text-[#D4F542]" : ""
             }`}
           >
-            <span>Process</span>
+            <span>How We Work</span>
             {isProcessActive && (
               <span className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 w-1.5 h-1.5 rounded-full bg-[#D4F542] shadow-[0_0_8px_#D4F542]" />
             )}
           </Link>
 
-          {/* Slot 4: Blogs */}
+          {/* Slot 4: Insights */}
           <Link
             href="/blogs"
-            className={`relative px-3 lg:px-4 py-2 rounded-full text-xs lg:text-sm font-medium transition-all duration-200 text-[#F8F8F5] hover:bg-white hover:text-black flex flex-col items-center ${
+            className={`relative px-3 lg:px-4 py-2 rounded-full text-xs lg:text-sm font-medium transition-all duration-200 text-[#F8F8F5] hover:bg-white hover:text-black flex flex-col items-center whitespace-nowrap ${
               isBlogsActive ? "text-[#D4F542]" : ""
             }`}
           >
-            <span>Blogs</span>
+            <span>Insights</span>
             {isBlogsActive && (
               <span className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 w-1.5 h-1.5 rounded-full bg-[#D4F542] shadow-[0_0_8px_#D4F542]" />
             )}
@@ -421,9 +421,9 @@ export function Navbar() {
 
         {/* Right CTA Button & Mobile Hamburger */}
         <div className="flex items-center gap-2.5 sm:gap-3">
-          <div className="hidden sm:inline-flex">
-            <Button href="/book" variant="quiet" className="!h-[40px] !px-4 !text-xs lg:!text-sm">
-              Book a call
+          <div className="hidden sm:inline-flex shrink-0">
+            <Button href="/book" variant="quiet" className="!h-[40px] !px-4 !text-xs lg:!text-sm whitespace-nowrap">
+              Discuss Your Goals
             </Button>
           </div>
 
@@ -560,7 +560,7 @@ export function Navbar() {
               )}
             </div>
 
-            {/* 3. Process */}
+            {/* 3. How We Work */}
             <Link
               href="/process"
               onClick={() => setMobileMenuOpen(false)}
@@ -568,13 +568,13 @@ export function Navbar() {
                 isProcessActive ? "text-[#D4F542]" : "text-white/85 hover:text-white"
               }`}
             >
-              <span>Process</span>
+              <span>How We Work</span>
               {isProcessActive && (
                 <span className="w-2 h-2 rounded-full bg-[#D4F542] shadow-[0_0_8px_#D4F542]" />
               )}
             </Link>
 
-            {/* 4. Blogs */}
+            {/* 4. Insights */}
             <Link
               href="/blogs"
               onClick={() => setMobileMenuOpen(false)}
@@ -582,7 +582,7 @@ export function Navbar() {
                 isBlogsActive ? "text-[#D4F542]" : "text-white/85 hover:text-white"
               }`}
             >
-              <span>Blogs</span>
+              <span>Insights</span>
               {isBlogsActive && (
                 <span className="w-2 h-2 rounded-full bg-[#D4F542] shadow-[0_0_8px_#D4F542]" />
               )}
@@ -641,11 +641,11 @@ export function Navbar() {
 
           <div className="flex flex-col gap-4 pt-2">
             <Button href="/book" className="w-full justify-center !h-[48px] !text-sm">
-              Book a call
+              Discuss Your Growth Goals
             </Button>
             <div className="flex items-center justify-between text-xs font-mono text-white/50 pt-2 border-t border-white/[0.08]">
-              <span>REMOTE-FIRST · SERVING B2B WORLDWIDE</span>
-              <span className="text-[#D4F542] font-semibold">3 SERVICES ACTIVE</span>
+              <span>SURAT HQ · INDIA &amp; INTERNATIONAL</span>
+              <span className="text-[#D4F542] font-semibold">SEARCH · WEB · AI</span>
             </div>
           </div>
         </div>

@@ -5,7 +5,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { Phone, X, Instagram } from "lucide-react";
 
 const WHATSAPP_URL =
-  "https://wa.me/917048617190?text=Hi%20Technavia%20Technology%2C%20I%27d%20like%20a%20free%20SEO%20%26%20AI%20visibility%20audit.";
+  "https://wa.me/917048617190?text=Hi%20Technavia%20Technology%2C%20I%27d%20like%20to%20discuss%20our%20search%20visibility%20and%20website%20growth%20goals.";
 
 function WhatsAppIcon({ className = "w-4 h-4" }: { className?: string }) {
   return (

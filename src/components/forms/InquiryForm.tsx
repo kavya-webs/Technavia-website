@@ -6,10 +6,10 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ArrowRight, CheckCircle2, AlertCircle, Loader2, ArrowLeft } from "lucide-react";
 
 const SERVICE_OPTIONS = [
-  "SEO & AI Search (Basic / Advanced / Enterprise)",
-  "Web Development",
-  "Custom AI Automations",
-  "Full Growth System",
+  "Search Growth Partnership (SEO, AEO & GEO)",
+  "Website Development & Optimization",
+  "AI & Workflow Automation",
+  "Multiple Growth Capabilities",
 ] as const;
 
 type ServiceType = (typeof SERVICE_OPTIONS)[number];
@@ -29,17 +29,17 @@ export function InquiryForm({
   const paramService = searchParams.get("service") || searchParams.get("type");
   const initialService: ServiceType = (() => {
     if (paramService) {
-      if (paramService.includes("seo") || paramService.includes("llm") || paramService.includes("aeo") || paramService.includes("geo")) {
-        return "SEO & AI Search (Basic / Advanced / Enterprise)";
+      if (paramService.includes("seo") || paramService.includes("llm") || paramService.includes("aeo") || paramService.includes("geo") || paramService.includes("growth")) {
+        return "Search Growth Partnership (SEO, AEO & GEO)";
       }
-      if (paramService.includes("web")) return "Web Development";
-      if (paramService.includes("auto")) return "Custom AI Automations";
+      if (paramService.includes("web")) return "Website Development & Optimization";
+      if (paramService.includes("auto")) return "AI & Workflow Automation";
     }
     if (defaultService) {
       const match = SERVICE_OPTIONS.find((s) => s.toLowerCase().includes(defaultService.toLowerCase()));
       if (match) return match;
     }
-    return "SEO & AI Search (Basic / Advanced / Enterprise)";
+    return "Search Growth Partnership (SEO, AEO & GEO)";
   })();
 
   // 2-Step Form State
@@ -116,7 +116,7 @@ export function InquiryForm({
           websiteUrl: websiteUrl.trim(),
           services: [selectedService],
           bottleneck: bottleneck.trim() || undefined,
-          projectBrief: bottleneck.trim() ? `Bottleneck: ${bottleneck.trim()}` : "20-Min Architecture Audit Requested",
+          projectBrief: bottleneck.trim() ? `Bottleneck: ${bottleneck.trim()}` : "Growth consultation requested",
           sourcePage,
           utm_source: utmSource,
           utm_medium: utmMedium,
@@ -169,10 +169,10 @@ export function InquiryForm({
 
           <div className="flex flex-col gap-1.5">
             <h3 className="text-xl sm:text-2xl font-tight font-semibold text-[#F8F8F5]">
-              Audit Request Dispatched
+              Growth Enquiry Received
             </h3>
             <p className="text-xs sm:text-sm text-white/70 max-w-sm mx-auto leading-relaxed">
-              We received your notes for <span className="text-[#D4F542] font-mono">{selectedService}</span>. A senior engineer will review your website and reply with a live screen-share link or Loom audit within 24 hours.
+              Thank you. We received your notes regarding <span className="text-[#D4F542] font-mono">{selectedService}</span>. Our team will review your business context and reply directly to coordinate next steps.
             </p>
           </div>
 
@@ -235,10 +235,10 @@ export function InquiryForm({
               >
                 <div className="flex flex-col gap-1">
                   <h3 className="text-base sm:text-lg font-tight font-semibold text-[#F8F8F5]">
-                    What are we fixing on this 20-min call?
+                    What would you like to improve first?
                   </h3>
                   <p className="text-xs text-white/60">
-                    Pick your primary bottleneck. We will run live diagnostics before the call.
+                    Choose your primary priority so our team prepares relevant context before replying.
                   </p>
                 </div>
 
@@ -294,7 +294,7 @@ export function InquiryForm({
               >
                 <div className="flex flex-col gap-1">
                   <h3 className="text-base sm:text-lg font-tight font-semibold text-[#F8F8F5]">
-                    Where should we send your audit link?
+                    Where should we send our response?
                   </h3>
                   <p className="text-xs text-white/60">
                     Focus: <span className="text-[#D4F542] font-mono">{selectedService}</span>
@@ -349,11 +349,11 @@ export function InquiryForm({
                 {/* Optional 1-line bottleneck input (NOT a tall textarea) */}
                 <div className="flex flex-col gap-1.5">
                   <label className="text-[11px] font-mono uppercase tracking-wider text-white/70">
-                    Biggest bottleneck <span className="text-[#A8B0BC] font-normal">(optional)</span>
+                    Main priority or challenge <span className="text-[#A8B0BC] font-normal">(optional)</span>
                   </label>
                   <input
                     type="text"
-                    placeholder="e.g. 4.2s mobile load, 0 ChatGPT citations, or manual lead copy-paste"
+                    placeholder="e.g. Low Google rankings, weak AI search visibility, slow site, or manual follow-up"
                     value={bottleneck}
                     onChange={(e) => setBottleneck(e.target.value)}
                     className="w-full h-10 px-3.5 rounded-xl bg-white/[0.05] border border-white/[0.12] focus:border-[#D4F542] focus:bg-white/[0.08] text-white text-xs font-mono outline-none transition-all placeholder:text-white/30"
@@ -382,11 +382,11 @@ export function InquiryForm({
                     {isSubmitting ? (
                       <>
                         <Loader2 className="w-4 h-4 animate-spin" />
-                        <span>Reserving Slot...</span>
+                        <span>Submitting Enquiry...</span>
                       </>
                     ) : (
                       <>
-                        <span>Book My 20-Min Audit Call</span>
+                        <span>Discuss Your Growth Goals</span>
                         <ArrowRight className="w-4 h-4" />
                       </>
                     )}
@@ -394,7 +394,7 @@ export function InquiryForm({
 
                   {/* Micro-trust line under button */}
                   <div className="text-[11px] font-mono text-white/50 text-center tracking-tight">
-                    No pitch deck · Live screen-share audit · Zero obligation
+                    Clear scope · Practical recommendations · Zero obligation
                   </div>
                 </div>
               </motion.div>

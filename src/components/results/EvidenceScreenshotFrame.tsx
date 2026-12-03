@@ -95,7 +95,7 @@ export function EvidenceScreenshotFrame({
               <p className="text-sm sm:text-base font-tight font-semibold text-zinc-800 max-w-md">
                 {slot.title}
               </p>
-              <p className="text-xs font-mono text-zinc-500">{slot.dimensionHint}</p>
+              <p className="text-xs font-mono text-zinc-500">Reserved screenshot slot — {slot.dimensionHint}</p>
             </div>
           </div>
         )}

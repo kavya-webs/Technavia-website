@@ -9,17 +9,17 @@ import { ProcessSection } from "@/components/sections/ProcessSection";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Technavia Technology | SEO & AI Search (LLM Visibility) Company",
+    absolute: "Technavia Technology | Search Growth, Websites & AI Automation",
   },
   description:
-    "Technavia Technology is an SEO & AI Search Visibility company. Rank #1 on Google and get recommended by ChatGPT & Perplexity—plus fast websites & AI lead automations.",
+    "Technavia Technology helps businesses get found in Google search, earn trust in AI answers (AEO & GEO), improve website conversion, and streamline lead workflows.",
   alternates: {
     canonical: "https://technaviatechnology.com",
   },
   openGraph: {
-    title: "Technavia Technology | SEO & AI Search (LLM Visibility) Company",
+    title: "Technavia Technology | Search Growth, Websites & AI Automation",
     description:
-      "Rank #1 on Google and inside ChatGPT, Gemini & Perplexity recommendations—backed by fast conversion Web Development and Custom AI Automations.",
+      "Monthly Search Growth Partnerships (SEO, AEO & GEO) supported by conversion-focused Website Development and practical AI & Workflow Automation.",
     url: "https://technaviatechnology.com",
     siteName: "Technavia Technology",
     type: "website",
@@ -28,15 +28,15 @@ export const metadata: Metadata = {
         url: "https://technaviatechnology.com/images/technavia/Banner-1.png",
         width: 1200,
         height: 630,
-        alt: "Technavia Technology | SEO & AI Search (LLM Visibility) Company",
+        alt: "Technavia Technology | Search Growth, Websites & AI Automation",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Technavia Technology | SEO & AI Search (LLM Visibility) Company",
+    title: "Technavia Technology | Search Growth, Websites & AI Automation",
     description:
-      "SEO & AI Search Visibility packages (Basic, Advanced, Enterprise) plus fast conversion websites and Custom B2B AI Automations.",
+      "Monthly Search Growth Partnerships (SEO, AEO & GEO) plus separately scoped Website Development and AI & Workflow Automation.",
     images: ["https://technaviatechnology.com/images/technavia/Banner-1.png"],
   },
 };

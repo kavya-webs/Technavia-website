@@ -16,85 +16,85 @@ export function WebDevHeroMockup() {
           <span className="w-2.5 h-2.5 rounded-full bg-red-500/80" />
           <span className="w-2.5 h-2.5 rounded-full bg-yellow-500/80" />
           <span className="w-2.5 h-2.5 rounded-full bg-green-500/80" />
-          <span className="text-[11px] font-mono text-white/40 ml-2">STORE & SITE BENCHMARK</span>
+          <span className="text-[11px] font-mono text-white/40 ml-2">WEBSITE FOUNDATION CHECK</span>
         </div>
         <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-[#D4F542]/10 text-[#D4F542] border border-[#D4F542]/30 font-semibold">
-          REAL RESULTS
+          CONVERSION FOCUS
         </span>
       </div>
 
-      {/* Comparison Cards: Old Template vs Technavia Technology Build */}
+      {/* Comparison Cards: Legacy Friction vs Technavia Conversion Build */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 relative">
-        {/* Typical Slow Store */}
+        {/* Cluttered Slow Experience */}
         <div className="rounded-xl p-4 bg-white/[0.03] border border-red-500/20 flex flex-col justify-between gap-3 relative">
           <div className="flex items-center justify-between text-xs font-mono">
             <span className="text-red-400 font-semibold flex items-center gap-1.5">
               <AlertTriangle className="w-3.5 h-3.5" />
-              TYPICAL SLOW STORE
+              COMMON WEBSITE GAPS
             </span>
           </div>
 
           <div className="flex flex-col gap-2 text-xs font-sans text-white/75 leading-relaxed">
             <div className="flex items-start gap-1.5 text-red-300/90 font-mono text-[11px]">
               <span className="text-red-400">•</span>
-              <span>Takes 4+ seconds on mobile</span>
+              <span>Heavy scripts delay mobile load</span>
             </div>
             <div className="flex items-start gap-1.5 text-red-300/90 font-mono text-[11px]">
               <span className="text-red-400">•</span>
-              <span>Shoppers bounce before buying</span>
+              <span>Unclear headline or next step</span>
             </div>
             <div className="flex items-start gap-1.5 text-red-300/90 font-mono text-[11px]">
               <span className="text-red-400">•</span>
-              <span>Invisible on Google search</span>
+              <span>Weak technical crawl structure</span>
             </div>
           </div>
 
           <div className="pt-2 border-t border-red-500/20 flex justify-between text-[11px] font-mono">
-            <span className="text-white/50">Speed Score</span>
-            <span className="text-red-400 font-bold">42 / 100</span>
+            <span className="text-white/50">Outcome</span>
+            <span className="text-red-400 font-bold">Lost Enquiries</span>
           </div>
         </div>
 
-        {/* Your New Technavia Technology Site */}
+        {/* Clean Conversion Website */}
         <div className="rounded-xl p-4 bg-[#D4F542]/[0.05] border border-[#D4F542]/40 flex flex-col justify-between gap-3 relative shadow-[0_0_24px_rgba(212,245,66,0.12)]">
           <div className="flex items-center justify-between text-xs font-mono">
             <span className="text-[#D4F542] font-semibold flex items-center gap-1.5">
               <Zap className="w-3.5 h-3.5 fill-[#D4F542]" />
-              YOUR NEW TECHNAVIA TECHNOLOGY SITE
+              CLEAN TECHNAVIA BUILD
             </span>
           </div>
 
           <div className="flex flex-col gap-2 text-xs font-sans text-white/90 leading-relaxed">
             <div className="flex items-start gap-1.5 text-[#D4F542] font-mono text-[11px]">
               <span>✓</span>
-              <span>Opens instantly on any phone</span>
+              <span>Fast, lightweight mobile rendering</span>
             </div>
             <div className="flex items-start gap-1.5 text-[#D4F542] font-mono text-[11px]">
               <span>✓</span>
-              <span>Built to convert ad clicks</span>
+              <span>Clear value proposition &amp; CTA flow</span>
             </div>
             <div className="flex items-start gap-1.5 text-[#D4F542] font-mono text-[11px]">
               <span>✓</span>
-              <span>Ready to rank on Google</span>
+              <span>Search-ready technical foundation</span>
             </div>
           </div>
 
           <div className="pt-2 border-t border-[#D4F542]/20 flex justify-between text-[11px] font-mono">
-            <span className="text-white/70">Speed Score</span>
-            <span className="text-[#D4F542] font-bold">98 / 100</span>
+            <span className="text-white/70">Focus</span>
+            <span className="text-[#D4F542] font-bold">Higher Trust</span>
           </div>
         </div>
       </div>
 
-      {/* Bottom KPI strip */}
+      {/* Bottom strip */}
       <div className="p-3 rounded-xl bg-white/[0.03] border border-white/[0.06] flex items-center justify-between text-xs font-mono">
         <div className="flex items-center gap-2">
           <Gauge className="w-4 h-4 text-[#D4F542]" />
-          <span className="text-white/80">Loads in under 1 second</span>
+          <span className="text-white/80">Practical speed &amp; mobile usability</span>
         </div>
         <span className="text-[#D4F542] font-semibold flex items-center gap-1">
           <Check className="w-3.5 h-3.5" />
-          100% Yours to Own
+          Full Ownership
         </span>
       </div>
     </div>

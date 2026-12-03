@@ -7,16 +7,16 @@ import { FaqJsonLd, BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { FAQ_CLUSTERS, ALL_FAQS, faqAnswerToPlainText } from "@/data/faqs";
 
 export const metadata: Metadata = {
-  title: "Frequently Asked Questions (55 Answers) — Web Design, SEO, GEO & AI",
+  title: "Frequently Asked Questions (55 Answers) — SEO, AEO, GEO & Web",
   description:
-    "55 plain-English answers on Technavia Technology's 21-day build process, Web Design & E-Commerce, Google Technical SEO, AI Search Visibility (ChatGPT, Gemini, Perplexity), and Custom B2B AI Automations.",
+    "55 plain-English answers about Technavia Technology's Search Growth Partnership (SEO, AEO & GEO), Website Development, and AI & Workflow Automation.",
   alternates: {
     canonical: "https://technaviatechnology.com/faq",
   },
   openGraph: {
-    title: "Frequently Asked Questions (55 Answers) — Web Design, SEO, GEO & AI | Technavia Technology",
+    title: "Frequently Asked Questions (55 Answers) — SEO, AEO, GEO & Web | Technavia Technology",
     description:
-      "55 plain-English answers on Technavia Technology's 21-day build process, Web Design & E-Commerce, Google Technical SEO, AI Search Visibility (GEO/AEO), and Custom B2B AI Automations.",
+      "55 plain-English answers about Technavia Technology's Search Growth Partnership (SEO, AEO & GEO), Website Development, and AI & Workflow Automation.",
     url: "https://technaviatechnology.com/faq",
     type: "website",
     images: [
@@ -24,15 +24,15 @@ export const metadata: Metadata = {
         url: "https://technaviatechnology.com/images/technavia/Banner-1.png",
         width: 1200,
         height: 630,
-        alt: "Technavia Technology — 55-Question AEO & GEO Knowledge Hub",
+        alt: "Technavia Technology — 55-Question Search Growth & Web FAQ",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Frequently Asked Questions (55 Answers) — Web Design, SEO, GEO & AI | Technavia Technology",
+    title: "Frequently Asked Questions (55 Answers) — SEO, AEO, GEO & Web | Technavia Technology",
     description:
-      "55 plain-English answers on Web Design, Google SEO, AI Search Visibility (GEO/AEO), and Custom B2B AI Automations.",
+      "55 plain-English answers about Technavia Technology's Search Growth Partnership (SEO, AEO & GEO), Website Development, and AI & Workflow Automation.",
     images: ["https://technaviatechnology.com/images/technavia/Banner-1.png"],
   },
 };
@@ -58,17 +58,17 @@ export default function FaqPage() {
         pageName="FAQ"
         headingTag="p"
         titleLine1="Straight answers,"
-        titleLine2="before the first call."
-        subtitle="55 plain-English answers on our Basic, Advanced & Enterprise SEO packages, AI Search Visibility (ChatGPT, Gemini, Perplexity), fast websites, and B2B lead automations."
+        titleLine2="before we talk."
+        subtitle="55 plain-English answers on our Search Growth Partnership (SEO, AEO & GEO), Website Development & Optimization, and AI & Workflow Automation."
         backgroundImage="/images/office/faq-studio.webp"
         wireframeNumber="55"
         statusPills={[
           { text: "55 COMMON QUESTIONS", variant: "brass" },
           { text: "5 TOPIC CLUSTERS", variant: "ghost" },
-          { text: "REPLY < 24H", variant: "outline" },
+          { text: "PLAIN ENGLISH", variant: "outline" },
         ]}
-        primaryCta={{ label: "BOOK A CALL", href: "/book" }}
-        secondaryCta={{ label: "EMAIL AN ARCHITECT", href: "mailto:inquiry@technaviatechnology.com" }}
+        primaryCta={{ label: "DISCUSS YOUR GOALS", href: "/book" }}
+        secondaryCta={{ label: "EMAIL TECHNAVIA", href: "mailto:inquiry@technaviatechnology.com" }}
       />
 
       {/* Interactive 55-Question AEO / GEO Knowledge Hub */}

@@ -6,16 +6,16 @@ import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { ContactForm } from "./ContactForm";
 
 export const metadata: Metadata = {
-  title: "Contact Us — Direct Web Architect Line & Audit",
+  title: "Contact Technavia Technology — Discuss Your Growth Goals",
   description:
-    "Direct line to Technavia Technology senior web architects. Remote-first, serving B2B teams worldwide. Zero sales layers or drip funnels. Direct responses within 24 hours.",
+    "Write directly to Technavia Technology in Surat, Gujarat, India. Discuss monthly Search Growth Partnerships (SEO, AEO & GEO), Website Development, or AI Automation.",
   alternates: {
     canonical: "https://technaviatechnology.com/contact",
   },
   openGraph: {
-    title: "Contact Technavia Technology — Direct Web Architect Line & Audit",
+    title: "Contact Technavia Technology — Discuss Your Growth Goals",
     description:
-      "Direct line to Technavia Technology senior web architects. Remote-first, serving B2B teams worldwide. Zero sales layers or drip funnels. Direct responses within 24 hours.",
+      "Write directly to Technavia Technology in Surat, Gujarat, India. Discuss monthly SEO, AEO & GEO growth, Website Development, or workflow automation.",
     url: "https://technaviatechnology.com/contact",
     type: "website",
     images: [
@@ -23,15 +23,15 @@ export const metadata: Metadata = {
         url: "https://technaviatechnology.com/images/technavia/Banner-1.png",
         width: 1200,
         height: 630,
-        alt: "Technavia Technology — Contact Senior Web Architects",
+        alt: "Contact Technavia Technology — Search Growth, Websites & AI Automation",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contact Technavia Technology — Direct Web Architect Line & Audit",
+    title: "Contact Technavia Technology — Discuss Your Growth Goals",
     description:
-      "Direct line to Technavia Technology senior web architects. Remote-first, serving B2B teams worldwide. Zero sales layers or drip funnels. Direct responses within 24 hours.",
+      "Write directly to Technavia Technology in Surat, Gujarat, India. Discuss Search Growth Partnerships, websites, or AI automation.",
     images: ["https://technaviatechnology.com/images/technavia/Banner-1.png"],
   },
 };
@@ -49,15 +49,15 @@ export default function ContactPage() {
       <SubpageHero
         pageName="Contact"
         parentCrumb={{ label: "Company", href: "/about" }}
-        titleLine1="Write to"
-        titleLine2="the desk."
-        subtitle="Direct line to Technavia Technology's SEO, web & AI growth desk. Tell us your goal—zero sales layers, reply in under 24 hours."
+        titleLine1="Start a real"
+        titleLine2="conversation."
+        subtitle="Write directly to Technavia Technology in Surat, India. Tell us where your search visibility, website, or lead handling needs support—no automated sales sequences or layers."
         backgroundImage="/images/office/consultation-boardroom.webp"
         wireframeNumber="24"
         statusPills={[
-          { text: "DESK ONLINE", variant: "brass" },
-          { text: "< 24H RESPONSE TIME", variant: "ghost" },
-          { text: "REMOTE-FIRST · WORLDWIDE", variant: "outline" },
+          { text: "DIRECT GROWTH DESK", variant: "brass" },
+          { text: "INDIA & INTERNATIONAL CLIENTS", variant: "ghost" },
+          { text: "SEARCH · WEB · AI AUTOMATION", variant: "outline" },
         ]}
       />
 
@@ -70,17 +70,17 @@ export default function ContactPage() {
             <div className="flex items-center gap-2">
               <span className="w-2.5 h-2.5 rounded-full bg-[#D4F542] shadow-[0_0_10px_#D4F542] animate-pulse" />
               <span className="text-xs font-mono uppercase tracking-widest text-[#D4F542] font-semibold">
-                Want a faster breakdown?
+                Ready to review your priorities?
               </span>
             </div>
             <p className="text-sm text-white/80 leading-relaxed font-sans">
-              Skip the back-and-forth email. Request a free 5-minute Loom audit of your site, SEO, and AI visibility.
+              Share your business goals, target market, and optional website URL so we can recommend the right starting scope across Search Growth, Website Development, or AI Automation.
             </p>
             <Link
               href="/book"
               className="mt-1 inline-flex items-center justify-between px-5 py-3 rounded-full bg-[#D4F542] hover:bg-[#c3e634] text-black font-tight font-semibold text-xs tracking-wider uppercase transition-all shadow-[0_0_16px_rgba(212,245,66,0.25)]"
             >
-              <span>Book 20-Min Audit Call</span>
+              <span>Discuss Your Growth Goals</span>
               <span className="font-bold">→</span>
             </Link>
           </div>
@@ -96,7 +96,7 @@ export default function ContactPage() {
               </div>
               <a
                 href="mailto:inquiry@technaviatechnology.com"
-                className="text-xl sm:text-2xl font-tight font-semibold text-white hover:text-[#D4F542] transition-colors whitespace-nowrap"
+                className="text-lg sm:text-xl font-tight font-semibold text-white hover:text-[#D4F542] transition-colors break-all sm:break-normal"
               >
                 inquiry@technaviatechnology.com
               </a>
@@ -122,36 +122,35 @@ export default function ContactPage() {
             {/* Headquarters & Service Area */}
             <div className="pt-6 border-t border-white/[0.08]">
               <span className="text-xs font-mono text-white/50 uppercase tracking-widest block mb-2">
-                Headquarters & Global Coverage
+                Headquarters & Coverage
               </span>
               <div className="text-base text-white/90 font-medium">Surat, Gujarat, India (IST / UTC+5:30)</div>
               <div className="text-xs font-sans text-white/65 mt-1 leading-relaxed">
-                Serving B2B founders & technology teams globally (North America, Europe, Middle East & India)
+                Serving businesses across India and international markets—including North America, Europe, and the Middle East.
               </div>
               <div className="text-xs font-mono text-[#D4F542] mt-2 flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#D4F542]" />
-                <span>Global coverage (async & live engineering support)</span>
+                <span>Direct email, phone &amp; WhatsApp coordination</span>
               </div>
             </div>
 
-            {/* Response Commitment */}
+            {/* How We Respond */}
             <div className="pt-6 border-t border-white/[0.08]">
               <span className="text-xs font-mono text-white/50 uppercase tracking-widest block mb-2">
-                Response Commitment
+                What Happens Next
               </span>
               <p className="text-xs sm:text-sm text-white/70 leading-relaxed font-sans">
-                Every inbound enquiry is answered by a senior web architect who writes code.
-                No SDR outreach, no automated nurture sequences.
+                Every enquiry is reviewed directly against your website, market competition, and priorities—so you get an honest assessment of what makes commercial sense before any commitment.
               </p>
             </div>
 
-            {/* Retainer SLA */}
+            {/* Existing Client Note */}
             <div className="pt-6 border-t border-white/[0.08] p-4 rounded-2xl bg-white/[0.03] border border-white/[0.06]">
               <span className="text-[11px] font-mono text-[#D4F542] uppercase tracking-wider block mb-1 font-semibold">
-                Existing Retainer Clients
+                Ongoing Partnership Clients
               </span>
               <p className="text-xs text-white/60 leading-relaxed font-sans">
-                Use your private Slack Connect channel for immediate incident triage and same-day workflow adjustments.
+                Reach out through your active project channel or email us directly for priority Search Growth, website, or workflow updates.
               </p>
             </div>
           </div>

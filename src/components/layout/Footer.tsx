@@ -23,13 +23,13 @@ export function Footer() {
             {/* Left Headline & CTA */}
             <div className="lg:col-span-5 flex flex-col gap-6">
               <h2 className="text-4xl sm:text-5xl lg:text-6xl font-tight font-semibold tracking-[-0.04em] text-[#F8F8F5] leading-[0.98]">
-                Built to rank on Google <br />
-                <span className="text-[#D4F542]">&amp; recommended by AI.</span>
+                Get found in search. <br />
+                <span className="text-[#D4F542]">Earn trust in AI answers.</span>
               </h2>
 
               <div>
                 <Button href="/book" variant="solid">
-                  Get a Free 5-Min Audit
+                  Discuss Your Growth Goals
                 </Button>
               </div>
             </div>
@@ -55,7 +55,7 @@ export function Footer() {
                       href="/services/seo"
                       className="hover:text-[#D4F542] transition-colors"
                     >
-                      SEO &amp; AI Search Visibility
+                      Search Growth Partnership
                     </Link>
                   </li>
                   <li>
@@ -63,7 +63,7 @@ export function Footer() {
                       href="/services/web-development"
                       className="hover:text-[#D4F542] transition-colors"
                     >
-                      Web Development
+                      Website Development
                     </Link>
                   </li>
                   <li>
@@ -71,7 +71,7 @@ export function Footer() {
                       href="/services/ai-automations"
                       className="hover:text-[#D4F542] transition-colors"
                     >
-                      Custom AI Automations
+                      AI &amp; Workflow Automation
                     </Link>
                   </li>
                 </ul>
@@ -80,7 +80,7 @@ export function Footer() {
               {/* Col 2: Company */}
               <div className="flex flex-col gap-3">
                 <span className="text-[11px] font-mono font-semibold uppercase tracking-[0.16em] text-[#A8B0BC] border-b border-white/[0.08] pb-2">
-                  COMPANY &amp; PROOF
+                  COMPANY &amp; WORK
                 </span>
                 <ul className="flex flex-col gap-2.5 text-sm font-medium text-white/80 font-sans">
                   <li>
@@ -88,7 +88,7 @@ export function Footer() {
                       href="/results"
                       className="hover:text-[#D4F542] transition-colors"
                     >
-                      Results &amp; ROI
+                      Selected Work
                     </Link>
                   </li>
                   <li>
@@ -112,7 +112,7 @@ export function Footer() {
                       href="/process"
                       className="hover:text-[#D4F542] transition-colors"
                     >
-                      21-Day Process
+                      How We Work
                     </Link>
                   </li>
                   <li>
@@ -120,7 +120,7 @@ export function Footer() {
                       href="/blogs"
                       className="hover:text-[#D4F542] transition-colors"
                     >
-                      Blueprints &amp; Blogs
+                      Insights &amp; Guides
                     </Link>
                   </li>
                   <li>
@@ -269,19 +269,19 @@ export function Footer() {
               <div className="absolute inset-0 bg-gradient-to-t from-[#0B0D10] via-[#0B0D10]/60 to-transparent pointer-events-none" />
 
               <div className="relative z-10 flex items-center justify-between text-xs font-mono text-white/50">
-                <span className="uppercase tracking-widest text-[10px]">GLOBAL TELEMETRY</span>
-                <span className="text-[#D4F542] text-[10px] font-bold tracking-wider">ALL NODES ONLINE</span>
+                <span className="uppercase tracking-widest text-[10px]">TECHNAVIA DESK</span>
+                <span className="text-[#D4F542] text-[10px] font-bold tracking-wider">SURAT, INDIA HQ</span>
               </div>
 
               <div className="relative z-10 flex items-center justify-between text-xs font-mono pt-4">
                 <div className="flex items-center gap-2">
                   <span className="w-2.5 h-2.5 rounded-full bg-[#D4F542] shadow-[0_0_10px_#D4F542] animate-pulse" />
                   <span className="text-white font-medium">
-                    Surat, India · Serving B2B Teams Globally
+                    India &amp; International Clients
                   </span>
                 </div>
                 <span className="text-[#D4F542] text-[11px] font-bold tracking-wider hidden sm:inline">
-                  3 SYSTEMS ACTIVE
+                  SEARCH · WEB · AI
                 </span>
               </div>
             </div>
@@ -303,7 +303,7 @@ export function Footer() {
             </div>
 
             <div className="text-[#A8B0BC] uppercase tracking-widest text-[11px]">
-              BUILT TO RANK · AUTOMATED TO SCALE
+              SEARCH VISIBILITY · BETTER WEBSITES · SMARTER GROWTH SYSTEMS
             </div>
           </div>
         </div>

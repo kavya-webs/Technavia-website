@@ -26,15 +26,15 @@ export function CaseStudyTrustSection({
 
   return (
     <section className="py-16 md:py-24 px-6 md:px-14 max-w-[1280px] mx-auto w-full flex flex-col gap-16 border-t border-white/[0.08]">
-      {/* 1. Independent Verification & Client Guarantees */}
+      {/* 1. Principles & Client Ownership */}
       <div className="rounded-3xl bg-[#14161A] border border-white/[0.1] p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
         <div className="flex flex-col gap-2 max-w-xl">
           <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-[#D4F542] font-semibold">
             <ShieldCheck className="w-4 h-4" aria-hidden="true" />
-            <span>VERIFIED B2B STUDIO CREDENTIALS</span>
+            <span>TECHNAVIA STANDARDS &amp; PROFILES</span>
           </div>
           <p className="text-sm text-white/75 font-sans leading-relaxed">
-            Every engagement ships with 100% client code &amp; workflow ownership, a 21-day launch sprint, and verified external profiles across independent agency directories.
+            Every engagement is built around 100% client ownership of domains, code, content, and workflows—with clear scoping and public profiles you can inspect independently.
           </p>
         </div>
 
@@ -54,15 +54,15 @@ export function CaseStudyTrustSection({
         </div>
       </div>
 
-      {/* 2. More Verified Case Studies */}
+      {/* 2. More Selected Work */}
       <div className="flex flex-col gap-8">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
           <div>
             <span className="text-xs font-mono uppercase tracking-widest text-[#D4F542] font-semibold block mb-2">
-              MORE VERIFIED BUILDS
+              MORE SELECTED WORK
             </span>
             <h2 className="text-2xl sm:text-4xl font-tight font-semibold text-[#F8F8F5] tracking-tight">
-              Inspect other client transformations
+              Inspect other builds and concept demonstrations
             </h2>
           </div>
           <Link
@@ -110,7 +110,7 @@ export function CaseStudyTrustSection({
                   {item.headline}
                 </p>
                 <span className="pt-2 text-xs font-mono text-white/80 group-hover:text-[#D4F542] inline-flex items-center gap-1.5 transition-colors">
-                  <span>Inspect Baseline vs Outcome Dossier</span>
+                  <span>View Project Breakdown</span>
                   <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
                 </span>
               </div>
@@ -171,14 +171,14 @@ export function CaseStudyTrustSection({
           </div>
         </div>
 
-        {/* Right: Related Blueprints */}
+        {/* Right: Related Guides */}
         <div className="lg:col-span-5 flex flex-col gap-5">
           <div>
             <span className="text-xs font-mono uppercase tracking-widest text-[#D4F542] font-semibold block mb-1.5">
-              RELATED BLUEPRINTS
+              RELATED GUIDES
             </span>
             <h2 className="text-2xl sm:text-3xl font-tight font-semibold text-[#F8F8F5] tracking-tight">
-              Technical deep dives
+              Practical deep dives
             </h2>
           </div>
 
@@ -208,7 +208,7 @@ export function CaseStudyTrustSection({
                     {post.title}
                   </h3>
                   <span className="text-[11px] font-mono text-white/60 group-hover:text-white transition-colors">
-                    Read blueprint →
+                    Read guide →
                   </span>
                 </div>
               </Link>

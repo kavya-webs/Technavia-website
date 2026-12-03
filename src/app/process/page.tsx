@@ -9,16 +9,16 @@ import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { PROCESS_STEPS } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "21-Day Process (5-Day Web + 16-Day SEO) — From Audit to Launch",
+  title: "How We Work — Discovery, Foundations, Monthly Growth & Review",
   description:
-    "5 days for website + 16 days for SEO (21 days total). Our 5-stage sprint methodology: from rapid 5-day Next.js build to deep technical SEO, LLM citation graphs, and AI pipeline automation.",
+    "How Technavia Technology works with clients across recurring Search Growth Partnerships (SEO, AEO & GEO) and separately scoped Website Development or AI Automation projects.",
   alternates: {
     canonical: "https://technaviatechnology.com/process",
   },
   openGraph: {
-    title: "21-Day Process (5-Day Web + 16-Day SEO) — From Audit to Launch | Technavia Technology",
+    title: "How We Work | Technavia Technology",
     description:
-      "5 days for website + 16 days for SEO (21 days total). Our 5-stage sprint methodology: from rapid 5-day Next.js build to deep technical SEO, LLM citation graphs, and AI pipeline automation.",
+      "Our collaborative delivery rhythm: discovery and prioritization, technical foundations, monthly search growth execution, and transparent review.",
     url: "https://technaviatechnology.com/process",
     type: "website",
     images: [
@@ -26,15 +26,15 @@ export const metadata: Metadata = {
         url: "https://technaviatechnology.com/images/technavia/Banner-1.png",
         width: 1200,
         height: 630,
-        alt: "Technavia Technology — 21-Day Engineering Process (5-Day Web + 16-Day SEO)",
+        alt: "Technavia Technology — How We Work",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "21-Day Process (5-Day Web + 16-Day SEO) — From Audit to Launch | Technavia Technology",
+    title: "How We Work | Technavia Technology",
     description:
-      "5 days for website + 16 days for SEO (21 days total). Our 5-stage sprint methodology: from rapid 5-day Next.js build to deep technical SEO, LLM citation graphs, and AI pipeline automation.",
+      "How Technavia delivers monthly Search Growth Partnerships alongside separately scoped Website Development and AI Automation projects.",
     images: ["https://technaviatechnology.com/images/technavia/Banner-1.png"],
   },
 };
@@ -45,36 +45,36 @@ export default function ProcessPage() {
       <BreadcrumbJsonLd
         items={[
           { name: "Home", item: "/" },
-          { name: "Process", item: "/process" },
+          { name: "How We Work", item: "/process" },
         ]}
       />
       {/* Hero */}
       <SubpageHero
-        pageName="PROCESS"
-        titleLine1="From invisible"
-        titleLine2="to #1 recommended."
+        pageName="HOW WE WORK"
+        titleLine1="How we partner"
+        titleLine2="for lasting growth."
         highlightLine2={true}
-        subtitle="Our 21-day sprint puts your business on page 1 of Google and inside ChatGPT recommendations—plus tunes page speed and automated follow-up with zero wasted time."
-        primaryCta={{ label: "Get Free 5-Min Audit", href: "/book" }}
-        secondaryCta={{ label: "Explore 3 SEO Packages", href: "/services/seo" }}
+        subtitle="Technavia pairs structured monthly Search Growth Partnerships (SEO, AEO & GEO) with separately scoped Website Development and AI Workflow projects—aligned cleanly around your business goals."
+        primaryCta={{ label: "Discuss Your Growth Goals", href: "/book" }}
+        secondaryCta={{ label: "Explore Our Services", href: "/services" }}
         backgroundImage="/images/case-studies/night_pipeline.webp"
         wireframeNumber="05"
         statusPills={[
-          { text: "21-DAY SEARCH SPRINT", variant: "brass" },
-          { text: "GOOGLE + CHATGPT + PERPLEXITY", variant: "ghost" },
-          { text: "< 2H CLIENT TIME NEEDED", variant: "outline" },
+          { text: "DISCOVERY & PRIORITIES", variant: "brass" },
+          { text: "FOUNDATIONS & EXECUTION", variant: "ghost" },
+          { text: "MONTHLY SEARCH & ITERATION", variant: "outline" },
         ]}
       />
 
       {/* Interactive Process Widget */}
       <ProcessWidget />
 
-      {/* Week by Week Detailed Roadmap */}
+      {/* Stage by Stage Detailed Roadmap */}
       <section className="py-24 px-6 md:px-8 lg:px-14 max-w-[1280px] mx-auto w-full flex flex-col gap-12">
         <div className="flex flex-col gap-3">
-          <SectionLabel>Week by week</SectionLabel>
+          <SectionLabel>Stage by stage</SectionLabel>
           <h2 className="text-3xl sm:text-4xl font-tight font-semibold text-white">
-            What each week needs from you.
+            How each stage fits together.
           </h2>
         </div>
 

@@ -17,11 +17,11 @@ export interface TopAuditMicroFormProps {
  * Accepts either Email or WhatsApp/Phone, with Website URL strictly optional.
  */
 export function TopAuditMicroForm({
-  headline = "Get Your Free 5-Min Google & ChatGPT Audit",
-  subhead = "See where buyers are finding your competitors instead of you—recorded live for your business.",
-  serviceName = "SEO & AI Search Visibility",
+  headline = "Discuss Your Search & Website Goals",
+  subhead = "Share your details and optional website URL. We'll review your current search visibility and website experience directly.",
+  serviceName = "Search Growth Partnership (SEO, AEO & GEO)",
   sourcePage = "/",
-  submitLabel = "Send My Free Audit →",
+  submitLabel = "Discuss Your Growth Goals →",
   className = "",
 }: TopAuditMicroFormProps) {
   const [fullName, setFullName] = useState("");
@@ -63,7 +63,7 @@ export function TopAuditMicroForm({
           contact: cleanContact,
           websiteUrl: websiteUrl.trim(),
           services: [serviceName],
-          projectBrief: `Top Hero Micro-Form Free 5-Min Audit (${serviceName})`,
+          projectBrief: `Growth Goals Brief (${serviceName})`,
           sourcePage,
           website_hp: websiteHp,
         }),
@@ -71,7 +71,7 @@ export function TopAuditMicroForm({
 
       const data = await res.json();
       if (!res.ok) {
-        throw new Error(data.error || "Could not submit your audit request.");
+        throw new Error(data.error || "Could not submit your enquiry.");
       }
 
       setIsSuccess(true);
@@ -104,17 +104,17 @@ export function TopAuditMicroForm({
             <CheckCircle2 className="w-6 h-6" />
           </div>
           <h3 className="text-lg sm:text-xl font-tight font-semibold text-[#F8F8F5]">
-            Free Audit Request Received
+            Enquiry Received
           </h3>
           <p className="text-xs text-[#A8B0BC] leading-relaxed max-w-xs">
-            Thanks, <span className="text-[#F8F8F5] font-medium">{fullName}</span>. We&apos;ll send your custom 5-minute video breakdown within 24 hours.
+            Thanks, <span className="text-[#F8F8F5] font-medium">{fullName}</span>. Our team will review your business context and reply directly.
           </p>
           <button
             type="button"
             onClick={handleReset}
             className="text-xs font-mono text-[#D4F542] hover:underline cursor-pointer pt-1"
           >
-            ← Submit another website
+            ← Submit another enquiry
           </button>
         </div>
       ) : (
@@ -135,7 +135,7 @@ export function TopAuditMicroForm({
             <div className="flex items-center gap-2">
               <Sparkles className="w-3.5 h-3.5 text-[#D4F542] shrink-0" />
               <span className="text-[10.5px] font-mono uppercase tracking-[0.14em] text-[#D4F542] font-semibold">
-                FREE 5-MIN AUDIT · VIDEO REVIEW
+                START A CONVERSATION · DIRECT RESPONSE
               </span>
             </div>
             <h2 className="text-lg sm:text-xl font-tight font-semibold text-[#F8F8F5] leading-snug">
@@ -207,7 +207,7 @@ export function TopAuditMicroForm({
             {isSubmitting ? (
               <>
                 <Loader2 className="w-4 h-4 animate-spin" />
-                <span>Sending Audit Request...</span>
+                <span>Submitting Enquiry...</span>
               </>
             ) : (
               <>
@@ -218,7 +218,7 @@ export function TopAuditMicroForm({
           </button>
 
           <p className="text-[11px] font-mono text-[#A8B0BC] text-center tracking-tight">
-            Free 5-min Loom video &middot; No jargon &middot; Zero obligation
+            Plain-English advice &middot; Custom scoped &middot; Zero obligation
           </p>
         </form>
       )}

@@ -11,16 +11,16 @@ import Link from "next/link";
 import { Sparkles } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Custom AI Automations & Lead Routing Systems",
+  title: "AI & Workflow Automation — Practical Lead Routing & CRM Systems",
   description:
-    "Respond to, qualify, and book every inbound B2B lead in under 60 seconds on 24/7 autopilot. Connect website, ads, CRM, and calendar with zero Zapier tax.",
+    "Separately scoped workflow automation by Technavia Technology connecting website enquiries, WhatsApp or email alerts, CRM records, and follow-up—with optional ongoing support.",
   alternates: {
     canonical: "https://technaviatechnology.com/services/ai-automations",
   },
   openGraph: {
-    title: "Custom AI Automations & Lead Routing Systems | Technavia Technology",
+    title: "AI & Workflow Automation | Technavia Technology",
     description:
-      "Respond to, qualify, and book every inbound B2B lead in under 60 seconds on 24/7 autopilot. Connect website, ads, CRM, and calendar with zero Zapier tax.",
+      "Project-scoped AI and workflow automation connecting inbound enquiries, team alerts, CRM updates, and operational handoffs cleanly.",
     url: "https://technaviatechnology.com/services/ai-automations",
     type: "website",
     images: [
@@ -28,145 +28,145 @@ export const metadata: Metadata = {
         url: "https://technaviatechnology.com/images/technavia/Banner-1.png",
         width: 1200,
         height: 630,
-        alt: "Technavia Technology — Custom AI Automations",
+        alt: "Technavia Technology — AI & Workflow Automation",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Custom AI Automations & Lead Routing Systems | Technavia Technology",
+    title: "AI & Workflow Automation | Technavia Technology",
     description:
-      "Respond to, qualify, and book every inbound B2B lead in under 60 seconds on 24/7 autopilot. Connect website, ads, CRM, and calendar with zero Zapier tax.",
+      "Practical project-scoped automation connecting inbound enquiries, notifications, and CRMs cleanly—with optional support.",
     images: ["https://technaviatechnology.com/images/technavia/Banner-1.png"],
   },
 };
 
 const PAIN_COMPARISON = [
   {
-    manual: "Leads sit in inboxes for 4–12 hours while buying intent fades",
-    automated: "Inbound leads qualified and contacted in under 60 seconds",
+    manual: "Enquiries sit unread across shared inboxes while buyers move on elsewhere",
+    automated: "Structured capture routes new enquiries promptly with clear alerts",
   },
   {
-    manual: "Reps waste 10–15 hours/week on manual data entry and CRM updates",
-    automated: "Enriched with company size, role, and intent before reps even open the lead",
+    manual: "Team members spend hours copying form notes into CRMs and spreadsheets",
+    automated: "Contact details, source notes, and status updates sync automatically",
   },
   {
-    manual: "Generic, robotic follow-ups that prospects ignore",
-    automated: "Personalized outreach that sounds human and matches their specific inquiry",
+    manual: "Inconsistent follow-up depends entirely on who checks email first",
+    automated: "Clear acknowledgement messages and owner assignment keep handoffs consistent",
   },
   {
-    manual: "Ballooning monthly Zapier invoices with arbitrary task limits",
-    automated: "Zero recurring per-task fees—hosted on infrastructure you 100% own",
+    manual: "Fragile patchwork scripts fail silently without telling anyone",
+    automated: "Built with validation, clear logging, and error alerts if a service changes",
   },
   {
-    manual: "Leads slip through cracks when reps are busy or off-shift",
-    automated: "24/7 autopilot that never misses an inquiry or forgets to follow up",
+    manual: "Mandatory complex software retainers even for straightforward workflows",
+    automated: "Scoped cleanly as a dedicated project with optional ongoing maintenance",
   },
 ];
 
 const TARGET_AUDIENCE = [
   {
-    tag: "GROWTH & PIPELINE",
-    title: "B2B Sales & Growth Leaders",
-    desc: "Missing revenue because warm inbound leads wait hours for a reply while competitors strike first.",
+    tag: "GROWING SERVICE TEAMS",
+    title: "Businesses Handling Steady Enquiries",
+    desc: "Reducing response lag when new leads arrive from Google search, website forms, or WhatsApp after hours or between meetings.",
   },
   {
-    tag: "OPERATIONS EFFICIENCY",
-    title: "Founders & COOs Scaling Lean",
-    desc: "Spending expensive team hours copy-pasting CRM data instead of closing deals and serving clients.",
+    tag: "LEAN OPERATIONS",
+    title: "Teams Tired of Manual CRM Updates",
+    desc: "Connecting website intake directly to your tracking sheet or CRM so staff focus on real client conversations.",
   },
   {
-    tag: "STABLE INFRASTRUCTURE",
-    title: "Agencies & High-Ticket Service Firms",
-    desc: "Drowning in Zapier invoices and broken automations that fail silently under volume.",
+    tag: "SUPPORTING SEARCH GROWTH",
+    title: "Companies Converting More Search Traffic",
+    desc: "Ensuring higher organic enquiry volume turns into organized, timely follow-up rather than inbox clutter.",
   },
 ];
 
 const BLUEPRINT_STAGES = [
   {
     num: "01",
-    tag: "0.2s TRIGGER",
-    title: "Instant Capture",
-    desc: "Prospect submits a website form, ad lead form, or booking request. The system catches it instantly.",
+    tag: "STAGE 01 · CAPTURE",
+    title: "Structured Intake",
+    desc: "Prospect submits your website or enquiry form; key contact details and goals are validated cleanly.",
   },
   {
     num: "02",
-    tag: "< 30s ENRICHMENT",
-    title: "AI Research & Scoring",
-    desc: "AI instantly verifies the email, analyzes company size, and scores intent against your Ideal Customer Profile in under 30 seconds.",
+    tag: "STAGE 02 · CONTEXT",
+    title: "Categorization & Routing",
+    desc: "Deterministic rules and optional AI classification sort enquiries by service line or priority.",
   },
   {
     num: "03",
-    tag: "< 60s OUTREACH",
-    title: "Personalized Outreach & Booking",
-    desc: "Qualified leads receive an instant, personalized message with a direct link to book on your calendar.",
+    tag: "STAGE 03 · REPLY",
+    title: "Enquiry Acknowledgement & Next Step",
+    desc: "New enquiries receive a timely, polite confirmation or routing update so potential clients know their request is being handled.",
   },
   {
     num: "04",
-    tag: "ZERO MANUAL ENTRY",
-    title: "CRM Sync & Team Brief",
-    desc: "Your CRM (HubSpot, Salesforce, Pipedrive, etc.) is fully updated, and your team gets a concise Slack/Teams brief.",
+    tag: "CLEAN RECORDS",
+    title: "CRM Sync & Team Alerts",
+    desc: "Your CRM or internal tracking sheet updates cleanly, and your team receives an organized notification with key enquiry context.",
   },
 ];
 
 const WORKFLOW_CARDS = [
   {
     num: "01",
-    title: "Instant Lead Response & Routing",
-    desc: "Capture leads from your site or ads, score them instantly, and route high-value prospects to the right rep in under a minute.",
+    title: "Enquiry Routing & Notifications",
+    desc: "Capture leads from your website or campaigns, organize required context, and alert the right team member promptly.",
   },
   {
     num: "02",
-    title: "AI Lead Qualification",
-    desc: "Automatically assess company fit, budget, and readiness from form submissions and public data before booking calls.",
+    title: "Structured Intake & Triage",
+    desc: "Sort inbound enquiries by service line, region, or priority using deterministic rules and practical AI categorization.",
   },
   {
     num: "03",
-    title: "Two-Way CRM Synchronization",
-    desc: "Keep your CRM, calendar, email, and messaging platforms in perfect real-time sync with zero manual data entry.",
+    title: "CRM & Spreadsheet Sync",
+    desc: "Keep enquiry records, status changes, and contact details aligned across your forms and customer tracking tools.",
   },
   {
     num: "04",
-    title: "Automated Follow-Up Sequences",
-    desc: "Multi-touch email and WhatsApp follow-up sequences that adapt to prospect replies and stop automatically once booked.",
+    title: "Follow-Up Coordination",
+    desc: "Reduce dropped threads with structured follow-up reminders, confirmation messages, and scheduling handoffs.",
   },
   {
     num: "05",
     title: "Client Onboarding Workflows",
-    desc: "Automatically generate client portals, trigger welcome emails, invite team members, and create project tasks upon contract signing.",
+    desc: "Automate repetitive admin kickoff tasks—folder setup, intake checklists, and internal task creation once projects begin.",
   },
   {
     num: "06",
-    title: "Automated Pipeline & Ops Reporting",
-    desc: "Weekly automated digests sent to Slack or email showing pipeline health, speed-to-lead times, and conversion rates.",
+    title: "Activity Digests & Monitoring",
+    desc: "Receive regular enquiry summaries and error alerts so your team spots bottlenecks without digging through spreadsheets.",
   },
 ];
 
 const FAQS = [
   {
-    question: "How quickly can this be set up?",
+    question: "How does AI & Workflow Automation work with Search Growth?",
     answer:
-      "Most custom automation workflows are designed, tested, and fully deployed within 10 to 14 business days. We map your current processes first, build the system in a staging environment, and run live tests before switching production traffic.",
+      "Search Growth helps bring qualified prospects to your website, and workflow automation helps ensure those enquiries are routed, logged, and acknowledged without manual copy-pasting. Automation builds are scoped separately as focused projects.",
   },
   {
-    question: "Do we have to switch our existing CRM or tools?",
+    question: "Do we have to replace our existing CRM or email setup?",
     answer:
-      "No. We integrate directly with your current tech stack—HubSpot, Salesforce, Pipedrive, Zoho, Slack, Google Workspace, and Microsoft 365. You keep using the tools your team already knows.",
+      "No. We inspect the tools and inbox setup your team already uses first, and connect workflows to fit your real operational process—whether that involves a full CRM or structured sheets and notifications.",
   },
   {
-    question: "Why is this better than Zapier or Make?",
+    question: "What happens if an API or third-party integration throws an error?",
     answer:
-      "Zapier and Make charge recurring fees for every single task your workflows execute, which can easily cost hundreds of dollars every month as you grow. We build on modern open-source automation infrastructure that you own completely, with zero per-task costs and enterprise-grade data privacy.",
+      "Any automation depends on third-party platforms and APIs, which can occasionally change or rate-limit. We design clear validation, logging, and error notifications so issues surface right away instead of dropping enquiries silently.",
   },
   {
-    question: "What happens if an API or third-party tool breaks?",
+    question: "Is ongoing maintenance required or optional?",
     answer:
-      "Every workflow we build includes automated error handling and alerting. If an external API experiences downtime, the system automatically logs the retry, notifies your team on Slack, and ensures zero lead data is lost.",
+      "It is optional. Every project includes clear handover documentation and testing, and businesses that want ongoing workflow updates, API monitoring, or expansion can add optional support.",
   },
   {
-    question: "Do you maintain the system after launch?",
+    question: "Can small teams start with just one practical workflow?",
     answer:
-      "Yes. We provide 30 days of complimentary monitoring and fine-tuning after launch, plus optional ongoing maintenance packages so your workflows stay reliable as your business scales.",
+      "Yes. Most clients start with one high-value bottleneck—such as clean website-to-CRM lead capture and instant team alerts—before expanding into broader workflow automation.",
   },
 ];
 
@@ -175,22 +175,22 @@ export default function AiAutomationsPage() {
     <div className="relative min-h-screen bg-[#0B0D10] text-[#F8F8F5] selection:bg-[#D4F542] selection:text-black">
       {/* Sticky Top Notification Strip */}
       <Suspense fallback={null}>
-        <AdHeaderBar offerText="B2B Speed-to-Lead Architecture: Respond to every lead in under 60 seconds." />
+        <AdHeaderBar offerText="Project-Scoped Service: Practical lead handling & workflow automation connecting your site and CRM." />
       </Suspense>
 
       {/* SEO Structured Data */}
       <ServiceJsonLd
-        name="Custom AI Automations & Lead Routing"
-        description="Respond to, qualify, and book every inbound B2B lead in under 60 seconds on 24/7 autopilot. Connect website, ads, CRM, and calendar with zero Zapier tax."
-        serviceType="B2B Lead Pipeline & Operations Automation"
+        name="AI & Workflow Automation"
+        description="Project-scoped workflow automation connecting inbound website enquiries, notifications, CRM updates, and routine operational handoffs—with optional ongoing support."
+        serviceType="AI & Business Workflow Automation"
         url="https://technaviatechnology.com/services/ai-automations"
       />
-      <FaqJsonLd faqs={FAQS} />
+      <FaqJsonLd faqs={FAQS} pageUrl="https://technaviatechnology.com/services/ai-automations" />
       <BreadcrumbJsonLd
         items={[
           { name: "Home", item: "/" },
           { name: "Services", item: "/services" },
-          { name: "AI Automations", item: "/services/ai-automations" },
+          { name: "AI & Workflow Automation", item: "/services/ai-automations" },
         ]}
       />
 
@@ -207,17 +207,17 @@ export default function AiAutomationsPage() {
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.1] w-fit">
               <span className="w-2 h-2 rounded-full bg-[#D4F542] shadow-[0_0_8px_#D4F542]" />
               <span className="text-[11px] font-mono uppercase tracking-[0.14em] text-white/85">
-                SUPPORTING SERVICE · FOR B2B TEAMS LOSING LEADS TO SLOW FOLLOW-UP
+                PROJECT-SCOPED CAPABILITY · PRACTICAL LEAD &amp; CRM AUTOMATION
               </span>
             </div>
 
             <h1 className="text-3xl sm:text-5xl lg:text-[52px] font-tight font-semibold tracking-[-0.04em] text-white leading-[1.06]">
-              Respond to, qualify, and book every inbound B2B lead in{" "}
-              <span className="text-[#D4F542]">under 60 seconds</span>—24/7.
+              Handle inbound enquiries faster with{" "}
+              <span className="text-[#D4F542]">practical workflow automation</span>.
             </h1>
 
             <p className="text-sm sm:text-base text-white/75 leading-relaxed font-sans max-w-2xl">
-              Once your SEO and ads bring in inquiries, our AI automations respond, qualify, and book every B2B lead in under 60 seconds—connecting your forms, CRM, and calendar while saving 15–30 team hours a week with zero recurring Zapier per-task fees.
+              As stronger search visibility brings more leads into your business, slow manual handoffs cost real opportunities. We build project-scoped workflows connecting your website enquiries, team notifications, CRM updates, and follow-up processes—with optional ongoing support.
             </p>
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
@@ -225,14 +225,14 @@ export default function AiAutomationsPage() {
                 href="#service-book"
                 className="h-12 sm:h-14 px-8 rounded-xl bg-[#D4F542] hover:bg-[#D4F542]/90 text-black font-mono font-semibold text-xs tracking-wider uppercase flex items-center justify-center gap-2 transition-transform active:scale-95 shadow-[0_0_24px_rgba(212,245,66,0.35)] cursor-pointer"
               >
-                <span>Map My Automation Roadmap</span>
+                <span>Discuss Your Growth Goals</span>
                 <ArrowRight className="w-4 h-4" />
               </a>
               <a
                 href="#automation-flow"
                 className="h-12 sm:h-14 px-6 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.1] text-white font-mono text-xs tracking-wider uppercase flex items-center justify-center gap-2 transition-colors cursor-pointer"
               >
-                <span>See the 60-Second Flow ↓</span>
+                <span>See How Workflows Run ↓</span>
               </a>
             </div>
 
@@ -240,35 +240,35 @@ export default function AiAutomationsPage() {
             <div className="flex flex-wrap items-center gap-y-2 gap-x-4 pt-3 text-[11px] font-mono text-white/50">
               <div className="flex items-center gap-1.5">
                 <CheckCircle2 className="w-3.5 h-3.5 text-[#D4F542]" />
-                <span>&lt; 60-SECOND LEAD RESPONSE</span>
+                <span>PROMPT ENQUIRY ROUTING</span>
               </div>
               <span className="text-white/20">·</span>
               <div className="flex items-center gap-1.5">
                 <CheckCircle2 className="w-3.5 h-3.5 text-[#D4F542]" />
-                <span>2-WAY CRM SYNC</span>
+                <span>CRM &amp; NOTIFICATION SYNC</span>
               </div>
               <span className="text-white/20">·</span>
               <div className="flex items-center gap-1.5">
                 <CheckCircle2 className="w-3.5 h-3.5 text-[#D4F542]" />
-                <span>ZERO MONTHLY ZAPIER TAX</span>
+                <span>LOGGING &amp; ERROR ALERTS</span>
               </div>
             </div>
           </div>
 
-          {/* Right Column: Top 5-Min Audit Micro-Form */}
+          {/* Right Column: Top Enquiry Micro-Form */}
           <div className="lg:col-span-5 w-full max-w-md mx-auto lg:max-w-none">
             <TopAuditMicroForm
-              headline="Get Your Free 5-Min Lead Speed & Automation Audit"
-              subhead="Tell us where leads slip through the cracks—we'll record a custom 5-minute workflow breakdown."
-              serviceName="Custom AI Automations"
+              headline="Discuss Your Lead & Workflow Systems"
+              subhead="Tell us where manual enquiry handling or CRM entry slows your team down. We'll help scope a clean workflow."
+              serviceName="AI & Workflow Automation"
               sourcePage="/services/ai-automations"
-              submitLabel="Send My Free Audit →"
+              submitLabel="Discuss Your Growth Goals →"
             />
           </div>
         </div>
       </section>
 
-      {/* Live AI Lead Pipeline Visualization Showcase */}
+      {/* Workflow Architecture Visualization Showcase */}
       <section className="py-12 md:py-16 px-6 md:px-10 lg:px-16 border-b border-white/[0.08] bg-[#0B0D10]">
         <div className="max-w-[900px] mx-auto">
           <AutomationsHeroMockup />
@@ -282,13 +282,13 @@ export default function AiAutomationsPage() {
         <div className="max-w-[1280px] mx-auto flex flex-col gap-12">
           <div className="flex flex-col gap-3 text-center max-w-3xl mx-auto">
             <span className="text-[11px] font-mono uppercase tracking-[0.16em] text-[#D4F542]">
-              THE COST OF MANUAL FOLLOW-UP
+              THE COST OF DISCONNECTED FOLLOW-UP
             </span>
             <h2 className="text-2xl sm:text-4xl font-tight font-semibold tracking-tight text-white">
-              Manual follow-up quietly leaks revenue every day.
+              Slow or inconsistent follow-up leaks hard-won search opportunities.
             </h2>
             <p className="text-xs sm:text-sm text-white/60">
-              Speed-to-lead is the single biggest conversion lever in B2B sales. Here is what changes when your operations run on autopilot.
+              Connecting enquiries, notifications, and CRM tracking removes repetitive bottlenecks without forcing your team to adopt complicated tools.
             </p>
           </div>
 
@@ -383,10 +383,10 @@ export default function AiAutomationsPage() {
               HOW IT WORKS
             </span>
             <h2 className="text-2xl sm:text-4xl font-tight font-semibold tracking-tight text-white">
-              How your automated B2B lead engine works.
+              How a structured enquiry workflow runs.
             </h2>
             <p className="text-xs sm:text-sm text-white/60">
-              Four synchronized stages that transform a cold form submission into a scheduled sales call in under 60 seconds.
+              Four coordinated stages connecting enquiry intake, routing, confirmation, and CRM records cleanly.
             </p>
           </div>
 
@@ -419,13 +419,13 @@ export default function AiAutomationsPage() {
         <div className="max-w-[1280px] mx-auto flex flex-col gap-12">
           <div className="flex flex-col gap-3 text-center max-w-3xl mx-auto">
             <span className="text-[11px] font-mono uppercase tracking-[0.16em] text-[#D4F542]">
-              OPERATIONS ROADMAP
+              WORKFLOW EXAMPLES
             </span>
             <h2 className="text-2xl sm:text-4xl font-tight font-semibold tracking-tight text-white">
-              Six revenue &amp; ops workflows we automate.
+              Six practical workflows we scope and connect.
             </h2>
             <p className="text-xs sm:text-sm text-white/60">
-              Battle-tested B2B workflows configured on dedicated infrastructure with zero per-task software markup.
+              Tailored project workflows integrated with your existing tools and documented cleanly for your team.
             </p>
           </div>
 
@@ -445,20 +445,20 @@ export default function AiAutomationsPage() {
       </section>
 
       {/* ========================================================
-          SECTION 6: SPEED & OWNERSHIP GUARANTEE BANNER
+          SECTION 6: WORKFLOW RELIABILITY & DOCUMENTATION BANNER
           ======================================================== */}
       <section className="py-16 md:py-20 px-6 md:px-10 lg:px-16 border-b border-white/[0.08]">
         <div className="max-w-[1100px] mx-auto p-8 sm:p-12 rounded-3xl bg-[#14161A] border-2 border-[#D4F542] shadow-[0_0_40px_rgba(212,245,66,0.18)] flex flex-col md:flex-row items-center justify-between gap-8">
           <div className="flex flex-col gap-3 max-w-2xl">
             <div className="flex items-center gap-2 text-[#D4F542] font-mono text-xs font-bold uppercase tracking-wider">
               <ShieldCheck className="w-5 h-5 text-[#D4F542]" />
-              <span>SPEED &amp; FULL OWNERSHIP GUARANTEE</span>
+              <span>PRACTICAL DELIVERY &amp; OPTIONAL SUPPORT</span>
             </div>
             <h3 className="text-2xl sm:text-3xl font-tight font-semibold text-white">
-              Our Sub-60s Speed &amp; Full Ownership Guarantee
+              Transparent Scoping, Logging &amp; Clear Handover
             </h3>
             <p className="text-xs sm:text-sm text-white/70 leading-relaxed font-sans">
-              Every workflow is stress-tested before launch to run reliably under 60 seconds, documented for your team, and hosted on infrastructure you 100% own—with zero ongoing per-task SaaS markup.
+              Every automation project is tested with live inputs, documented for your team, and configured with error notifications so API or workflow issues are caught promptly. Optional ongoing maintenance is available whenever your stack evolves.
             </p>
           </div>
 
@@ -467,7 +467,7 @@ export default function AiAutomationsPage() {
               href="#service-book"
               className="h-12 sm:h-14 px-8 rounded-xl bg-[#D4F542] hover:bg-[#D4F542]/90 text-black font-mono font-semibold text-xs tracking-wider uppercase flex items-center justify-center gap-2 transition-transform active:scale-95 shadow-[0_0_20px_rgba(212,245,66,0.3)] cursor-pointer"
             >
-              <span>Map My Automation Roadmap →</span>
+              <span>Discuss Your Growth Goals</span>
               <ArrowRight className="w-4 h-4" />
             </a>
           </div>
@@ -475,7 +475,7 @@ export default function AiAutomationsPage() {
       </section>
 
       {/* ========================================================
-          SECTION 7: REAL B2B FAQS
+          SECTION 7: FAQS
           ======================================================== */}
       <section className="py-20 md:py-28 px-6 md:px-10 lg:px-16 border-b border-white/[0.08] bg-[#0E1014]">
         <div className="max-w-[900px] mx-auto flex flex-col gap-10">
@@ -484,7 +484,7 @@ export default function AiAutomationsPage() {
               CLARITY FIRST
             </span>
             <h2 className="text-2xl sm:text-4xl font-tight font-semibold tracking-tight text-white">
-              Questions B2B teams ask before automating.
+              Common questions about workflow automation.
             </h2>
           </div>
 
@@ -517,13 +517,13 @@ export default function AiAutomationsPage() {
           <div className="max-w-2xl mx-auto w-full rounded-2xl bg-[#14161A]/80 border border-[#D4F542]/30 px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div className="flex items-center gap-2.5 text-xs sm:text-sm text-[#F8F8F5]">
               <Sparkles className="w-4 h-4 text-[#D4F542] shrink-0" aria-hidden="true" />
-              <span>Need more ready-to-buy leads coming into your pipeline first?</span>
+              <span>Want consistent search traffic filling your pipeline first?</span>
             </div>
             <Link
               href="/services/seo"
               className="font-mono text-xs text-[#D4F542] hover:underline font-semibold shrink-0"
             >
-              Explore Our 3 SEO Packages →
+              Explore Search Growth Partnership →
             </Link>
           </div>
         </div>

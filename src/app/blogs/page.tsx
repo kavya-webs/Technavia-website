@@ -7,16 +7,16 @@ import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { ARTICLES } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Engineering Blueprints: SEO, LLM Visibility & AI",
+  title: "Insights — Practical Guides on SEO, AEO, GEO & Websites",
   description:
-    "Technical field notes, real-world benchmarks, and architecture blueprints for engineering sub-second websites, winning LLM citations, and running automations.",
+    "Practical guides and plain-English articles from Technavia Technology on Google SEO, Answer Engine Optimization, Generative Engine Optimization, websites, and automation.",
   alternates: {
     canonical: "https://technaviatechnology.com/blogs",
   },
   openGraph: {
-    title: "Engineering Blueprints: SEO, LLM Visibility & AI",
+    title: "Insights — Practical Guides on SEO, AEO, GEO & Websites",
     description:
-      "Technical field notes, real-world benchmarks, and architecture blueprints for engineering sub-second websites, winning LLM citations, and running automations.",
+      "Plain-English guides from Technavia Technology on Google SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), websites, and workflow automation.",
     url: "https://technaviatechnology.com/blogs",
     type: "website",
     images: [
@@ -24,15 +24,15 @@ export const metadata: Metadata = {
         url: "https://technaviatechnology.com/images/technavia/Banner-1.png",
         width: 1200,
         height: 630,
-        alt: "Technavia Technology — Technical Blueprints & Insights",
+        alt: "Technavia Technology — Insights on SEO, AEO, GEO & Websites",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Engineering Blueprints: SEO, LLM Visibility & AI",
+    title: "Insights — Practical Guides on SEO, AEO, GEO & Websites",
     description:
-      "Technical field notes, real-world benchmarks, and architecture blueprints for engineering sub-second websites, winning LLM citations, and running automations.",
+      "Plain-English guides from Technavia Technology on Google SEO, AEO, GEO, website clarity, and practical workflow automation.",
     images: ["https://technaviatechnology.com/images/technavia/Banner-1.png"],
   },
 };
@@ -43,24 +43,24 @@ export default function BlogsPage() {
       <BreadcrumbJsonLd
         items={[
           { name: "Home", item: "/" },
-          { name: "Blueprints", item: "/blogs" },
+          { name: "Insights", item: "/blogs" },
         ]}
       />
       {/* Hero Header with Background Photography & Visual Parity */}
       <SubpageHero
-        pageName="BLOGS"
-        titleLine1="Blueprints for ranking,"
-        titleLine2="visibility & automation."
+        pageName="INSIGHTS"
+        titleLine1="Practical guides on search,"
+        titleLine2="websites & AI visibility."
         highlightLine2={true}
-        subtitle="Technical field notes, real-world benchmarks, and architecture blueprints from engineering sub-second websites, securing LLM citations, and running background pipelines on autopilot."
+        subtitle="Plain-English insights from Technavia on Google SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), conversion-focused websites, and practical workflow automation."
         backgroundImage="/images/office/seo-studio.webp"
         wireframeNumber="04"
-        badgeText="BLUEPRINTS & RESEARCH"
+        badgeText="PRACTICAL GUIDES"
         statusPills={[
-          { text: "6 BLUEPRINTS PUBLISHED", variant: "brass" },
-          { text: "AEO / GEO VALIDATED", variant: "ghost" },
+          { text: "6 GUIDES PUBLISHED", variant: "brass" },
+          { text: "SEO · AEO · GEO", variant: "ghost" },
         ]}
-        primaryCta={{ label: "Book an audit", href: "/book" }}
+        primaryCta={{ label: "Discuss Your Growth Goals", href: "/book" }}
         secondaryCta={{ label: "Explore services", href: "/services" }}
       />
 

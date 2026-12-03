@@ -82,13 +82,13 @@ export function FaqSection({ showHeader = true }: FaqSectionProps = {}) {
           {/* Section Heading — De-duplicated when showHeader is false */}
           {showHeader && (
             <div className="flex flex-col gap-4">
-              <SectionLabel>Questions</SectionLabel>
+              <SectionLabel>Common Questions</SectionLabel>
               <h2 className="text-4xl sm:text-5xl lg:text-6xl font-tight font-semibold tracking-[-0.03em] text-[#F8F8F5] leading-[1.05]">
                 Asked before <br />
-                <span className="text-[#D4F542]">every first workflow.</span>
+                <span className="text-[#D4F542]">starting a partnership.</span>
               </h2>
               <p className="text-base sm:text-lg text-white/70 leading-relaxed font-sans max-w-xl">
-                Straight answers on tools, access, timelines and what happens when something breaks at 2 a.m.
+                Straight answers on Search Growth Partnerships, SEO, AEO, GEO, separate website and automation projects, and realistic expectations.
               </p>
             </div>
           )}
@@ -169,7 +169,7 @@ export function FaqSection({ showHeader = true }: FaqSectionProps = {}) {
                 Still have a question?
               </h3>
               <p className="text-sm text-white/60 font-sans leading-relaxed">
-                Write to us with the tool stack you run. A real person replies inside one working day.
+                Write to us with your website or business priorities. Our team replies directly with clear, practical answers.
               </p>
             </div>
             <a

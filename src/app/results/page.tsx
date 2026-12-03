@@ -8,9 +8,9 @@ import { ResultsGridWithPreview } from "@/components/results/ResultsGridWithPrev
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Results & Case Studies — Verified Web Engineering ROI",
+  title: "Selected Work & Case Studies — SEO, AEO, GEO & Websites",
   description:
-    "Explore verified engineering outcomes and live self-hosted mirrors: Seravolve, TG media, and COSMO SOLOR with sub-second Core Web Vitals and inquiry surges.",
+    "Inspect selected work from Technavia Technology across Search Growth (SEO, AEO & GEO), Website Development, and live builds like Seravolve, TG media, and COSMO SOLOR.",
   alternates: {
     canonical: "https://technaviatechnology.com/results",
   },
@@ -49,29 +49,29 @@ export default function ResultsPage() {
       />
       {/* Page Hero */}
       <SubpageHero
-        pageName="RESULTS & LIVE BUILDS"
-        titleLine1="Real hosted builds,"
-        titleLine2="proven ROI."
+        pageName="SELECTED WORK"
+        titleLine1="Real websites,"
+        titleLine2="built for visibility."
         highlightLine2={true}
-        subtitle="Inspect verified client outcomes across Google SEO, AI search visibility, conversion websites, and automated follow-up systems."
-        primaryCta={{ label: "Get Free 5-Min Audit", href: "/services/seo#service-book" }}
+        subtitle="Inspect live builds and demonstration concepts across Search Growth (SEO, AEO & GEO), conversion-focused Website Development, and practical automation workflows."
+        primaryCta={{ label: "Discuss Your Growth Goals", href: "/services/seo#service-book" }}
         secondaryCta={{ label: "View Case Studies", href: "/case-studies" }}
         backgroundImage="/images/case-studies/tools_architecture.webp"
         wireframeNumber="06"
         statusPills={[
-          { text: "100/100 CORE WEB VITALS", variant: "brass" },
-          { text: "D2C & CRO ENGINE", variant: "ghost" },
-          { text: "EDITORIAL MOTION UX", variant: "outline" },
-          { text: "CLEAN-TECH SCALE", variant: "ghost" },
+          { text: "SEARCH GROWTH FIRST", variant: "brass" },
+          { text: "PRODUCTION & DEMO BUILDS", variant: "ghost" },
+          { text: "CLEAR DELIVERABLES", variant: "outline" },
+          { text: "PRACTICAL EXECUTION", variant: "ghost" },
         ]}
       />
 
       {/* Results Grid List with Interactive Preview */}
       <section className="py-24 px-6 md:px-8 lg:px-14 max-w-[1280px] mx-auto w-full flex flex-col gap-12">
         <div className="flex flex-col gap-3">
-          <SectionLabel>PROVEN BUILDS & CLIENT MIRRORS</SectionLabel>
+          <SectionLabel>SELECTED PROJECTS &amp; DEMOS</SectionLabel>
           <h2 className="text-3xl sm:text-4xl font-tight font-semibold text-white">
-            Inspect real engineering quality across production deployments.
+            Inspect layout quality across live production websites and concept builds.
           </h2>
         </div>
 

@@ -7,16 +7,16 @@ import { BookSection } from "@/components/sections/BookSection";
 import { ServiceJsonLd, BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Services — Web Engineering, LLM Visibility & AI Systems",
+  title: "Services — Search Growth Partnership, Websites & AI Automation",
   description:
-    "Explore Technavia Technology's three core engineering systems: conversion Next.js web development with sub-second Core Web Vitals, LLM visibility (AEO/GEO), and custom AI automations.",
+    "Explore Technavia Technology's flagship monthly Search Growth Partnership (SEO, AEO & GEO), plus separately scoped Website Development & Optimization and AI & Workflow Automation.",
   alternates: {
     canonical: "https://technaviatechnology.com/services",
   },
   openGraph: {
-    title: "Services — Web Engineering, LLM Visibility & AI Systems | Technavia Technology",
+    title: "Services — Search Growth Partnership, Websites & AI Automation | Technavia Technology",
     description:
-      "Explore Technavia Technology's three core engineering systems: conversion Next.js web development with sub-second Core Web Vitals, LLM visibility (AEO/GEO), and custom AI automations.",
+      "Flagship monthly Search Growth Partnership combining SEO, AEO & GEO—plus separately scoped Website Development and AI & Workflow Automation.",
     url: "https://technaviatechnology.com/services",
     type: "website",
     images: [
@@ -24,15 +24,15 @@ export const metadata: Metadata = {
         url: "https://technaviatechnology.com/images/technavia/Banner-1.png",
         width: 1200,
         height: 630,
-        alt: "Technavia Technology — Built to Rank. Automated to Scale.",
+        alt: "Technavia Technology — Search Visibility, Websites & Growth Systems",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Services — Web Engineering, LLM Visibility & AI Systems | Technavia Technology",
+    title: "Services — Search Growth Partnership, Websites & AI Automation | Technavia Technology",
     description:
-      "Explore Technavia Technology's three core engineering systems: conversion Next.js web development with sub-second Core Web Vitals, LLM visibility (AEO/GEO), and custom AI automations.",
+      "Monthly Search Growth Partnerships (SEO, AEO & GEO) plus separately scoped Website Development and AI & Workflow Automation.",
     images: ["https://technaviatechnology.com/images/technavia/Banner-1.png"],
   },
 };
@@ -41,56 +41,56 @@ const SERVICES_DATA = [
   {
     id: "seo",
     num: "01",
-    title: "SEO & AI Search Visibility",
-    tagline: "Flagship service with Basic, Advanced & Enterprise packages so Google and ChatGPT recommend you first.",
+    title: "Search Growth Partnership",
+    tagline: "Flagship monthly SEO, AEO & GEO programme tailored to your market, competition, and website.",
     href: "/services/seo",
-    ctaLabel: "Explore SEO Packages (Basic / Advanced / Enterprise)",
+    ctaLabel: "Explore Search Growth Partnership",
     deliverables: [
-      "Basic SEO: Local & small-business Google rankings",
-      "Advanced SEO: E-commerce & ChatGPT/Perplexity visibility",
-      "Enterprise SEO: Multi-location & full entity authority",
-      "Clear competitor gap breakdown & FAQ answer hubs",
-      "Live ranking & AI citation tracking with zero lock-in",
+      "Technical SEO, keyword intent & competitor gap strategy",
+      "On-page optimization, content improvements & internal linking",
+      "Ethical authority building & relevant backlink outreach",
+      "AEO question hubs, GEO entity clarity & structured data",
+      "Consistent AI prompt-set checks & monthly performance reviews",
     ],
-    timeline: "21-Day Sprint · Flagship",
-    metric: "#1 TARGET",
-    metricLabel: "Google & ChatGPT",
+    timeline: "Monthly Partnership · Flagship",
+    metric: "SEO · AEO · GEO",
+    metricLabel: "Core Growth Focus",
   },
   {
     id: "web-development",
     num: "02",
-    title: "Web Development",
-    tagline: "Supporting service: fast, mobile-first websites and stores built to turn ad clicks and SEO visitors into buyers.",
+    title: "Website Development & Optimization",
+    tagline: "Separately scoped project work for fast, mobile-usable websites engineered to explain and convert.",
     href: "/services/web-development",
-    ctaLabel: "Explore Web Development",
+    ctaLabel: "Explore Website Development",
     deliverables: [
-      "Conversion-focused design & plain-English sales copy",
-      "Sub-1.0s mobile load times so paid ad clicks don't bounce",
-      "Built ready to pair cleanly with our 3 SEO packages",
-      "Easy team editing with walkthrough video handover",
-      "100% ownership of code, domain & site with zero monthly rent",
+      "Clear messaging hierarchy & conversion-focused UX flows",
+      "Practical speed & Core Web Vitals optimization across mobile & desktop",
+      "Search-friendly structure that supports ongoing SEO growth",
+      "Clean handover documentation & team editing guidance",
+      "Full client ownership of website code, domain & content",
     ],
-    timeline: "21 Days · Supporting",
-    metric: "< 1.0s",
-    metricLabel: "Mobile Speed",
+    timeline: "Scoped Project · Supporting",
+    metric: "SPEED & UX",
+    metricLabel: "Conversion Focus",
   },
   {
     id: "ai-automations",
     num: "03",
-    title: "Custom AI Automations",
-    tagline: "Supporting service: once SEO and ads bring in inquiries, follow up and book B2B leads in under 60 seconds.",
+    title: "AI & Workflow Automation",
+    tagline: "Project-scoped lead routing, CRM syncing, and follow-up systems—with optional ongoing support.",
     href: "/services/ai-automations",
-    ctaLabel: "Explore AI Automations",
+    ctaLabel: "Explore AI & Workflow Automation",
     deliverables: [
-      "Instant inbound lead capture & qualification under 60s",
-      "Personalized email / WhatsApp replies + calendar booking",
-      "Two-way HubSpot, Salesforce & CRM synchronization",
-      "Real-time Slack/Teams alerts with company brief",
-      "Hosted on infrastructure you own with zero per-task Zapier fees",
+      "Prompt inbound enquiry notifications & structured intake routing",
+      "Clean CRM updates, status syncing & lead tracking",
+      "Practical triage workflows so enquiries don't get lost in inboxes",
+      "Error logging & alerts wired into tools your team uses",
+      "Separately scoped delivery with optional maintenance support",
     ],
-    timeline: "10–21 Days · Supporting",
-    metric: "< 60s",
-    metricLabel: "Lead Response",
+    timeline: "Scoped Project · Supporting",
+    metric: "OPS & CRM",
+    metricLabel: "Workflow Clarity",
   },
 ];
 
@@ -104,27 +104,27 @@ export default function ServicesPage() {
         ]}
       />
       <ServiceJsonLd
-        name="Technavia Technology SEO & AI Growth Services"
-        description="Flagship SEO & AI Search Visibility (Basic, Advanced & Enterprise) plus supporting Web Development and Custom AI Automations."
+        name="Technavia Technology Growth Services"
+        description="Flagship monthly Search Growth Partnership (SEO, AEO & GEO) plus separately scoped Website Development & Optimization and AI & Workflow Automation."
         url="https://technaviatechnology.com/services"
-        serviceType="SEO, AI Search Visibility, Web Development & AI Automation"
+        serviceType="SEO, AEO, GEO, Website Development & AI Automation"
       />
 
       {/* Subpage Hero */}
       <SubpageHero
         pageName="SERVICES"
-        titleLine1="Be the #1 answer on Google"
-        titleLine2="&amp; ChatGPT first."
+        titleLine1="Search visibility first."
+        titleLine2="Built to convert."
         highlightLine2={true}
-        subtitle="We lead with SEO & AI Search Visibility (Basic, Advanced & Enterprise packages). Need a faster website to rank or an AI system to follow up on every lead we bring you? We build those too."
-        primaryCta={{ label: "Compare 3 SEO Packages", href: "/services/seo#seo-packages" }}
-        secondaryCta={{ label: "Get Free 5-Min Audit", href: "/book?type=audit" }}
+        subtitle="Technavia leads with an ongoing Search Growth Partnership combining SEO, AEO, and GEO. When a stronger website or cleaner lead workflow makes sense, we scope Website Development and AI Automation separately to support your goals."
+        primaryCta={{ label: "Discuss Your Growth Goals", href: "/book" }}
+        secondaryCta={{ label: "See Search Growth Details", href: "/services/seo" }}
         backgroundImage="/images/office/hero-office.webp"
         wireframeNumber="03"
         statusPills={[
-          { text: "BASIC · ADVANCED · ENTERPRISE SEO", variant: "brass" },
-          { text: "WEB DEVELOPMENT SUPPORT", variant: "ghost" },
-          { text: "SUB-60S AI FOLLOW-UP", variant: "outline" },
+          { text: "SEARCH GROWTH PARTNERSHIP (MONTHLY)", variant: "brass" },
+          { text: "WEBSITE DEVELOPMENT (PROJECT-SCOPED)", variant: "ghost" },
+          { text: "AI & WORKFLOW AUTOMATION (PROJECT-SCOPED)", variant: "outline" },
         ]}
       />
 
@@ -133,10 +133,10 @@ export default function ServicesPage() {
         <div className="flex flex-col gap-16">
           <div className="flex flex-col gap-4 max-w-2xl">
             <span className="text-xs font-mono uppercase tracking-widest text-[#D4F542] font-semibold">
-              CORE DISCIPLINES
+              FOUR CONNECTED CAPABILITIES
             </span>
             <h2 className="text-3xl sm:text-5xl font-tight font-semibold text-white tracking-tight leading-[1.05]">
-              Select a focused capability—or deploy the full engine.
+              One unified growth partner—tailored cleanly to your priorities.
             </h2>
           </div>
 
@@ -205,114 +205,114 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* Engagement & Pricing Framing Section */}
+      {/* Commercial Structure Section */}
       <section className="py-20 md:py-28 px-6 md:px-8 lg:px-14 border-t border-white/[0.08] bg-[#0E1116]/50">
         <div className="max-w-[1280px] mx-auto flex flex-col gap-12">
           <div className="flex flex-col gap-3 max-w-2xl">
             <span className="text-xs font-mono uppercase tracking-widest text-[#D4F542] font-semibold">
-              ENGAGEMENT MODELS
+              HOW ENGAGEMENTS WORK
             </span>
             <h2 className="text-3xl sm:text-5xl font-tight font-semibold text-white tracking-tight leading-[1.05]">
-              Transparent engineering sprints with zero agency lock-in.
+              Clear commercial structure matched to your real priorities.
             </h2>
             <p className="text-sm sm:text-base text-white/70 font-sans leading-relaxed">
-              We operate on fixed sprint deliverables or ongoing performance retainers. You receive 100% source-code ownership on day 21.
+              We separate ongoing search growth from one-off project builds so you never pay for work your business does not need.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
-            {/* Model 1: Turnkey Build */}
-            <div className="p-8 sm:p-10 rounded-3xl bg-[#0B0D10] border border-white/[0.14] flex flex-col justify-between gap-8 shadow-xl">
+            {/* Model 1: Search Growth Partnership */}
+            <div className="p-8 sm:p-10 rounded-3xl bg-[#0B0D10] border border-[#D4F542]/35 flex flex-col justify-between gap-8 shadow-xl">
               <div className="flex flex-col gap-5">
                 <div className="flex items-center justify-between">
                   <span className="px-3 py-1 rounded-full bg-[#D4F542] text-black font-mono font-bold text-xs uppercase tracking-wider">
-                    FLAGSHIP DELIVERY
+                    FLAGSHIP MONTHLY OFFER
                   </span>
-                  <span className="text-xs font-mono text-white/50">5D WEB + 16D SEO (21 DAYS)</span>
+                  <span className="text-xs font-mono text-white/50">SEO · AEO · GEO</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-tight font-semibold text-white">
-                  21-Day Turnkey Growth Engine
+                  Search Growth Partnership
                 </h3>
                 <p className="text-sm text-white/70 font-sans leading-relaxed">
-                  The complete done-for-you transformation: 5 days to launch a sub-second Next.js frontend, followed by 16 days of deep AEO/GEO entity indexing for ChatGPT &amp; Perplexity and automated CRM lead routing.
+                  Our recurring monthly partnership designed around your website, competition, market, and goals—bringing together traditional SEO, technical improvements, content strategy, ethical authority development, AEO, and GEO.
                 </p>
                 <div className="flex flex-col gap-2 pt-2 text-xs font-sans text-white/80">
                   <div className="flex items-center gap-2">
-                    <span className="text-[#D4F542]">✓</span> 5-Day complete frontend engineering &amp; conversion copy
+                    <span className="text-[#D4F542]">✓</span> Technical SEO, keyword intent &amp; competitor gap analysis
                   </div>
                   <div className="flex items-center gap-2">
-                    <span className="text-[#D4F542]">✓</span> 16-Day technical SEO, schema indexing &amp; AI visibility
+                    <span className="text-[#D4F542]">✓</span> On-page optimization, content planning &amp; internal linking
                   </div>
                   <div className="flex items-center gap-2">
-                    <span className="text-[#D4F542]">✓</span> Guaranteed 95+ Core Web Vitals mobile benchmark
+                    <span className="text-[#D4F542]">✓</span> AEO &amp; GEO entity clarity, structured data &amp; consistent prompt checks
                   </div>
                   <div className="flex items-center gap-2">
-                    <span className="text-[#D4F542]">✓</span> Full n8n lead enrichment and webhook pipeline
+                    <span className="text-[#D4F542]">✓</span> Ethical backlink &amp; brand authority development
                   </div>
                   <div className="flex items-center gap-2">
-                    <span className="text-[#D4F542]">✓</span> 100% code ownership &amp; deployment documentation
+                    <span className="text-[#D4F542]">✓</span> Monthly search performance review &amp; strategy refinement
                   </div>
                 </div>
               </div>
 
-              <div className="pt-6 border-t border-white/[0.08] flex items-center justify-between">
+              <div className="pt-6 border-t border-white/[0.08] flex items-center justify-between gap-4">
                 <div>
-                  <div className="text-xs font-mono text-white/50 uppercase">TOTAL TIMELINE</div>
-                  <div className="text-xl font-tight font-bold text-white">5d Web + 16d SEO (21 Days)</div>
+                  <div className="text-xs font-mono text-white/50 uppercase">SCOPE MODEL</div>
+                  <div className="text-lg font-tight font-bold text-white">Customized Monthly Partnership</div>
                 </div>
                 <Link
-                  href="/book?type=audit"
-                  className="px-6 py-3 rounded-full bg-[#D4F542] text-black font-tight font-semibold text-sm hover:scale-105 transition-transform"
+                  href="/book"
+                  className="px-6 py-3 rounded-full bg-[#D4F542] text-black font-tight font-semibold text-sm hover:scale-105 transition-transform whitespace-nowrap"
                 >
-                  Request Blueprint
+                  Discuss Your Growth Goals
                 </Link>
               </div>
             </div>
 
-            {/* Model 2: Growth Retainer */}
+            {/* Model 2: Website & Automation Projects */}
             <div className="p-8 sm:p-10 rounded-3xl bg-[#0B0D10] border border-white/[0.14] flex flex-col justify-between gap-8 shadow-xl">
               <div className="flex flex-col gap-5">
                 <div className="flex items-center justify-between">
                   <span className="px-3 py-1 rounded-full bg-white/[0.08] text-white/80 font-mono font-medium text-xs uppercase tracking-wider">
-                    MONTHLY PARTNERSHIP
+                    PROJECT-SCOPED WORK
                   </span>
-                  <span className="text-xs font-mono text-white/50">ONGOING SCALE</span>
+                  <span className="text-xs font-mono text-white/50">WEB &amp; AUTOMATION</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-tight font-semibold text-white">
-                  Continuous Growth & Telemetry Retainer
+                  Website Development &amp; AI Workflow Projects
                 </h3>
                 <p className="text-sm text-white/70 font-sans leading-relaxed">
-                  For engineering and marketing teams requiring continuous AI search citation monitoring, schema iteration, new offer pages, and automated workflow maintenance.
+                  Scoped separately as focused projects whenever a business needs a faster, clearer website to convert traffic, or practical workflow automation to route enquiries and update CRMs cleanly—with optional ongoing support.
                 </p>
                 <div className="flex flex-col gap-2 pt-2 text-xs font-sans text-white/80">
                   <div className="flex items-center gap-2">
-                    <span className="text-[#D4F542]">✓</span> Weekly Perplexity & ChatGPT citation tracking
+                    <span className="text-[#D4F542]">✓</span> Website redesigns, landing pages &amp; conversion improvements
                   </div>
                   <div className="flex items-center gap-2">
-                    <span className="text-[#D4F542]">✓</span> Continuous Core Web Vitals speed monitoring
+                    <span className="text-[#D4F542]">✓</span> Search-friendly page structure &amp; Core Web Vitals tuning
                   </div>
                   <div className="flex items-center gap-2">
-                    <span className="text-[#D4F542]">✓</span> Dedicated workflow engineering hours per month
+                    <span className="text-[#D4F542]">✓</span> Enquiry routing, notification &amp; CRM workflow integration
                   </div>
                   <div className="flex items-center gap-2">
-                    <span className="text-[#D4F542]">✓</span> Conversion rate testing on new offer landings
+                    <span className="text-[#D4F542]">✓</span> Clear handover documentation &amp; full client asset ownership
                   </div>
                   <div className="flex items-center gap-2">
-                    <span className="text-[#D4F542]">✓</span> Direct Slack channel with senior web architect
+                    <span className="text-[#D4F542]">✓</span> Optional ongoing automation monitoring &amp; maintenance
                   </div>
                 </div>
               </div>
 
-              <div className="pt-6 border-t border-white/[0.08] flex items-center justify-between">
+              <div className="pt-6 border-t border-white/[0.08] flex items-center justify-between gap-4">
                 <div>
-                  <div className="text-xs font-mono text-white/50 uppercase">COMMENCEMENT</div>
-                  <div className="text-xl font-tight font-bold text-white">Post-Launch</div>
+                  <div className="text-xs font-mono text-white/50 uppercase">SCOPE MODEL</div>
+                  <div className="text-lg font-tight font-bold text-white">Quoted by Project Scope</div>
                 </div>
                 <Link
-                  href="/book?type=retainer"
-                  className="px-6 py-3 rounded-full bg-white/[0.1] hover:bg-white text-white hover:text-black font-tight font-semibold text-sm transition-all"
+                  href="/book"
+                  className="px-6 py-3 rounded-full bg-white/[0.1] hover:bg-white text-white hover:text-black font-tight font-semibold text-sm transition-all whitespace-nowrap"
                 >
-                  Inquire on Retainers
+                  Explore Our Services
                 </Link>
               </div>
             </div>
@@ -320,7 +320,7 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* Embedded 21-Day Methodology Section */}
+      {/* How We Work Methodology Section */}
       <ProcessSection />
 
       {/* Conversion Section */}

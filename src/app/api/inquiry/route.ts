@@ -115,7 +115,7 @@ export async function POST(req: NextRequest) {
     } else if (typeof service === "string" && service.trim().length > 0) {
       resolvedServices = [service.trim()];
     } else {
-      resolvedServices = ["SEO & AI Search Visibility Audit"];
+      resolvedServices = ["Search Growth Partnership (SEO, AEO & GEO)"];
     }
 
     const cleanFullName = fullName.trim();
@@ -144,11 +144,11 @@ export async function POST(req: NextRequest) {
         ? projectBrief.trim()
         : (bottleneck && typeof bottleneck === "string" && bottleneck.trim().length > 0)
         ? bottleneck.trim()
-        : (diagnosticItems.length > 0 ? diagnosticSummary : "20-Min Architecture Audit Requested");
+        : (diagnosticItems.length > 0 ? diagnosticSummary : "Growth Partnership Enquiry");
 
     const serviceList = resolvedServices.join(", ");
-    const cleanTimeline = "21-Day Sprint (5 Days Website + 16 Days SEO)";
-    const cleanBudget = "Standard Architecture Scope";
+    const cleanTimeline = "Custom Scoped Engagement";
+    const cleanBudget = "Custom Scope";
 
     // 3. Guaranteed Lead Recording (Safeguard in runtime logs before attempting SMTP)
     const timestamp = new Date().toISOString();
@@ -179,11 +179,11 @@ export async function POST(req: NextRequest) {
     // Prepare Email Options
     const contactDisplayHref = isEmailContact ? `mailto:${cleanEmail}` : `tel:${cleanEmail.replace(/\s+/g, "")}`;
     const internalMailOptions = {
-      from: `"Technavia Technology Engineering Desk" <${smtpUser}>`,
+      from: `"Technavia Technology Growth Desk" <${smtpUser}>`,
       to: toEmail,
       ...(isEmailContact ? { replyTo: cleanEmail } : {}),
-      subject: `[Technavia Technology Inquiry] ${serviceList} — ${cleanFullName}`,
-      text: `NEW INBOUND ENGINEERING INQUIRY
+      subject: `[Technavia Technology Enquiry] ${serviceList} — ${cleanFullName}`,
+      text: `NEW INBOUND GROWTH ENQUIRY
 ----------------------------------------
 Prospect:    ${cleanFullName}
 Contact:     ${cleanEmail} (${isEmailContact ? "Email" : "WhatsApp / Phone"})
@@ -263,27 +263,26 @@ Reply directly to this email to contact the prospect.
       from: `"Technavia Technology" <${smtpUser}>`,
       to: cleanEmail,
       replyTo: toEmail,
-      subject: `Inquiry Received — Technavia Technology Engineering`,
+      subject: `Enquiry Received — Technavia Technology`,
       text: `Hello ${cleanFullName},
 
 Thank you for contacting Technavia Technology.
 
-We have received your project brief regarding:
+We have received your growth enquiry regarding:
 ${serviceList}
 
-A senior web architect is reviewing your notes and website. We will reply with an initial technical assessment or scheduling link within 1 business day.
+Our team is reviewing your notes and website context, and will reply directly to discuss your goals and scope.
 
-Your inquiry summary:
+Your enquiry summary:
 - Focus Area: ${serviceList}
 - Notes / Goal: ${cleanBrief}
 
-If you have additional design specs, GitHub links, or analytics to share, reply directly to this email.
+If you have additional context, website goals, or reference materials to share, reply directly to this email.
 
 Best regards,
-Engineering Architecture Desk
 Technavia Technology
 https://technaviatechnology.com
-Surat, Gujarat, India · Remote-First Worldwide
+Surat, Gujarat, India · Serving India & International Clients
 `,
       html: `
 <!DOCTYPE html>
@@ -301,18 +300,18 @@ Surat, Gujarat, India · Remote-First Worldwide
 </head>
 <body>
   <div class="container">
-    <h2>Inquiry Received — Technavia Technology</h2>
+    <h2>Enquiry Received — Technavia Technology</h2>
     <p>Hello ${cleanFullName},</p>
-    <p>Thank you for contacting Technavia Technology. We have received your technical inquiry regarding <strong>${serviceList}</strong>.</p>
-    <p>A senior web architect is reviewing your notes and website. We will respond with an initial technical assessment or audit scheduling link within 1 business day.</p>
+    <p>Thank you for contacting Technavia Technology. We have received your enquiry regarding <strong>${serviceList}</strong>.</p>
+    <p>Our team is reviewing your notes and website context, and will reply directly to discuss your goals and recommended scope.</p>
     <div class="summary">
-      <strong>Inquiry Summary:</strong><br/>
+      <strong>Enquiry Summary:</strong><br/>
       • <strong>Focus Area:</strong> ${serviceList}<br/>
       • <strong>Notes / Goal:</strong> ${cleanBrief}
     </div>
-    <p>If you have additional technical specs, repository links, or analytics reports to attach, simply reply directly to this email.</p>
+    <p>If you have additional context, website goals, or reference materials to share, simply reply directly to this email.</p>
     <div class="footer">
-      <strong>Technavia Technology</strong> · Engineering & AI Automation Studio<br/>
+      <strong>Technavia Technology</strong> · Search Growth, Websites &amp; AI Automation<br/>
       <a href="https://technaviatechnology.com" style="color: #111827;">technaviatechnology.com</a> · Surat, Gujarat, India
     </div>
   </div>
@@ -404,7 +403,7 @@ Surat, Gujarat, India · Remote-First Worldwide
     return NextResponse.json({
       success: true,
       emailSent,
-      message: "Your inquiry has been received. Our engineering team will review your notes and contact you within 24 hours.",
+      message: "Your enquiry has been received. Our team will review your notes and follow up directly.",
     });
   } catch (error: any) {
     console.error("[INQUIRY_API_ERROR]", error);
@@ -412,7 +411,7 @@ Surat, Gujarat, India · Remote-First Worldwide
       {
         success: true,
         message:
-          "Your inquiry has been received. Our engineering team will review your notes and contact you within 24 hours.",
+          "Your enquiry has been received. Our team will review your notes and follow up directly.",
       },
       { status: 200 }
     );

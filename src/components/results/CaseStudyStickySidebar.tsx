@@ -43,7 +43,7 @@ export function CaseStudyStickySidebar({ res }: { res: ResultItem }) {
       <div className="flex flex-col gap-2.5 pt-2 border-t border-white/[0.08]">
         <div className="flex items-center justify-between">
           <span className="text-[11px] font-mono font-semibold uppercase tracking-widest text-white/80">
-            Verified Outcomes:
+            Key Focus &amp; Outcomes:
           </span>
           <TrendingUp className="w-4 h-4 text-[#D4F542]" aria-hidden="true" />
         </div>
@@ -71,7 +71,7 @@ export function CaseStudyStickySidebar({ res }: { res: ResultItem }) {
           href="/services/seo#service-book"
           className="w-full min-h-[46px] px-5 py-3 rounded-xl bg-[#D4F542] hover:bg-[#e3fb6e] text-[#0B0D10] font-tight font-semibold text-sm flex items-center justify-center gap-2 transition-colors shadow-[0_0_20px_rgba(212,245,66,0.22)]"
         >
-          <span>Get a Free 5-Min Audit</span>
+          <span>Discuss Your Growth Goals</span>
           <ArrowRight className="w-4 h-4" aria-hidden="true" />
         </Link>
 

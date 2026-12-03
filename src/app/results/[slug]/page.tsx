@@ -9,6 +9,7 @@ import { BreadcrumbJsonLd, FaqJsonLd } from "@/components/seo/JsonLd";
 import { CaseStudyStickySidebar } from "@/components/results/CaseStudyStickySidebar";
 import { EvidenceScreenshotFrame } from "@/components/results/EvidenceScreenshotFrame";
 import { CaseStudyTrustSection } from "@/components/results/CaseStudyTrustSection";
+import { WebDevShowcasePanel } from "@/components/results/WebDevShowcasePanel";
 import { RESULTS, ARTICLES, FAQS } from "@/lib/data";
 
 export function generateStaticParams() {
@@ -60,34 +61,54 @@ const RESULT_SERVICE_MAP: Record<
   string,
   Array<{ label: string; href: string }>
 > = {
+  "seravolve-seo": [
+    {
+      label: "Explore Search Growth Partnership →",
+      href: "/services/seo",
+    },
+    {
+      label: "View Seravolve Web Dev Case Study →",
+      href: "/results/seravolve",
+    },
+  ],
   seravolve: [
     {
       label: "Explore Website Development →",
       href: "/services/web-development",
     },
     {
+      label: "View Seravolve SEO Case Study →",
+      href: "/results/seravolve-seo",
+    },
+  ],
+  "tg-media-seo": [
+    {
       label: "Explore Search Growth Partnership →",
       href: "/services/seo",
     },
-  ],
-  "cosmo-solor": [
     {
-      label: "Explore Search Growth (SEO, AEO & GEO) →",
-      href: "/services/seo",
-    },
-    {
-      label: "Explore Website Development →",
-      href: "/services/web-development",
+      label: "View TGmedia Web Dev Case Study →",
+      href: "/results/tg-media",
     },
   ],
   "tg-media": [
     {
-      label: "Explore AI & Workflow Automation →",
-      href: "/services/ai-automations",
+      label: "Explore Website Development →",
+      href: "/services/web-development",
     },
+    {
+      label: "View TGmedia SEO Case Study →",
+      href: "/results/tg-media-seo",
+    },
+  ],
+  "cosmo-solor": [
     {
       label: "Explore Website Development →",
       href: "/services/web-development",
+    },
+    {
+      label: "Explore Search Growth (SEO, AEO & GEO) →",
+      href: "/services/seo",
     },
   ],
 };
@@ -106,7 +127,12 @@ export default async function ResultDetailPage({
 
   const serviceLinks =
     RESULT_SERVICE_MAP[res.id] || RESULT_SERVICE_MAP.seravolve;
-  const otherResults = RESULTS.filter((r) => r.id !== res.id);
+  const relatedByCategory = RESULTS.filter(
+    (r) => r.category === res.category && r.id !== res.id
+  );
+  const companionResult = res.companionSlug
+    ? RESULTS.find((r) => r.id === res.companionSlug)
+    : undefined;
   const relatedArticles = ARTICLES.filter((a) =>
     res.relatedArticleSlugs.includes(a.slug)
   );
@@ -151,9 +177,21 @@ export default async function ResultDetailPage({
 
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
           <div className="max-w-3xl">
-            <span className="text-xs font-mono text-[#D4F542] uppercase tracking-widest font-semibold">
-              PROJECT {res.num} / 03 · {res.packageUsed}
-            </span>
+            <div className="flex flex-wrap items-center gap-3 mb-2">
+              <Link
+                href={`/case-studies?category=${encodeURIComponent(res.category)}`}
+                className={`px-3 py-1 rounded-full border text-[11px] font-mono font-bold uppercase tracking-wider transition-colors ${
+                  res.category === "SEO"
+                    ? "bg-[#D4F542] text-[#0B0D10] border-[#D4F542] hover:bg-[#e1fa6e]"
+                    : "bg-[#38BDF8]/15 text-[#7DD3FC] border-[#38BDF8]/45 hover:bg-[#38BDF8]/25"
+                }`}
+              >
+                {res.category}
+              </Link>
+              <span className="text-xs font-mono text-[#D4F542] uppercase tracking-widest font-semibold">
+                CASE STUDY {res.num} / {String(RESULTS.length).padStart(2, "0")} · {res.packageUsed}
+              </span>
+            </div>
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-tight font-semibold text-[#F8F8F5] tracking-tight leading-[0.98] mt-3">
               {res.client}
             </h1>
@@ -235,7 +273,33 @@ export default async function ResultDetailPage({
                   priority
                 />
               </div>
+
+              {/* Highlighted Metrics Strip directly integrated beneath the Hero Preview */}
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-px bg-white/[0.08] border-t border-white/[0.08]">
+                {res.kpis.map((kpi) => (
+                  <div
+                    key={kpi.label}
+                    className="px-4 py-3.5 bg-[#0E1116] flex flex-col gap-0.5"
+                  >
+                    <span className="text-lg sm:text-xl font-tight font-extrabold text-[#D4F542] tracking-tight leading-tight">
+                      {kpi.metric}
+                    </span>
+                    <span className="text-[10.5px] font-mono text-[#A8B0BC] leading-tight">
+                      {kpi.label}
+                    </span>
+                  </div>
+                ))}
+              </div>
             </div>
+
+            {/* 1B. Web Development Special Showcase: Audited Google Lighthouse + Feature Captures */}
+            {(res.lighthouse || res.featureShowcase) && (
+              <WebDevShowcasePanel
+                client={res.client}
+                lighthouse={res.lighthouse}
+                features={res.featureShowcase}
+              />
+            )}
 
             {/* 2. Overview Card */}
             <article className="p-7 sm:p-9 rounded-3xl bg-[#14161A] border border-white/[0.1] flex flex-col gap-4">
@@ -278,8 +342,10 @@ export default async function ResultDetailPage({
               </ul>
             </article>
 
-            {/* 4. Day-0 Baseline Screenshot Slot (White Blank Canvas Ready for Real Capture) */}
-            <EvidenceScreenshotFrame slot={res.baselineScreenshot} domain={res.url} />
+            {/* 4. Day-0 Baseline Screenshot Slot (Rendered for SEO Ahrefs Proofs) */}
+            {res.baselineScreenshot && (
+              <EvidenceScreenshotFrame slot={res.baselineScreenshot} domain={res.url} />
+            )}
 
             {/* 5. Initial Audit Insights (Day-0 Diagnostics) */}
             <article className="p-7 sm:p-9 rounded-3xl bg-[#14161A] border border-white/[0.1] flex flex-col gap-5">
@@ -349,8 +415,10 @@ export default async function ResultDetailPage({
               </div>
             </article>
 
-            {/* 7. After / Live Outcome Screenshot Slot (White Blank Canvas Ready for Real Capture) */}
-            <EvidenceScreenshotFrame slot={res.outcomeScreenshot} domain={res.url} />
+            {/* 7. After / Live Outcome Screenshot Slot (Rendered for SEO Ahrefs Proofs) */}
+            {res.outcomeScreenshot && (
+              <EvidenceScreenshotFrame slot={res.outcomeScreenshot} domain={res.url} />
+            )}
 
             {/* 8. Results Achieved Breakdown */}
             <article className="p-7 sm:p-9 rounded-3xl bg-[#14161A] border border-[#D4F542]/30 flex flex-col gap-5 shadow-[0_0_30px_rgba(212,245,66,0.06)]">
@@ -448,9 +516,11 @@ export default async function ResultDetailPage({
         </div>
       </section>
 
-      {/* Post-Dossier Verification, Other Case Studies, FAQs & Related Blueprints */}
+      {/* Post-Dossier Verification, Related Category Case Studies, FAQs & Insights */}
       <CaseStudyTrustSection
-        otherResults={otherResults}
+        currentCategory={res.category}
+        otherResults={relatedByCategory}
+        companionResult={companionResult}
         faqs={relatedFaqs}
         articles={relatedArticles}
       />

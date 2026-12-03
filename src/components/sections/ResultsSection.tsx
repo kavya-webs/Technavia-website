@@ -6,7 +6,7 @@ import Image from "next/image";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { SectionLabel } from "../ui/SectionLabel";
 import { Button } from "../ui/Button";
-import { RESULTS } from "@/lib/data";
+import { WEB_DEVELOPMENT_RESULTS as RESULTS } from "@/lib/data";
 
 export function ResultsSection() {
   const sectionRef = useRef<HTMLDivElement>(null);
@@ -128,7 +128,7 @@ export function ResultsSection() {
             onScroll={handleMobileScroll}
             className="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-4 -mx-5 px-5 scrollbar-none"
           >
-            {RESULTS.map((res) => (
+            {RESULTS.map((res, idx) => (
               <div
                 key={`mobile-${res.id}`}
                 className="w-[88vw] max-w-[400px] shrink-0 snap-center rounded-3xl overflow-hidden border border-[#2A2F38] bg-[#0E1116] p-5 flex flex-col gap-5 shadow-2xl"
@@ -173,7 +173,7 @@ export function ResultsSection() {
                     <span className="text-[#D4F542] font-semibold tracking-wider uppercase text-[10px]">
                       {res.badge}
                     </span>
-                    <span className="text-[#A8B0BC]">RESULT {res.num}/03</span>
+                    <span className="text-[#A8B0BC]">RESULT 0{idx + 1}/03</span>
                   </div>
                   <h3 className="text-2xl font-tight font-semibold text-white tracking-tight">
                     {res.client}
@@ -259,7 +259,7 @@ export function ResultsSection() {
         {/* 2. TABLET (768px–1023px): Vertical Cards (No Sticky)     */}
         {/* ======================================================== */}
         <div className="hidden md:flex lg:hidden flex-col gap-8 pb-10">
-          {RESULTS.map((res) => (
+          {RESULTS.map((res, idx) => (
             <div
               key={`tablet-${res.id}`}
               className="relative rounded-3xl overflow-hidden border border-[#2A2F38] bg-[#0E1116] p-8 shadow-2xl flex flex-col gap-6"
@@ -273,7 +273,7 @@ export function ResultsSection() {
                   </span>
                 </div>
                 <div className="flex items-center gap-3 text-white/50">
-                  <span className="text-white/90 font-medium">RESULT {res.num} / 03</span>
+                  <span className="text-white/90 font-medium">RESULT 0{idx + 1} / 03</span>
                   <span>·</span>
                   <span className="text-[#D4F542] uppercase">{res.industry}</span>
                 </div>
@@ -411,7 +411,7 @@ export function ResultsSection() {
                   </div>
 
                   <div className="flex items-center gap-3 text-xs font-mono text-white/50 whitespace-nowrap">
-                    <span className="text-white/90 font-medium whitespace-nowrap">RESULT {res.num} / 03</span>
+                    <span className="text-white/90 font-medium whitespace-nowrap">RESULT 0{idx + 1} / 03</span>
                     <span>·</span>
                     <span className="whitespace-nowrap">{res.year}</span>
                     <span>·</span>
@@ -576,7 +576,7 @@ export function ResultsSection() {
           </div>
 
           <p className="text-xs font-mono text-[#A8B0BC] text-center sm:text-left leading-relaxed">
-            Live previews include production client work (Seravolve) alongside self-hosted interactive concept and demo builds (TG media, COSMO SOLOR).
+            Live previews include production client work (Seravolve) alongside authorized self-hosted client mirrors (TGmedia, CosmoSolar).
           </p>
         </div>
       </div>

@@ -9,7 +9,7 @@ export function EvidenceScreenshotFrame({
   slot,
   domain,
 }: {
-  slot: ProofScreenshotSlot;
+  slot?: ProofScreenshotSlot;
   domain: string;
 }) {
   const [isOpen, setIsOpen] = useState(false);
@@ -22,6 +22,8 @@ export function EvidenceScreenshotFrame({
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [isOpen]);
+
+  if (!slot) return null;
 
   const cleanDomain = domain.replace(/^https?:\/\//, "").replace(/\/$/, "");
 
@@ -58,12 +60,12 @@ export function EvidenceScreenshotFrame({
           </div>
         </div>
 
-        {/* Visual Area: Live Image with Lightbox OR Clean White Blank Proof Space */}
+        {/* Visual Area: Natural 3:1 edge-to-edge capture with Lightbox OR Clean Blank Proof Space */}
         {slot.src ? (
           <button
             type="button"
             onClick={() => setIsOpen(true)}
-            className="relative aspect-[16/7] w-full bg-white overflow-hidden group cursor-zoom-in block text-left"
+            className="relative aspect-[3/1] w-full bg-[#0B0D10] overflow-hidden group cursor-zoom-in block text-left"
             aria-label={`Open full size screenshot: ${slot.title}`}
           >
             <Image
@@ -71,9 +73,8 @@ export function EvidenceScreenshotFrame({
               alt={slot.title}
               fill
               sizes="(max-width: 1024px) 100vw, 840px"
-              loading="lazy"
               decoding="async"
-              className="object-contain object-center"
+              className="object-cover object-center"
             />
             <div className="absolute inset-0 bg-black/0 group-hover:bg-black/15 transition-colors flex items-end justify-end p-4 pointer-events-none">
               <span className="px-3 py-1.5 rounded-full bg-[#0B0D10]/90 text-white font-mono text-[11px] font-semibold opacity-0 group-hover:opacity-100 transition-opacity shadow-lg flex items-center gap-1.5">

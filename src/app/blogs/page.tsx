@@ -57,7 +57,7 @@ export default function BlogsPage() {
         wireframeNumber="04"
         badgeText="PRACTICAL GUIDES"
         statusPills={[
-          { text: "6 GUIDES PUBLISHED", variant: "brass" },
+          { text: "8 GUIDES PUBLISHED", variant: "brass" },
           { text: "SEO · AEO · GEO", variant: "ghost" },
         ]}
         primaryCta={{ label: "Discuss Your Growth Goals", href: "/book" }}

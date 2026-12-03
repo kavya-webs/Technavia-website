@@ -45,6 +45,7 @@ export const metadata: Metadata = {
 const ToolsStack = dynamic(() => import("@/components/sections/ToolsStack").then(mod => mod.ToolsStack), { ssr: true });
 const IndustriesSection = dynamic(() => import("@/components/sections/IndustriesSection").then(mod => mod.IndustriesSection), { ssr: true });
 const ResultsSection = dynamic(() => import("@/components/sections/ResultsSection").then(mod => mod.ResultsSection), { ssr: true });
+const SeoBeforeAfterProof = dynamic(() => import("@/components/sections/SeoBeforeAfterProof").then(mod => mod.SeoBeforeAfterProof), { ssr: true });
 const NightLog = dynamic(() => import("@/components/sections/NightLog").then(mod => mod.NightLog), { ssr: true });
 const ReviewsSection = dynamic(() => import("@/components/sections/ReviewsSection").then(mod => mod.ReviewsSection), { ssr: true });
 const InsightsGrid = dynamic(() => import("@/components/sections/InsightsGrid").then(mod => mod.InsightsGrid), { ssr: true });
@@ -62,6 +63,7 @@ export default function Home() {
       <ToolsStack />
       <IndustriesSection />
       <ResultsSection />
+      <SeoBeforeAfterProof />
       <NightLog />
       <ReviewsSection />
       <InsightsGrid />

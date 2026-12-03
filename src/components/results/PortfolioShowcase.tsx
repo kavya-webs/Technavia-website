@@ -5,18 +5,20 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, ExternalLink, Sparkles } from "lucide-react";
 
-type PortfolioCategory = "All" | "Web Development" | "SEO & AI Search" | "B2B Automations";
+type PortfolioCategory = "All" | "Website Development" | "SEO";
 
 interface PortfolioItem {
   id: string;
   title: string;
   category: Exclude<PortfolioCategory, "All">;
+  tags: Exclude<PortfolioCategory, "All">[];
   industry: string;
   metric: string;
   summary: string;
   previewImg: string;
   liveUrl?: string;
   caseStudyHref?: string;
+  seoStudyHref?: string;
   isComingSoon?: boolean;
 }
 
@@ -24,42 +26,47 @@ const PORTFOLIO_ITEMS: PortfolioItem[] = [
   {
     id: "seravolve",
     title: "Seravolve",
-    category: "Web Development",
+    category: "Website Development",
+    tags: ["Website Development", "SEO"],
     industry: "PRODUCTION BUILD · D2C SKINCARE",
-    metric: "Live Storefront & Interactive Skin Quiz",
+    metric: "Lighthouse 92 Perf / 92 SEO · DR 32 · 1.2K KW",
     summary:
-      "Fast D2C skincare store featuring an interactive 3-step skin assessment and guided product routine builder.",
+      "Built from zero into a Shopify skincare store with a 3-step skin quiz, accompanied by June–Oct 2026 SEO scaling to 1.5K monthly traffic.",
     previewImg: "/images/results/seravolve.webp",
     liveUrl: "https://seravolve.com/",
     caseStudyHref: "/results/seravolve",
+    seoStudyHref: "/results/seravolve-seo",
   },
   {
     id: "tg-media",
-    title: "TG media",
-    category: "B2B Automations",
-    industry: "CONCEPT DEMO · MARKETING AGENCY",
-    metric: "Interactive Showcase & Automated Lead Routing",
+    title: "TGmedia",
+    category: "Website Development",
+    tags: ["Website Development", "SEO"],
+    industry: "HOSTED MIRROR · MARKETING AGENCY",
+    metric: "Lighthouse 96 Perf / 100 SEO · DR 29 · 13.4K Visits",
     summary:
-      "Interactive agency concept build demonstrating clear service positioning paired with structured enquiry intake and routing.",
+      "Built from zero into an editorial Next.js agency site paired with SEO scaling from DR 0 to DR 29 and 1.3K keywords (client domain protected).",
     previewImg: "/images/results/tg_media.webp",
     liveUrl: "https://marketing-agency-neon.vercel.app/",
     caseStudyHref: "/results/tg-media",
+    seoStudyHref: "/results/tg-media-seo",
   },
   {
     id: "cosmo-solor",
-    title: "COSMO SOLOR",
-    category: "SEO & AI Search",
-    industry: "CONCEPT DEMO · COMMERCIAL SOLAR",
-    metric: "Search-Structured Landing System",
+    title: "CosmoSolar",
+    category: "Website Development",
+    tags: ["Website Development"],
+    industry: "HOSTED MIRROR · RENEWABLE ENERGY",
+    metric: "Lighthouse 95 Desktop / 90 Mobile · 100 SEO · 0 CLS",
     summary:
-      "Renewable solar concept platform structured for clear Google topic coverage, structured schema, and commercial quote enquiries.",
+      "July 2026 Next.js website build structuring residential and commercial solar solutions cleanly (real domain private; hosted mirror authorized).",
     previewImg: "/images/results/cosmo_solor.webp",
     liveUrl: "https://concept-cosmoenergy.vercel.app/",
     caseStudyHref: "/results/cosmo-solor",
   },
 ];
 
-const FILTERS: PortfolioCategory[] = ["All", "SEO & AI Search", "Web Development", "B2B Automations"];
+const FILTERS: PortfolioCategory[] = ["All", "Website Development", "SEO"];
 
 export function PortfolioShowcase() {
   const [filter, setFilter] = useState<PortfolioCategory>("All");
@@ -67,7 +74,7 @@ export function PortfolioShowcase() {
   const visibleItems =
     filter === "All"
       ? PORTFOLIO_ITEMS
-      : PORTFOLIO_ITEMS.filter((item) => item.category === filter);
+      : PORTFOLIO_ITEMS.filter((item) => item.tags.includes(filter));
 
   return (
     <div className="flex flex-col gap-10">
@@ -130,7 +137,21 @@ export function PortfolioShowcase() {
 
               {/* Project Body */}
               <div className="p-6 flex flex-col gap-3">
-                <span className="font-mono text-[10.5px] uppercase tracking-widest text-[#D4F542] font-semibold">
+                <div className="flex flex-wrap items-center gap-1.5">
+                  {item.tags.map((t) => (
+                    <span
+                      key={t}
+                      className={`px-2.5 py-0.5 rounded-full border text-[10px] font-mono uppercase tracking-wider font-semibold ${
+                        t === "SEO"
+                          ? "bg-[#D4F542] text-[#0B0D10] border-[#D4F542]"
+                          : "bg-[#38BDF8]/15 text-[#7DD3FC] border-[#38BDF8]/40"
+                      }`}
+                    >
+                      {t}
+                    </span>
+                  ))}
+                </div>
+                <span className="font-mono text-[10.5px] uppercase tracking-widest text-[#A8B0BC] font-semibold">
                   {item.industry}
                 </span>
                 <h2 className="text-2xl font-tight font-semibold text-[#F8F8F5]">{item.title}</h2>
@@ -153,14 +174,24 @@ export function PortfolioShowcase() {
                 </Link>
               ) : (
                 <>
-                  {item.caseStudyHref && (
-                    <Link
-                      href={item.caseStudyHref}
-                      className="text-[#D4F542] hover:underline font-semibold"
-                    >
-                      Read Case Study →
-                    </Link>
-                  )}
+                  <div className="flex flex-wrap items-center gap-3">
+                    {item.caseStudyHref && (
+                      <Link
+                        href={item.caseStudyHref}
+                        className="text-[#D4F542] hover:underline font-semibold"
+                      >
+                        Web Case Study →
+                      </Link>
+                    )}
+                    {item.seoStudyHref && (
+                      <Link
+                        href={item.seoStudyHref}
+                        className="text-[#F8F8F5]/80 hover:text-[#D4F542] font-semibold"
+                      >
+                        SEO Proof →
+                      </Link>
+                    )}
+                  </div>
                   {item.liveUrl && (
                     <a
                       href={item.liveUrl}

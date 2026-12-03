@@ -17,6 +17,7 @@ We prioritize sustainable search visibility and clear, conversion-focused web ex
 
 ## Core Growth Capabilities & Commercial Model
 
+- [Technavia Pricing](https://technaviatechnology.com/pricing): Overview of monthly SEO and AI visibility plans, website optimization services and custom growth systems — Search Visibility at ₹25,000/month (SEO, AEO, GEO, prompt-set visibility checks, monthly reporting), Growth & Conversion at ₹35,000/month (Search Visibility plus greater monthly capacity and conversion-focused website optimization within agreed scope), and Custom Growth Systems (custom budget combining SEO, AI visibility, custom website development, CRM/API integrations, and AI automation).
 - [Search Growth Partnership (SEO, AEO & GEO)](https://technaviatechnology.com/services/seo): Flagship recurring monthly engagement customized to each business's competition, website health, market, and growth priorities. Encompasses traditional & technical SEO, keyword and search-intent research, competitor gap analysis, on-page optimization, content planning, internal linking, ethical authority & backlink outreach, AEO question-focused content, GEO entity clarity and Schema.org markup, periodic AI prompt-set visibility checks, analytics review, and monthly reporting. AI search answers vary by platform, user, location, context, and time; Technavia makes no guaranteed rankings or fixed AI placement claims.
 - [Website Development & Optimization](https://technaviatechnology.com/services/web-development): Separately scoped project work for fast, mobile-usable, search-friendly websites and stores structured to explain your value clearly and turn visitors into enquiries—delivered with clear client asset ownership.
 - [AI & Workflow Automation](https://technaviatechnology.com/services/ai-automations): Separately scoped workflow automation connecting inbound website enquiries, instant team notifications, CRM updates, and repetitive manual handoffs cleanly around tools the client uses—with logging, alerts, and optional ongoing maintenance.
@@ -24,14 +25,18 @@ We prioritize sustainable search visibility and clear, conversion-focused web ex
 ## Selected Work & Case Breakdowns
 
 - [Selected Work Overview](https://technaviatechnology.com/results): Overview of production websites and interactive demonstration builds from Technavia Technology.
-- [Case Studies](https://technaviatechnology.com/case-studies): Project breakdowns covering client challenges, technical solutions, and architectural deliverables across Search Growth, Web Development, and Workflow Automation.
-- [Live Portfolio](https://technaviatechnology.com/portfolio): Inspectable Obsidian-framed web previews including Seravolve (production storefront), TG media (concept showcase demo), and COSMO SOLOR (concept platform demo).
-- [Seravolve](https://technaviatechnology.com/results/seravolve): Production Shopify D2C skincare store featuring a structured 3-step skincare routine quiz, clear mobile navigation, and product-level SEO foundations.
-- [TG media](https://technaviatechnology.com/results/tg-media): Self-hosted interactive agency showcase demonstrating clear service framing and direct B2B consultation intake.
-- [COSMO SOLOR](https://technaviatechnology.com/results/cosmo-solor): Self-hosted renewable energy concept platform demonstrating structured service hierarchy and commercial enquiry flow.
+- [Case Studies](https://technaviatechnology.com/case-studies): Filterable SEO and Website Development case studies for Seravolve (Web + SEO), TGmedia (Web + SEO), and CosmoSolar (Website Development).
+- [Live Portfolio](https://technaviatechnology.com/portfolio): Inspectable Obsidian-framed web previews including Seravolve (production storefront), TGmedia (authorized hosted build), and CosmoSolar (authorized hosted build).
+- [Seravolve SEO](https://technaviatechnology.com/results/seravolve-seo): June–Oct 2026 SEO growth from zero (DR 4.3 to DR 32, 1 to 1.2K keywords, 0 to 1.5K monthly visits, $1.2K traffic value).
+- [Seravolve Website Development](https://technaviatechnology.com/results/seravolve): Production Shopify D2C skincare store featuring a structured 3-step skincare routine quiz (184 ms TTFB, 1.96 s FCP).
+- [TGmedia SEO](https://technaviatechnology.com/results/tg-media-seo): Zero-baseline SEO progression from DR 0 and 0 keywords to DR 29, 1.3K keywords (39 Top 3), and 13.4K monthly visits (client domain protected).
+- [TGmedia Website Development](https://technaviatechnology.com/results/tg-media): Authorized self-hosted Next.js agency build (30 ms edge TTFB, 2.94 s load, 0 runtime console errors).
+- [CosmoSolar Website Development](https://technaviatechnology.com/results/cosmo-solor): July 2026 Next.js renewable energy website build (30 ms edge TTFB, 2.48 s load, 26 requests; authorized hosted mirror, Website Development scope only).
 
 ## Insights & Guides
 
+- [Brand Tracking in ChatGPT, Perplexity & Gemini](https://technaviatechnology.com/blogs/brand-tracking-chatgpt-perplexity-gemini): How to measure unaided AI visibility, share of voice, prominence position, and citations across ChatGPT, Perplexity, and Gemini accurately.
+- [Perplexity AI Ranking Factors: What Matters Most](https://technaviatechnology.com/blogs/perplexity-ai-ranking-factors): PerplexityBot vs Perplexity-User crawl access, answer-first extraction, freshness timestamps, and off-site corroboration.
 - [How AEO & GEO Help Businesses Earn Visibility in AI Answers](https://technaviatechnology.com/blogs/ranking-in-chatgpt-perplexity): Structuring clear facts, FAQs, and entity consistency for AI search evaluation.
 - [Why Website Speed & Core Web Vitals Still Matter for Conversion & SEO](https://technaviatechnology.com/blogs/core-web-vitals-100-guide): Understanding Core Web Vitals in plain English alongside conversion usability.
 - [Practical Lead Handling & Workflow Automation for Growing Teams](https://technaviatechnology.com/blogs/automating-b2b-lead-pipeline): Capturing, organizing, and routing enquiries cleanly so warm leads are handled faster.

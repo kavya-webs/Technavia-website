@@ -190,24 +190,34 @@ export function ArticleJsonLd({
   title,
   excerpt,
   datePublished,
+  dateModified,
   slug,
   coverImage,
   authorName,
+  schemaType = "BlogPosting",
+  isDraft = false,
 }: {
   title: string;
   excerpt: string;
   datePublished: string;
+  dateModified?: string;
   slug: string;
   coverImage: string;
   authorName: string;
+  schemaType?: "BlogPosting" | "TechArticle" | "Article";
+  isDraft?: boolean;
 }) {
+  if (isDraft) return null;
+
+  const pageUrl = `https://technaviatechnology.com/blogs/${slug}`;
   const schema = {
     "@context": "https://schema.org",
-    "@type": "TechArticle",
+    "@type": schemaType,
     "headline": title,
     "description": excerpt,
     "datePublished": datePublished,
-    "url": `https://technaviatechnology.com/blogs/${slug}`,
+    ...(dateModified ? { "dateModified": dateModified } : {}),
+    "url": pageUrl,
     "image": coverImage.startsWith("http")
       ? coverImage
       : `https://technaviatechnology.com${coverImage}`,
@@ -226,7 +236,7 @@ export function ArticleJsonLd({
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": `https://technaviatechnology.com/blogs/${slug}`,
+      "@id": pageUrl,
     },
   };
 

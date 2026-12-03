@@ -19,6 +19,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.95,
     },
     {
+      url: `${baseUrl}/pricing`,
+      lastModified: new Date("2026-12-03T00:00:00.000Z"),
+    },
+    {
       url: `${baseUrl}/services/seo`,
       lastModified: new Date("2026-12-01T00:00:00.000Z"),
       changeFrequency: "weekly",
@@ -62,7 +66,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/blogs`,
-      lastModified: new Date("2026-11-23T00:00:00.000Z"),
+      lastModified: new Date("2026-12-03T00:00:00.000Z"),
       changeFrequency: "daily",
       priority: 0.9,
     },
@@ -107,20 +111,32 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Dynamic verified proof case studies
   const resultRoutes: MetadataRoute.Sitemap = [
     {
+      url: `${baseUrl}/results/seravolve-seo`,
+      lastModified: new Date("2026-12-03T00:00:00.000Z"),
+      changeFrequency: "monthly",
+      priority: 0.85,
+    },
+    {
       url: `${baseUrl}/results/seravolve`,
-      lastModified: new Date("2026-11-20T00:00:00.000Z"),
+      lastModified: new Date("2026-12-03T00:00:00.000Z"),
+      changeFrequency: "monthly",
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/results/tg-media-seo`,
+      lastModified: new Date("2026-12-03T00:00:00.000Z"),
       changeFrequency: "monthly",
       priority: 0.85,
     },
     {
       url: `${baseUrl}/results/tg-media`,
-      lastModified: new Date("2026-11-18T00:00:00.000Z"),
+      lastModified: new Date("2026-12-03T00:00:00.000Z"),
       changeFrequency: "monthly",
       priority: 0.85,
     },
     {
       url: `${baseUrl}/results/cosmo-solor`,
-      lastModified: new Date("2026-11-15T00:00:00.000Z"),
+      lastModified: new Date("2026-12-03T00:00:00.000Z"),
       changeFrequency: "monthly",
       priority: 0.85,
     },
@@ -128,6 +144,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Dynamic technical blog blueprints
   const blogRoutes: MetadataRoute.Sitemap = [
+    {
+      url: `${baseUrl}/blogs/brand-tracking-chatgpt-perplexity-gemini`,
+      lastModified: new Date("2026-12-03T00:00:00.000Z"),
+      changeFrequency: "weekly",
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/blogs/perplexity-ai-ranking-factors`,
+      lastModified: new Date("2026-12-03T00:00:00.000Z"),
+      changeFrequency: "weekly",
+      priority: 0.85,
+    },
     {
       url: `${baseUrl}/blogs/ranking-in-chatgpt-perplexity`,
       lastModified: new Date("2026-10-15T00:00:00.000Z"),

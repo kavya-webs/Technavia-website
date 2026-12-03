@@ -29,7 +29,7 @@ const PORTFOLIO_ITEMS: PortfolioItem[] = [
     category: "Website Development",
     tags: ["Website Development", "SEO"],
     industry: "PRODUCTION BUILD · D2C SKINCARE",
-    metric: "184 ms TTFB · 1.96 s FCP · DR 32 · 1.2K KW",
+    metric: "Lighthouse 92 Perf / 92 SEO · DR 32 · 1.2K KW",
     summary:
       "Built from zero into a Shopify skincare store with a 3-step skin quiz, accompanied by June–Oct 2026 SEO scaling to 1.5K monthly traffic.",
     previewImg: "/images/results/seravolve.webp",
@@ -43,7 +43,7 @@ const PORTFOLIO_ITEMS: PortfolioItem[] = [
     category: "Website Development",
     tags: ["Website Development", "SEO"],
     industry: "HOSTED MIRROR · MARKETING AGENCY",
-    metric: "30 ms Edge TTFB · Next.js · DR 29 · 13.4K Traffic",
+    metric: "Lighthouse 96 Perf / 100 SEO · DR 29 · 13.4K Visits",
     summary:
       "Built from zero into an editorial Next.js agency site paired with SEO scaling from DR 0 to DR 29 and 1.3K keywords (client domain protected).",
     previewImg: "/images/results/tg_media.webp",
@@ -57,7 +57,7 @@ const PORTFOLIO_ITEMS: PortfolioItem[] = [
     category: "Website Development",
     tags: ["Website Development"],
     industry: "HOSTED MIRROR · RENEWABLE ENERGY",
-    metric: "30 ms Edge TTFB · 2.48 s Load · 26 Requests",
+    metric: "Lighthouse 95 Desktop / 90 Mobile · 100 SEO · 0 CLS",
     summary:
       "July 2026 Next.js website build structuring residential and commercial solar solutions cleanly (real domain private; hosted mirror authorized).",
     previewImg: "/images/results/cosmo_solor.webp",

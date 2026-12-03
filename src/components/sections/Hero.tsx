@@ -93,6 +93,12 @@ export function Hero() {
             >
               Explore Our Services →
             </Link>
+            <Link
+              href="/pricing"
+              className="text-[12px] font-mono text-[#D4F542] hover:underline transition-colors uppercase tracking-wider flex items-center gap-1 px-2 py-1"
+            >
+              View Pricing →
+            </Link>
           </div>
         </div>
 

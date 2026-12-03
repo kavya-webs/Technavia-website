@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { RESULTS } from "@/lib/data";
+import { WEB_DEVELOPMENT_RESULTS as RESULTS } from "@/lib/data";
 
 const CLIENT_INITIALS: Record<string, string> = {
   "seravolve": "SE",

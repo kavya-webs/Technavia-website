@@ -19,6 +19,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.95,
     },
     {
+      url: `${baseUrl}/pricing`,
+      lastModified: new Date("2026-12-03T00:00:00.000Z"),
+    },
+    {
       url: `${baseUrl}/services/seo`,
       lastModified: new Date("2026-12-01T00:00:00.000Z"),
       changeFrequency: "weekly",
@@ -107,20 +111,32 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Dynamic verified proof case studies
   const resultRoutes: MetadataRoute.Sitemap = [
     {
+      url: `${baseUrl}/results/seravolve-seo`,
+      lastModified: new Date("2026-12-03T00:00:00.000Z"),
+      changeFrequency: "monthly",
+      priority: 0.85,
+    },
+    {
       url: `${baseUrl}/results/seravolve`,
-      lastModified: new Date("2026-11-20T00:00:00.000Z"),
+      lastModified: new Date("2026-12-03T00:00:00.000Z"),
+      changeFrequency: "monthly",
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/results/tg-media-seo`,
+      lastModified: new Date("2026-12-03T00:00:00.000Z"),
       changeFrequency: "monthly",
       priority: 0.85,
     },
     {
       url: `${baseUrl}/results/tg-media`,
-      lastModified: new Date("2026-11-18T00:00:00.000Z"),
+      lastModified: new Date("2026-12-03T00:00:00.000Z"),
       changeFrequency: "monthly",
       priority: 0.85,
     },
     {
       url: `${baseUrl}/results/cosmo-solor`,
-      lastModified: new Date("2026-11-15T00:00:00.000Z"),
+      lastModified: new Date("2026-12-03T00:00:00.000Z"),
       changeFrequency: "monthly",
       priority: 0.85,
     },

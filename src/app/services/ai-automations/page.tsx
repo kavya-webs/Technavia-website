@@ -517,14 +517,16 @@ export default function AiAutomationsPage() {
           <div className="max-w-2xl mx-auto w-full rounded-2xl bg-[#14161A]/80 border border-[#D4F542]/30 px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div className="flex items-center gap-2.5 text-xs sm:text-sm text-[#F8F8F5]">
               <Sparkles className="w-4 h-4 text-[#D4F542] shrink-0" aria-hidden="true" />
-              <span>Want consistent search traffic filling your pipeline first?</span>
+              <span>Want to combine SEO, website optimization, and AI automation into one custom plan?</span>
             </div>
-            <Link
-              href="/services/seo"
-              className="font-mono text-xs text-[#D4F542] hover:underline font-semibold shrink-0"
-            >
-              Explore Search Growth Partnership →
-            </Link>
+            <div className="flex flex-wrap items-center gap-4 font-mono text-xs shrink-0">
+              <Link href="/pricing#custom-growth-systems" className="text-[#D4F542] hover:underline font-semibold">
+                Explore Pricing →
+              </Link>
+              <Link href="/services/seo" className="text-white/80 hover:text-[#D4F542]">
+                Search Growth →
+              </Link>
+            </div>
           </div>
         </div>
       </section>

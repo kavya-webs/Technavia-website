@@ -6,6 +6,7 @@ We help businesses improve online search visibility, AI answer clarity, website 
 
 ## Core Commercial Structure
 
+- [Technavia Pricing](https://technaviatechnology.com/pricing): Overview of monthly SEO and AI visibility plans, website optimization services and custom growth systems. Includes Search Visibility (₹25,000/month), Growth & Conversion (₹35,000/month), and Custom Growth Systems (custom-scoped budget).
 - [Search Growth Partnership — SEO, AEO & GEO](https://technaviatechnology.com/services/seo): Flagship recurring monthly partnership tailored to each client's business, competition, website state, and target market. Combines traditional & technical SEO, keyword intent research, competitor gap analysis, content strategy, internal linking, ethical authority & backlinks, AEO answer optimization, GEO entity clarity, structured data, and consistent AI prompt benchmarking over time.
 - [Website Development & Optimization](https://technaviatechnology.com/services/web-development): Separately scoped project service focused on responsive, fast-loading business websites and online stores structured cleanly for buyer trust, search crawlability, and visitor enquiries.
 - [AI & Workflow Automation](https://technaviatechnology.com/services/ai-automations): Project-scoped service automating inbound enquiry notifications, lead routing, CRM syncing, and repetitive workflows around the client's existing tools—with optional ongoing maintenance support.
@@ -13,11 +14,13 @@ We help businesses improve online search visibility, AI answer clarity, website 
 ## Selected Work & Interactive Showcases
 
 - [Selected Work Overview](https://technaviatechnology.com/results): Overview of live websites and project breakdowns built by Technavia Technology.
-- [Case Studies](https://technaviatechnology.com/case-studies): Project breakdowns detailing business challenges, structural solutions, and technical focus areas across SEO, Web Development, and Workflow Automation.
-- [Portfolio](https://technaviatechnology.com/portfolio): Inspectable live websites and concept builds including Seravolve, TG media, and COSMO SOLOR.
-- [Seravolve](https://technaviatechnology.com/results/seravolve): Production D2C skincare Shopify storefront with an interactive 3-step skincare routine quiz and collection-focused SEO structure.
-- [TG media](https://technaviatechnology.com/results/tg-media): Self-hosted interactive agency showcase demo illustrating clear service positioning and streamlined B2B intake.
-- [COSMO SOLOR](https://technaviatechnology.com/results/cosmo-solor): Self-hosted commercial solar platform demo demonstrating structured service clarity and enquiry capture.
+- [Case Studies](https://technaviatechnology.com/case-studies): Separate SEO and Website Development case studies covering Seravolve (Web + SEO), TGmedia (Web + SEO), and CosmoSolar (Website Development).
+- [Portfolio](https://technaviatechnology.com/portfolio): Inspectable live websites and hosted client builds including Seravolve, TGmedia, and CosmoSolar.
+- [Seravolve SEO Case Study](https://technaviatechnology.com/results/seravolve-seo): June–Oct 2026 zero-to-traction SEO case study (DR 4.3 to DR 32, 1 to 1.2K keywords, 0 to 1.5K monthly visits).
+- [Seravolve Website Development](https://technaviatechnology.com/results/seravolve): Production D2C skincare Shopify storefront with an interactive 3-step skincare routine quiz (184 ms TTFB, 1.96 s FCP).
+- [TGmedia SEO Case Study](https://technaviatechnology.com/results/tg-media-seo): Zero-to-scale SEO progression (DR 0 to DR 29, 0 to 1.3K keywords, 0 to 13.4K monthly visits; client domain protected).
+- [TGmedia Website Development](https://technaviatechnology.com/results/tg-media): Authorized self-hosted Next.js agency build (30 ms edge TTFB, 2.94 s load).
+- [CosmoSolar Website Development](https://technaviatechnology.com/results/cosmo-solor): July 2026 Next.js renewable energy website build (30 ms edge TTFB, 2.48 s load across 26 requests; authorized hosted mirror).
 
 ## Insights & Guides
 

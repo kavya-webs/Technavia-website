@@ -6,6 +6,7 @@ import { ArrowRight, CheckCircle2, XCircle, ShieldCheck, Search, Sparkles, Trend
 import { FaqJsonLd, BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { TopAuditMicroForm } from "@/components/forms/TopAuditMicroForm";
 import { SeoPackagesAndForm } from "@/components/sections/SeoPackagesAndForm";
+import { SeoBeforeAfterProof } from "@/components/sections/SeoBeforeAfterProof";
 import { ServiceRelatedStrip } from "@/components/sections/ServiceRelatedStrip";
 import { AdHeaderBar } from "@/components/ui/AdHeaderBar";
 
@@ -298,6 +299,9 @@ export default function SeoServicePage() {
           </div>
         </div>
       </section>
+
+      {/* SECTION 3.5: VERIFIED BEFORE/AFTER SEO PROOF (JUNE – OCT 2026) */}
+      <SeoBeforeAfterProof bgClass="bg-[#0B0D10]" />
 
       {/* SECTION 4: HOW THE PARTNERSHIP WORKS */}
       <section

@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { RESULTS, ResultItem } from "@/lib/data";
+import { WEB_DEVELOPMENT_RESULTS as RESULTS, ResultItem } from "@/lib/data";
 
 export function ResultsGridWithPreview() {
   const [activePreview, setActivePreview] = useState<ResultItem | null>(null);

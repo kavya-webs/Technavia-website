@@ -5,19 +5,20 @@ import { SectionLabel } from "@/components/ui/SectionLabel";
 import { ReviewsSection } from "@/components/sections/ReviewsSection";
 import { BookSection } from "@/components/sections/BookSection";
 import { ResultsGridWithPreview } from "@/components/results/ResultsGridWithPreview";
+import { SeoBeforeAfterProof } from "@/components/sections/SeoBeforeAfterProof";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
   title: "Selected Work & Case Studies — SEO, AEO, GEO & Websites",
   description:
-    "Inspect selected work from Technavia Technology across Search Growth (SEO, AEO & GEO), Website Development, and live builds like Seravolve, TG media, and COSMO SOLOR.",
+    "Inspect selected work from Technavia Technology across Search Growth (SEO, AEO & GEO), Website Development, and live builds like Seravolve, TGmedia, and CosmoSolar.",
   alternates: {
     canonical: "https://technaviatechnology.com/results",
   },
   openGraph: {
-    title: "Results & Case Studies — Verified Web Engineering ROI",
+    title: "Selected Work & Case Studies — SEO & Website Development | Technavia Technology",
     description:
-      "Explore verified engineering outcomes and live self-hosted mirrors: Seravolve, TG media, and COSMO SOLOR with sub-second Core Web Vitals and inquiry surges.",
+      "Inspect June–Oct 2026 Before/After Ahrefs SEO proof alongside live website builds (Seravolve, TGmedia, and CosmoSolar).",
     url: "https://technaviatechnology.com/results",
     type: "website",
     images: [
@@ -25,15 +26,15 @@ export const metadata: Metadata = {
         url: "https://technaviatechnology.com/images/technavia/Banner-1.png",
         width: 1200,
         height: 630,
-        alt: "Technavia Technology — Real Builds & Verified Results",
+        alt: "Technavia Technology — Selected Work & Case Studies",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Results & Case Studies — Verified Web Engineering ROI",
+    title: "Selected Work & Case Studies | Technavia Technology",
     description:
-      "Explore verified engineering outcomes and live self-hosted mirrors: Seravolve, TG media, and COSMO SOLOR with sub-second Core Web Vitals and inquiry surges.",
+      "Inspect June–Oct 2026 Ahrefs SEO trajectories and live Website Development builds across Seravolve, TGmedia, and CosmoSolar.",
     images: ["https://technaviatechnology.com/images/technavia/Banner-1.png"],
   },
 };
@@ -77,6 +78,9 @@ export default function ResultsPage() {
 
         <ResultsGridWithPreview />
       </section>
+
+      {/* Before / After Ahrefs SEO Proof */}
+      <SeoBeforeAfterProof />
 
       {/* Reviews Section */}
       <ReviewsSection />

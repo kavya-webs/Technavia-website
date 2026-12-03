@@ -93,13 +93,13 @@ export function SeoPackagesAndForm() {
         <div className="max-w-[1280px] mx-auto flex flex-col gap-12">
           <div className="flex flex-col gap-3 text-center max-w-3xl mx-auto">
             <span className="text-[11px] font-mono uppercase tracking-[0.16em] text-[#D4F542] font-semibold">
-              SEARCH GROWTH PARTNERSHIP · CUSTOM MONTHLY SCOPE
+              SEARCH GROWTH PARTNERSHIP · FROM ₹25,000 / MONTH
             </span>
             <h2 className="text-3xl sm:text-5xl font-tight font-semibold tracking-[-0.03em] text-[#F8F8F5] leading-[1.06]">
-              Scoped around your business, market, and real competition—not rigid tiers.
+              Focused monthly SEO, AEO &amp; GEO calibrated to your business goals.
             </h2>
             <p className="text-sm sm:text-base text-[#A8B0BC] font-sans leading-relaxed">
-              Our flagship monthly engagement combines traditional SEO, technical improvements, AEO, and GEO, with exact monthly deliverables shaped around your website state, market competition, and priorities.
+              Our flagship monthly plans—Search Visibility (₹25,000/month) and Growth &amp; Conversion (₹35,000/month)—deliver structured technical execution, AEO, GEO, and transparent monthly reporting tailored to your agreed scope.
             </p>
           </div>
 
@@ -174,15 +174,18 @@ export function SeoPackagesAndForm() {
           {/* Separately Scoped Supporting Services Note */}
           <div className="rounded-2xl bg-[#14161A]/60 border border-white/[0.08] px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs sm:text-sm text-[#A8B0BC]">
             <span>
-              Need a faster website rebuild or practical lead workflow automation alongside Search Growth?{" "}
-              <strong className="text-[#F8F8F5] font-medium">We scope those separately as focused projects.</strong>
+              Want transparent monthly pricing or custom project scoping?{" "}
+              <strong className="text-[#F8F8F5] font-medium">Search Visibility starts at ₹25,000/month and Growth &amp; Conversion at ₹35,000/month.</strong>
             </span>
             <div className="flex flex-wrap items-center gap-4 font-mono text-xs shrink-0">
-              <Link href="/services/web-development" className="text-[#D4F542] hover:underline">
+              <Link href="/pricing" className="text-[#D4F542] hover:underline font-semibold">
+                View Full Pricing →
+              </Link>
+              <Link href="/services/web-development" className="text-white/80 hover:text-[#D4F542]">
                 Website Development →
               </Link>
-              <Link href="/services/ai-automations" className="text-[#D4F542] hover:underline">
-                AI &amp; Workflow Automation →
+              <Link href="/services/ai-automations" className="text-white/80 hover:text-[#D4F542]">
+                AI Automation →
               </Link>
             </div>
           </div>

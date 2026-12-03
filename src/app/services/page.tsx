@@ -255,16 +255,16 @@ export default function ServicesPage() {
                 </div>
               </div>
 
-              <div className="pt-6 border-t border-white/[0.08] flex items-center justify-between gap-4">
+              <div className="pt-6 border-t border-white/[0.08] flex flex-wrap items-center justify-between gap-4">
                 <div>
-                  <div className="text-xs font-mono text-white/50 uppercase">SCOPE MODEL</div>
-                  <div className="text-lg font-tight font-bold text-white">Customized Monthly Partnership</div>
+                  <div className="text-xs font-mono text-white/50 uppercase">MONTHLY PLANS</div>
+                  <div className="text-lg font-tight font-bold text-white">From ₹25,000 / month</div>
                 </div>
                 <Link
-                  href="/book"
+                  href="/pricing"
                   className="px-6 py-3 rounded-full bg-[#D4F542] text-black font-tight font-semibold text-sm hover:scale-105 transition-transform whitespace-nowrap"
                 >
-                  Discuss Your Growth Goals
+                  View Pricing &amp; Plans
                 </Link>
               </div>
             </div>
@@ -303,16 +303,16 @@ export default function ServicesPage() {
                 </div>
               </div>
 
-              <div className="pt-6 border-t border-white/[0.08] flex items-center justify-between gap-4">
+              <div className="pt-6 border-t border-white/[0.08] flex flex-wrap items-center justify-between gap-4">
                 <div>
                   <div className="text-xs font-mono text-white/50 uppercase">SCOPE MODEL</div>
-                  <div className="text-lg font-tight font-bold text-white">Quoted by Project Scope</div>
+                  <div className="text-lg font-tight font-bold text-white">Custom Budget by Requirements</div>
                 </div>
                 <Link
-                  href="/book"
+                  href="/pricing#custom-growth-systems"
                   className="px-6 py-3 rounded-full bg-white/[0.1] hover:bg-white text-white hover:text-black font-tight font-semibold text-sm transition-all whitespace-nowrap"
                 >
-                  Explore Our Services
+                  Compare Custom Options →
                 </Link>
               </div>
             </div>

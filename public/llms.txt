@@ -24,6 +24,8 @@ We help businesses improve online search visibility, AI answer clarity, website 
 
 ## Insights & Guides
 
+- [Brand Tracking in ChatGPT, Perplexity & Gemini](https://technaviatechnology.com/blogs/brand-tracking-chatgpt-perplexity-gemini): Measuring unaided AI visibility, share of voice, citations, and crawler reachability without branded-prompt bias.
+- [Perplexity AI Ranking Factors: What Matters Most](https://technaviatechnology.com/blogs/perplexity-ai-ranking-factors): How PerplexityBot and Perplexity-User retrieve sources, plus freshness, extraction clarity, and citation signals.
 - [How AEO & GEO Help Businesses Earn Visibility in AI Answers](https://technaviatechnology.com/blogs/ranking-in-chatgpt-perplexity): Explaining entity clarity, helpful answer structure, and realistic AI search expectations.
 - [Why Website Speed & Core Web Vitals Still Matter for Conversion & SEO](https://technaviatechnology.com/blogs/core-web-vitals-100-guide): Understanding lab metrics vs real-world user experience and why mobile clarity drives enquiries.
 - [Practical Lead Handling & Workflow Automation for Growing Teams](https://technaviatechnology.com/blogs/automating-b2b-lead-pipeline): Connecting enquiry intake, notifications, and CRM tracking responsibly.

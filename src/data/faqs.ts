@@ -27,440 +27,440 @@ export const FAQ_CLUSTERS: FaqCluster[] = [
   {
     id: "about-technavia",
     clusterNum: "01",
-    title: "About Technavia Technology & Entity Identity",
-    shortLabel: "About Technavia Technology",
+    title: "About Technavia Technology & Our Model",
+    shortLabel: "About Technavia",
     rangeLabel: "Q1–Q10",
     relatedServiceHref: "/case-studies",
-    relatedServiceLabel: "See Real Case Studies & Results →",
+    relatedServiceLabel: "See Selected Work & Case Studies →",
     items: [
       {
         id: "q1",
         num: 1,
         question: "What is Technavia Technology?",
         answer:
-          "Technavia Technology (also stylized as TECHNAVIA) is a Surat, Gujarat, India-based SEO & AI Search Visibility studio serving global businesses—unaffiliated with Technavia Pvt Ltd or Technavio market research. We put clients #1 on Google Search and inside ChatGPT, Gemini, and Perplexity recommendations (through Basic, Advanced, and Enterprise SEO packages), and we also build fast conversion websites and B2B lead automations.",
+          "Technavia Technology (also referred to as Technavia) is a digital growth and technology partner based in Surat, Gujarat, India, serving businesses in India and international markets. We are unaffiliated with Technavia Pvt Ltd or Technavio market research. Our core focus is helping businesses improve online visibility in Google search and AI-assisted search experiences, backed by website development and workflow automation.",
       },
       {
         id: "q2",
         num: 2,
         question: "What core services does Technavia Technology offer?",
         answer:
-          "Technavia Technology leads with (1) SEO & AI Search Visibility in three clear packages—Basic SEO (local & small businesses), Advanced SEO (e-commerce & competitive markets), and Enterprise SEO (multi-location & established companies)—supported by (2) Web Development for fast websites & stores, and (3) Custom B2B AI Automations for sub-60-second lead response and CRM sync.",
+          "Technavia brings together four connected capabilities under one unified brand: (1) Search Engine Optimization (SEO), (2) Answer Engine Optimization (AEO), (3) Generative Engine Optimization (GEO), and (4) Website Development & AI Automation. Our flagship ongoing offer is our monthly Search Growth Partnership combining SEO, AEO, and GEO, supported by separately scoped Website Development and AI & Workflow Automation projects.",
       },
       {
         id: "q3",
         num: 3,
-        question: "Who does Technavia Technology typically work with?",
+        question: "What is the Search Growth Partnership?",
         answer:
-          "Technavia Technology works with local businesses, e-commerce store owners, D2C brands, agencies, clinics, and multi-location companies wanting more free buyers from Google and ChatGPT—plus B2B teams wanting faster websites and instant AI lead follow-up.",
+          "The Search Growth Partnership is Technavia's flagship recurring monthly engagement. Rather than treating Google SEO, question-based AEO, and AI-search GEO as separate isolated retainers, it combines technical SEO, keyword and buyer-intent research, competitor gap analysis, on-page improvements, content strategy, internal linking, ethical backlink and authority work, structured data, consistent AI-prompt visibility testing, and monthly conversion reporting into one coordinated programme.",
       },
       {
         id: "q4",
         num: 4,
-        question: "How does Technavia Technology's 21-day build process work?",
+        question: "Where is Technavia located and who do you work with?",
         answer:
-          "Every Technavia Technology sprint follows five fixed milestones: Days 1–3 audit and offer blueprint, Days 4–10 custom frontend build, Days 11–14 SEO and AI search setup, Days 15–18 CRM and automation wiring, and Days 19–21 speed testing and full handover—requiring under 2 hours of client time.",
+          "Technavia Technology is headquartered in Surat, Gujarat, India, and partners with businesses across India as well as international markets. We work primarily with service businesses, B2B teams, multi-location brands, clinics, real estate companies, and e-commerce stores that want clearer visibility and more consistent qualified enquiries.",
       },
       {
         id: "q5",
         num: 5,
-        question: "How much do Technavia Technology's services cost?",
+        question: "How is Technavia Technology different from unrelated namesakes like Technavio or Technavia Pvt Ltd?",
         answer:
-          "Technavia Technology charges a transparent, fixed project fee based on scope—such as page count, custom e-commerce features, or number of automated workflows—rather than open-ended hourly billing. Every prospective client receives an exact fixed quote after a free 20-minute audit call, with no mandatory monthly retainer.",
+          "Technavia Technology (technaviatechnology.com) is an independent Search Growth (SEO, AEO & GEO), Website Development, and AI Automation partner based in Surat, Gujarat. We have no affiliation with Technavio (syndicated market research reports) or Technavia Pvt Ltd. Our verified public profiles are listed on [LinkedIn](https://www.linkedin.com/company/technavia-technology/), [Clutch](https://clutch.co/profile/technavia-technology), [GoodFirms](https://www.goodfirms.co/company/technavia-technology), and [Crunchbase](https://www.crunchbase.com/organization/technavia-b25e).",
       },
       {
         id: "q6",
         num: 6,
-        question: "Does Technavia Technology offer a speed or performance guarantee?",
+        question: "Do clients own 100% of their website, domain, content, and accounts?",
         answer:
-          "Yes. Every website Technavia Technology launches is guaranteed to score 95+ on Google's official mobile speed benchmarks (Core Web Vitals) and comes with 100% source-code ownership. If a launched site misses our speed benchmark, we optimize it at no additional cost until it passes.",
+          "Yes. All websites, domains, analytics properties, content assets, and automation workflows created for your business belong completely to your organization. Technavia never locks client websites or search accounts behind proprietary agency hosting or agency-controlled domain registrations.",
       },
       {
         id: "q7",
         num: 7,
-        question: "Do clients own 100% of their website, domain, and automations?",
+        question: "How do pricing and commercial scope work at Technavia?",
         answer:
-          "Yes. Technavia Technology operates on a strict zero-lock-in model. Clients retain 100% ownership of their domain, design files, source code repository, hosting accounts, and self-hosted automation workflows—meaning you are never forced to pay an agency forever just to keep your systems online.",
+          "Our Search Growth Partnership is structured as a recurring monthly engagement, with the scope and monthly investment tailored to your industry competition, current website condition, target regions, and growth priorities. Website Development and AI & Workflow Automation are scoped separately as projects based on the specific pages, integrations, or workflows your business needs.",
       },
       {
         id: "q8",
         num: 8,
-        question: "Can I inspect real websites Technavia Technology has built?",
+        question: "Do you sell fixed SEO tiers or cookie-cutter monthly bundles?",
         answer:
-          "Yes. Technavia Technology showcases live production builds and permissioned self-hosted client mirrors on our Results page, including Seravolve (D2C skincare e-commerce with an interactive 3-step quiz), TG media (growth agency with interactive video reels), and COSMO SOLOR (clean-tech solar platform).",
+          "No. Different businesses start from very different technical baselines, market competition levels, and buyer research journeys. After reviewing your website and goals, we recommend a practical monthly Search Growth scope aligned to what will actually move the needle for your business rather than forcing you into a generic checklist.",
       },
       {
         id: "q9",
         num: 9,
-        question: "Where is Technavia Technology located and what time zones do you serve?",
+        question: "Can we start with just Search Growth without rebuilding our entire website?",
         answer:
-          "Technavia Technology is a remote-first technology studio based in Surat, Gujarat, India serving e-commerce and B2B teams worldwide across North America, Europe, the Middle East, and India. All audits, build reviews, and handover calls are scheduled around your local business hours, with direct email responses within one business day.",
+          "Yes, in many cases. If your existing website is fundamentally sound and editable, our Search Growth Partnership can improve structure, metadata, internal linking, content, and authority directly on your current site. When technical limitations, slow mobile experience, or weak conversion pathways hold search progress back, we advise clearly on targeted improvements or a dedicated Website Development scope.",
       },
       {
         id: "q10",
         num: 10,
-        question: "How do I start a project or request a free audit with Technavia Technology?",
+        question: "How do I start a conversation with Technavia Technology?",
         answer:
-          "You can book a free 20-minute strategy call or request a free 5-minute website and AI visibility review directly through Technavia Technology's booking page, or email inquiry@technaviatechnology.com. No preparation or technical knowledge is required—we screen-share your exact opportunities live.",
+          "Use our consultation page to share your business overview, main growth goal, and optional website URL, or email inquiry@technaviatechnology.com directly. We review your context before meeting so our discussion focuses on realistic priorities rather than a scripted sales pitch.",
       },
     ],
   },
   {
     id: "web-design-ecommerce",
     clusterNum: "02",
-    title: "Website Design, Speed & E-Commerce Conversion",
-    shortLabel: "Web & E-Commerce",
+    title: "Website Development & Optimization",
+    shortLabel: "Websites & Storefronts",
     rangeLabel: "Q11–Q22",
     relatedServiceHref: "/services/web-development",
-    relatedServiceLabel: "Explore Supporting Web Development →",
+    relatedServiceLabel: "Explore Website Development & Optimization →",
     items: [
       {
         id: "q11",
         num: 11,
-        question: "Why does mobile website speed matter so much for e-commerce sales?",
+        question: "What does Technavia build under Website Development & Optimization?",
         answer:
-          "Mobile speed directly controls how many paid ad clicks turn into orders. According to [Google's mobile speed research](https://www.marketingdive.com/news/google-53-of-mobile-users-abandon-sites-that-take-over-3-seconds-to-load/426070/), 53% of mobile visits are likely to be abandoned if a page takes longer than 3 seconds to load—meaning slow templates waste ad spend before shoppers even see your product.",
+          "We design and build fast, clear business websites, service-sector platforms, landing experiences, and e-commerce storefronts structured around user clarity, search crawlability, and enquiry conversion. Every site is organized so visitors understand what you offer, why you are credible, and how to take the next step.",
       },
       {
         id: "q12",
         num: 12,
-        question: "How fast should an e-commerce or business website load?",
+        question: "Why does website structure and page speed matter so much for SEO and enquiries?",
         answer:
-          "Google defines a \"Good\" Largest Contentful Paint (LCP) as 2.5 seconds or less ([web.dev](https://web.dev/articles/vitals)), while high-converting stores aim for under 1.0 second. Loading main headlines and product visuals in under a second cuts bounce rates and lifts return on ad spend (ROAS).",
+          "Slow, cluttered, or confusing pages push prospective buyers away before they ever submit an enquiry—and make it harder for search engines to crawl and understand your key pages. Fast, cleanly structured pages improve user confidence on mobile and desktop while supporting stronger technical SEO foundations.",
       },
       {
         id: "q13",
         num: 13,
-        question: "Why isn't my current website converting Meta or Google Ads traffic?",
+        question: "How do you decide whether a business needs targeted improvements or a full website rebuild?",
         answer:
-          "Paid ad traffic usually fails to convert for three reasons: slow mobile load times (3–5+ seconds), vague headlines that don't match the ad's promise within 5 seconds, or bloated contact/checkout forms that ask too many questions upfront. Fixing message match, speed, and form friction resolves most leaks.",
+          "During discovery, we review your current site's speed, mobile usability, page hierarchy, editing workflow, and enquiry paths. When targeted fixes on templates, copy structure, speed assets, and call-to-action placement can solve the problem, we recommend targeted optimization instead of an unnecessary full rebuild.",
       },
       {
         id: "q14",
         num: 14,
-        question: "Should an e-commerce store use a custom fast frontend or a standard template?",
+        question: "What platforms and technology stacks do you work with?",
         answer:
-          "Standard themes work when launching your first product, but stacked plugins and heavy scripts often push mobile load times past 4 seconds. Upgrading to a clean, speed-engineered storefront removes plugin bloat, protects mobile ad clicks, and creates a smoother shopping experience.",
+          "Depending on your team's editing needs and project goals, we build custom web applications with Next.js and React, as well as clean WordPress, Shopify, and WooCommerce sites when CMS or e-commerce store management fits better. We pick the platform that matches how your team actually runs day to day.",
       },
       {
         id: "q15",
         num: 15,
-        question: "Can Technavia Technology redesign my existing website without losing my Google rankings?",
+        question: "How does Technavia build websites differently from visual-only web design agencies?",
         answer:
-          "Yes. During every redesign, Technavia Technology maps every existing URL, sets up permanent 301 redirects for any changed paths, preserves winning page titles and headings, and improves page speed—protecting your existing Google traffic while giving search engines a cleaner site to rank.",
+          "Visual polish without buyer clarity or search architecture rarely turns into enquiries. Technavia structures every page around commercial buyer questions, logical URL hierarchies, clean heading and schema foundations, fast asset delivery, and clear conversion forms—making your website work directly alongside your SEO, AEO, and GEO strategy.",
       },
       {
         id: "q16",
         num: 16,
-        question: "How long does it take to launch a new conversion-focused website?",
+        question: "Can you improve our existing website while keeping current URLs intact?",
         answer:
-          "A complete business or e-commerce website with Technavia Technology typically launches in 21 days. Focused single-offer ad landing pages can ship in 5–7 days, while larger custom multi-category stores follow a clear weekly milestone schedule agreed upon before work starts.",
+          "Yes. When upgrading templates or reorganizing site architecture, we map existing indexed URLs carefully and implement permanent 301 redirects wherever paths change so established search history and referral links are preserved cleanly.",
       },
       {
         id: "q17",
         num: 17,
-        question: "How much of my time is needed during a website build?",
+        question: "Do you build mobile-first websites for buyers researching on smartphones?",
         answer:
-          "You only need roughly 2 hours total across the 21-day build: a 30-minute kickoff call to align on your offer and customers, and a mid-build review call. Technavia Technology handles the strategy, plain-English sales copywriting, mobile design, speed optimization, and launch.",
+          "Yes. A large share of local, B2B, and retail discovery happens on mobile devices. We design navigation, typography, comparison blocks, tables, and contact forms for comfortable mobile reading and thumb-friendly interaction first, while ensuring crisp desktop presentation.",
       },
       {
         id: "q18",
         num: 18,
-        question: "Do you write the website copy, or do I have to write it myself?",
+        question: "Do your website projects include technical SEO foundations at launch?",
         answer:
-          "Technavia Technology writes the full conversion copy for you. We structure every page around clear buyer outcomes, proof, and risk reversal—using everyday language your customers actually speak instead of confusing technical buzzwords.",
+          "Yes. Website Development & Optimization projects include clean semantic HTML, organized URL architecture, sitemap and robots configuration, canonical tags, core metadata setup, schema structure where helpful, and properly connected analytics so your site starts on a healthy technical footing.",
       },
       {
         id: "q19",
         num: 19,
-        question: "Will I be able to edit text, images, and products without hiring a developer?",
+        question: "Can Technavia redesign a high-consideration e-commerce store or service catalogue?",
         answer:
-          "Yes. We build every website so non-technical founders and marketing teams can easily update headlines, product photos, prices, and blog posts, and we include a short screen-recorded handover guide showing exactly how to make updates.",
+          "Yes. We help e-commerce brands and service providers simplify complex catalogues, add guided product or service discovery flows, organize category structure for search intent, and remove checkout or enquiry friction.",
       },
       {
         id: "q20",
         num: 20,
-        question: "Should I send Meta Ads traffic to my homepage or a dedicated landing page?",
+        question: "How long does a Website Development & Optimization project take?",
         answer:
-          "Dedicated landing pages convert significantly better than generic homepages. Sending cold Meta Ads clicks to a single-offer page that mirrors your ad's exact headline and removes distracting navigation bars prevents choice overload and lowers your cost per lead or purchase.",
+          "Timelines depend on project scope—such as page count, content readiness, custom functionality, e-commerce catalogue size, and third-party integrations. We define clear milestones before work begins and share a realistic schedule tailored to your project.",
       },
       {
         id: "q21",
         num: 21,
-        question: "How many fields should a high-converting website booking form have?",
+        question: "Who manages content updates once the new website launches?",
         answer:
-          "Keep initial forms to 3–4 essential fields (such as Name, Email, and an optional Website URL) or use a 2-step tap-pill flow. Removing high-friction questions like budget ranges and strict timelines on the first step dramatically reduces form abandonment on mobile.",
+          "Your internal team retains full administrative access to update pages, articles, or product catalogues, or you can pair the website with our ongoing Search Growth Partnership so Technavia continuously improves content, structure, and conversion performance alongside SEO.",
       },
       {
         id: "q22",
         num: 22,
-        question: "Do you provide ongoing maintenance after my website launches?",
+        question: "Is Website Development priced inside the monthly Search Growth retainer?",
         answer:
-          "Yes, optionally. Every launch includes a post-launch support window and full documentation so you can run independently, and clients who want continuous SEO growth, new landing pages, or A/B testing can choose a flexible monthly optimization retainer.",
+          "Website Development & Optimization is scoped and priced separately as a project based on requirements. Small ongoing on-page updates and SEO improvements sit inside our Search Growth Partnership, while full builds, redesigns, and major development phases have clear separate project scopes.",
       },
     ],
   },
   {
     id: "google-seo",
     clusterNum: "03",
-    title: "Google SEO in Plain English",
+    title: "Search Engine Optimization (SEO)",
     shortLabel: "Google SEO",
-    rangeLabel: "Q23–Q33",
+    rangeLabel: "Q23–Q34",
     relatedServiceHref: "/services/seo",
-    relatedServiceLabel: "Explore SEO & AI Visibility Packages →",
+    relatedServiceLabel: "Explore Search Growth Partnership →",
     items: [
       {
         id: "q23",
         num: 23,
-        question: "What does \"SEO\" actually mean in simple English?",
+        question: "What does Technavia include in traditional and technical SEO?",
         answer:
-          "SEO (Search Engine Optimization) means organizing your website's speed, page titles, headings, and product or service descriptions so Google clearly understands what you sell—and shows your business near the top when potential customers search for it, bringing you free traffic without paying per click.",
+          "Our Search Growth Partnership covers technical site health (crawlability, indexation, site speed, redirect hygiene, and canonical clarity), keyword and buyer-intent research, competitor gap analysis, on-page optimization, content planning, internal linking, and ethical backlink acquisition.",
       },
       {
         id: "q24",
         num: 24,
-        question: "What is the difference between Technical SEO and Content SEO?",
+        question: "Can any agency guarantee top rankings on Google?",
         answer:
-          "Technical SEO ensures Google can crawl, load, and understand your site cleanly (fast mobile speed, clean URLs, XML sitemaps, and structured data). Content SEO creates helpful pages, product descriptions, and FAQs answering real customer questions. You need both to rank consistently.",
+          "No ethical provider can guarantee exact ranking positions on Google, because search rankings depend on competition, domain history, search algorithms, user location, and ongoing market activity. What Technavia guarantees is disciplined technical execution, transparent work grounded in buyer intent, and honest reporting on what changes over time.",
       },
       {
         id: "q25",
         num: 25,
-        question: "How long does it take to see results from Google SEO?",
+        question: "How does Technavia approach keyword and search-intent research?",
         answer:
-          "Technical fixes—like fixing broken indexing, slow mobile speed, and missing page titles—can improve crawl health and impressions within 2 to 6 weeks. Competitive page-one rankings typically compound over 3 to 6 months as Google measures user engagement and site authority.",
+          "Rather than chasing vanity high-volume terms that bring irrelevant clicks, we map how your real customers compare options, ask pre-purchase questions, and evaluate service providers across informational, commercial, and local search queries.",
       },
       {
         id: "q26",
         num: 26,
-        question: "What are Google's Core Web Vitals, and do they affect rankings?",
+        question: "What happens during competitor gap analysis?",
         answer:
-          "Core Web Vitals are Google's three official user-experience metrics: LCP ≤ 2.5s (loading speed), INP ≤ 200ms (click responsiveness), and CLS ≤ 0.1 (visual stability without jumping text) ([web.dev](https://web.dev/articles/vitals)). Passing all three improves both user conversion and search competitiveness.",
+          "We inspect the service pages, informational resources, internal link structures, topical coverage, and off-site authority signals of competitors already winning visibility in your target market—identifying specific content and credibility gaps your website can address clearly.",
       },
       {
         id: "q27",
         num: 27,
-        question: "Why is internal linking important for Google SEO?",
+        question: "How do you handle link building and off-site authority?",
         answer:
-          "Internal links connect your blog articles, case studies, and homepage to your core service and product pages. Descriptive anchor text tells Google which pages are your most important commercial offerings and helps crawlers discover every page without leaving orphan dead ends.",
+          "We focus exclusively on relevant, ethical backlink acquisition and entity credibility—directory consistency, credible industry mentions, partner citations, and helpful resource coverage. We never use automated spam networks, paid link farms, or manipulative tactics that risk manual search penalties.",
       },
       {
         id: "q28",
         num: 28,
-        question: "Can a one-page website rank well on Google?",
+        question: "How important is internal linking and website architecture for SEO?",
         answer:
-          "One-page websites rarely rank for multiple services or products because Google prefers one focused topic per URL. Separating each core service or product category onto its own dedicated page allows you to match specific buyer searches cleanly and rank for far more keywords.",
+          "Internal linking connects related service pages, guides, and proof assets so visitors and search crawlers immediately understand which pages are most important and how topics relate. Improving internal structure often unlocks measurable crawl efficiency and clearer commercial pathways.",
       },
       {
         id: "q29",
         num: 29,
-        question: "What is a Google Doorway Page, and how do I avoid getting penalized?",
+        question: "Do you work on local SEO as well as national or international SEO?",
         answer:
-          "Doorway pages are dozens of near-identical, copy-pasted pages created only to rank for slightly different cities or industries ([Google Spam Policies](https://developers.google.com/search/docs/essentials/spam-policies)). Avoid penalties by keeping indexed SEO pages genuinely unique and marking repetitive paid-ad landing page variations as noindex.",
+          "Yes. Depending on how your business sells, Search Growth can prioritize regional visibility, city or multi-location service landing structures, or broader national and international B2B and e-commerce search strategies.",
       },
       {
         id: "q30",
         num: 30,
-        question: "Why isn't my brand-new website showing up on Google yet?",
+        question: "How long does SEO take to produce meaningful results?",
         answer:
-          "New websites stay invisible on Google if they lack an XML sitemap submitted to Google Search Console, have an accidental noindex tag or blocked robots.txt file, or sit behind aggressive CDN bot-challenge screens that return HTTP 403 errors to Googlebot.",
+          "SEO is a compounding channel rather than an instant switch. Early technical cleanup and clearer service-page targeting can begin improving crawl health and initial impressions relatively early, while competitive non-branded rankings and commercial enquiry growth typically build steadily over several months of consistent work.",
       },
       {
         id: "q31",
         num: 31,
-        question: "How does structured data (Schema markup) help my website?",
+        question: "Does Technavia write SEO content or improve existing pages?",
         answer:
-          "Schema markup is invisible background code (JSON-LD) that labels your business name, services, products, reviews, and FAQs in a standardized format. It removes guesswork for Google and AI search engines so they attach the right facts directly to your brand.",
+          "Both. Often your best early wins come from rewriting unclear existing service pages to align with buyer intent and clear proof, paired with publishing targeted educational guides and Q&A resources aligned to your market.",
       },
       {
         id: "q32",
         num: 32,
-        question: "Do I need to pay for SEO every month forever?",
+        question: "What kind of reporting do clients receive each month?",
         answer:
-          "Not for foundational Technical SEO. Fixing your site architecture, speed, schema, and core service pages can be completed in a single 21-day sprint. Ongoing monthly SEO is only needed if you want to publish new content and aggressively outrank competitors every month.",
+          "Every Search Growth partner receives plain-English monthly reporting reviewing completed technical, content, and authority work, search impression and click trends, enquiry and conversion signals in analytics, AI prompt-testing observations, and the planned priorities for the upcoming month.",
       },
       {
         id: "q33",
         num: 33,
-        question: "How does SEO work together with Meta Ads and Google Ads?",
+        question: "How do analytics and conversion tracking fit into SEO?",
         answer:
-          "Paid ads generate immediate traffic and sales today, while SEO builds a compounding organic asset that lowers your average customer acquisition cost over time. Plus, faster SEO-engineered landing pages directly improve ad quality scores and mobile conversion rates.",
+          "Search traffic only creates value when visitors understand your offer and can reach you easily. We review analytics, landing-page engagement, and enquiry paths continuously so organic traffic aligns with qualified leads rather than empty clicks.",
+      },
+      {
+        id: "q34",
+        num: 34,
+        question: "Why combine SEO, AEO, and GEO instead of running separate SEO work alone?",
+        answer:
+          "Modern buyers split their research across Google search results, Google AI answers, and tools like ChatGPT, Gemini, and Perplexity. Addressing classic search fundamentals alongside answer clarity and entity credibility together prevents duplicated effort and keeps all channels telling the same coherent story.",
       },
     ],
   },
   {
     id: "ai-search-geo",
     clusterNum: "04",
-    title: "AI Search, ChatGPT & Perplexity (AEO/GEO)",
-    shortLabel: "AI Search (GEO)",
-    rangeLabel: "Q34–Q45",
+    title: "Answer Engine Optimization (AEO) & GEO",
+    shortLabel: "AEO & GEO (AI Search)",
+    rangeLabel: "Q35–Q44",
     relatedServiceHref: "/services/seo",
-    relatedServiceLabel: "Explore Basic, Advanced & Enterprise SEO →",
+    relatedServiceLabel: "Learn About Search Growth (SEO, AEO & GEO) →",
     items: [
-      {
-        id: "q34",
-        num: 34,
-        question: "What is AI Search Optimization (AEO / GEO) in plain English?",
-        answer:
-          "Just as SEO helps your website appear on Google, AEO (Answer Engine Optimization) and GEO (Generative Engine Optimization) structure your website and brand signals so ChatGPT, Perplexity, Gemini, and Google AI Overviews directly recommend your business when customers ask who to buy from.",
-      },
       {
         id: "q35",
         num: 35,
-        question: "How is GEO different from traditional Google SEO?",
+        question: "What is Answer Engine Optimization (AEO) in simple terms?",
         answer:
-          "Traditional SEO focuses on ranking clickable links for short keywords, while GEO focuses on getting your brand cited inside AI-generated answers to full conversational questions. Because LLMs cite only 2–7 domains per answer ([RankAbove](https://www.rankabove.ai/reports/seo-geo-aeo-page-anatomy)), clarity and verifiable proof matter more than keyword volume.",
+          "Answer Engine Optimization (AEO) focuses on structuring your website content so search engines and answer experiences can extract clear, direct, trustworthy answers to specific customer questions—rather than forcing readers to dig through vague paragraphs.",
       },
       {
         id: "q36",
         num: 36,
-        question: "What actually makes ChatGPT and Perplexity cite a website, according to research?",
+        question: "What is Generative Engine Optimization (GEO)?",
         answer:
-          "In Princeton and Georgia Tech's KDD 2024 study of 10,000 queries ([Aggarwal et al.](https://arxiv.org/abs/2311.09735)), adding credible quotations (+40.9%), concrete statistics (+30.6%), clear fluent writing (+28.0%), and source citations (+27.5%) drove the biggest gains—while keyword stuffing dropped visibility by −8.3%.",
+          "Generative Engine Optimization (GEO) focuses on strengthening the structured facts, entity identity, third-party credibility, and explanatory clarity across your site and public footprint so AI search systems (such as ChatGPT, Gemini, and Perplexity) accurately understand what your business does, who it serves, and when your brand is relevant.",
       },
       {
         id: "q37",
         num: 37,
-        question: "What is Entity SEO, and why does it matter for AI search?",
+        question: "Does GEO guarantee that ChatGPT or Gemini will recommend my company?",
         answer:
-          "Entity SEO makes search engines and AI models recognize your company as one distinct, verified real-world business rather than random text ([WebYes](https://www.webyes.com/blogs/entity-seo/)). Using one consistent brand name, connected Organization schema, and matching profiles across the web prevents AI tools from confusing or ignoring you.",
+          "No company can legitimately guarantee fixed AI recommendations, because AI answers vary by platform, user prompt phrasing, location, live web retrieval, context, and model updates over time. Instead of making inflated promises, Technavia builds the factual clarity, entity consistency, structured data, and public trust signals that give AI systems reliable information to evaluate.",
       },
       {
         id: "q38",
         num: 38,
-        question: "Why does ChatGPT recommend my competitors instead of my business?",
+        question: "How does Technavia test and measure AI search visibility honestly?",
         answer:
-          "AI assistants usually recommend competitors because their websites state who they help and what they offer in clearer plain text, their business details match across third-party directories and LinkedIn, or your website's server or robots.txt is accidentally blocking AI crawlers.",
+          "As part of our Search Growth Partnership, we run recurring visibility checks using a consistent, buyer-relevant prompt set tailored to your services and markets. Tracking that same prompt set over time shows how accurately AI engines describe your business, which competitors appear, and what clarity gaps still exist.",
       },
       {
         id: "q39",
         num: 39,
-        question: "How long should FAQ answers be to win AI Overviews and LLM citations?",
+        question: "How are SEO, AEO, and GEO different from each other?",
         answer:
-          "AEO research shows that 40 to 60 words immediately following a question-phrased heading is the extraction sweet spot for both Google AI Overviews and AI assistants ([RankAbove](https://www.rankabove.ai/reports/seo-geo-aeo-page-anatomy)). Each answer should be self-contained so it makes total sense when quoted out of context.",
+          "SEO focuses on helping your pages rank well and earn clicks in search engine listings; AEO focuses on structuring direct answers to buyer questions; and GEO focuses on how AI-powered search systems synthesize, describe, and reference your brand and expertise. Together, they cover how customers search today.",
       },
       {
         id: "q40",
         num: 40,
-        question: "Does adding an llms.txt file automatically rank my website in ChatGPT?",
+        question: "Do AI search systems only read websites, or other sources too?",
         answer:
-          "No. Large-scale 2026 crawler studies show that Google ignores llms.txt and over 97% of sites with the file receive zero AI bot requests for it ([bot.spot](https://www.bot.spot/articles/llms-txt)). Real AI visibility comes from server-rendered HTML, entity schema, clear answer blocks, and third-party brand mentions.",
+          "AI systems cross-reference multiple signals: your own website pages, structured data, industry profiles, directories, editorial mentions, and consistent company details. That is why GEO involves both on-site clarity and off-site authority alignment.",
       },
       {
         id: "q41",
         num: 41,
-        question: "Which AI crawlers should my website allow in robots.txt?",
+        question: "What role do Schema markup and structured data play in AEO and GEO?",
         answer:
-          "To appear in AI search answers, your robots.txt and CDN firewall should allow search indexing bots including Googlebot, Bingbot, OAI-SearchBot (ChatGPT Search), PerplexityBot, and ClaudeBot—and disable aggressive 403 JavaScript bot challenges that block automated crawlers.",
+          "Structured data (such as Organization, Service, Article, and FAQ schema) provides explicit machine-readable context about your company name, location, services, and question-answer pairs. While schema alone does not force rankings, clean accurate markup removes ambiguity for crawlers and automated systems.",
       },
       {
         id: "q42",
         num: 42,
-        question: "Do I need a Wikipedia page to get recommended by ChatGPT or Gemini?",
+        question: "What is an llms.txt file and does Technavia set one up when helpful?",
         answer:
-          "No. While Wikipedia is heavily cited for encyclopedic topics, AI search engines pull commercial recommendations from your own entity home website, structured schema, LinkedIn, Clutch, Google Business Profile, and industry publications ([Authority Builders](https://authority.builders/blog/entity-seo/)).",
+          "An llms.txt file is a structured plain-text summary hosted at the root of a website that presents a clean overview of your organization, core capabilities, and key public pages in a lightweight markdown format. We publish accurate llms.txt files where helpful while making sure all visible page copy stays clear for human visitors first.",
       },
       {
         id: "q43",
         num: 43,
-        question: "Will optimizing for AI Search hurt my regular Google SEO?",
+        question: "Should my content be rewritten to sound robotic for AI tools?",
         answer:
-          "No—it strengthens it. Google's AI Overviews rely on the same core crawler and helpful-content signals as traditional search ([Google AI Search Guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)). Clearer answers, faster server-rendered pages, and cleaner schema lift both channels together.",
+          "Never. Stuffing awkward keywords or robotic templates hurts human trust and rarely helps search performance. Clear headings, factual explanations, transparent scope statements, and honest terminology help prospective buyers first—and happen to be exactly what search and AI systems parse best.",
       },
       {
         id: "q44",
         num: 44,
-        question: "Do I need to rebuild my entire website to improve LLM visibility?",
+        question: "Is AEO and GEO only relevant for tech companies?",
         answer:
-          "Usually no. In most cases, Technavia Technology can upgrade your existing website in 21 days by adding connected Entity and FAQ schema, rewriting key pages with quotable answer blocks, unblocking AI crawlers, and aligning your off-site brand profiles.",
-      },
-      {
-        id: "q45",
-        num: 45,
-        question: "How do you measure and track AI Search visibility?",
-        answer:
-          "Because AI answers don't have fixed \"rank #3\" positions like classic Google, Technavia Technology benchmarks 10–25 real buyer prompts in your category across ChatGPT, Perplexity, and Gemini before and after our 21-day build—tracking brand mentions, citation links, and AI referral traffic in analytics.",
+          "Not at all. Buyers in clinics, legal and advisory firms, real estate, B2B services, manufacturing, and e-commerce increasingly ask conversational comparison questions in Google AI search and chat assistants before ever shortlisting providers.",
       },
     ],
   },
   {
     id: "b2b-ai-automations",
     clusterNum: "05",
-    title: "Custom B2B AI Automations & Speed-to-Lead",
-    shortLabel: "B2B Automations",
-    rangeLabel: "Q46–Q55",
+    title: "AI & Workflow Automation",
+    shortLabel: "AI & Workflow Automation",
+    rangeLabel: "Q45–Q55",
     relatedServiceHref: "/services/ai-automations",
-    relatedServiceLabel: "Explore B2B AI Automations →",
+    relatedServiceLabel: "Explore AI & Workflow Automation →",
     items: [
+      {
+        id: "q45",
+        num: 45,
+        question: "What does Technavia build under AI & Workflow Automation?",
+        answer:
+          "We design practical lead-handling and operational workflows that remove repetitive manual tasks—such as routing website enquiries cleanly into your CRM, sending structured internal team notifications, preparing prompt follow-up responses, assisting with qualification steps, and keeping scheduling and reporting synchronized.",
+      },
       {
         id: "q46",
         num: 46,
-        question: "Why does responding to B2B leads in under 5 minutes matter so much?",
+        question: "How does AI automation connect with our SEO and website enquiries?",
         answer:
-          "According to the MIT and Harvard Business Review Lead Response Management study ([CaseyResponse](https://caseyresponse.com/blog/lead-response-time-statistics)), teams that respond within 5 minutes are 21× more likely to qualify a lead than those waiting 30 minutes, and 78% of buyers purchase from the first business to respond.",
+          "Search visibility and better websites bring more enquiries into your business; AI & Workflow Automation ensures those enquiries are acknowledged promptly, logged accurately into your CRM, and routed to the right person without sitting unseen in an inbox.",
       },
       {
         id: "q47",
         num: 47,
-        question: "How does Technavia Technology's sub-60-second AI lead automation work?",
+        question: "Is AI & Workflow Automation included in Search Growth or scoped separately?",
         answer:
-          "When a prospect submits your website form or Meta/LinkedIn Lead Ad, our automation captures the inquiry in under a second, researches their company, scores ICP fit, sends a personalized email or WhatsApp reply with your booking link within 60 seconds, and logs everything into your CRM.",
+          "AI & Workflow Automation is scoped separately as a project based on the tools you use, the steps in your sales or operations flow, and your reliability requirements—with optional light ongoing maintenance support available if needed.",
       },
       {
         id: "q48",
         num: 48,
-        question: "What B2B workflows deliver the highest ROI to automate first?",
+        question: "Can automated workflows integrate with HubSpot, Zoho, Pipedrive, Google Workspace, or WhatsApp?",
         answer:
-          "The three fastest-payback B2B automations are: (1) instant inbound lead capture, enrichment, and calendar booking, (2) two-way CRM data entry and multi-touch follow-up sequences, and (3) automated client onboarding (contracts, folders, welcome emails, and Slack channels) plus weekly KPI reporting.",
+          "Yes. Workflows can integrate with common CRM systems, email providers, calendar scheduling tools, spreadsheets, Slack or Microsoft Teams notifications, and supported business messaging platforms via APIs and webhooks depending on each platform's account tier.",
       },
       {
         id: "q49",
         num: 49,
-        question: "Why does Technavia Technology build automations on self-hosted n8n instead of Zapier?",
+        question: "What do you mean by optional ongoing workflow maintenance?",
         answer:
-          "Zapier's per-task pricing becomes expensive quickly as B2B lead volume and multi-step AI calls scale. Self-hosted n8n handles complex AI branching, retries, and API integrations at a fraction of the monthly software cost—and you own 100% of the workflow infrastructure.",
+          "Once an automation project is built and tested, you own the configuration cleanly. Because third-party APIs, CRM fields, and internal processes occasionally evolve, optional maintenance support is available when your team wants periodic updates, monitoring, or new workflow additions.",
       },
       {
         id: "q50",
         num: 50,
-        question: "Which CRMs and B2B tools can Technavia Technology integrate with?",
+        question: "Will automated responses replace our human sales or client team?",
         answer:
-          "Technavia Technology integrates directly with HubSpot, Salesforce, GoHighLevel, Pipedrive, Zoho, Google Workspace, Slack, Microsoft Teams, WhatsApp Business API, Calendly, Cal.com, Stripe, Meta Lead Ads, and virtually any platform offering webhooks or a REST API.",
+          "No. Practical automation handles fast acknowledgement, data hygiene, internal routing, and initial scheduling logistics so your human team can spend more time having thoughtful conversations with qualified prospects.",
       },
       {
         id: "q51",
         num: 51,
-        question: "How long does it take to launch a custom B2B AI automation system?",
+        question: "Can workflows include human approval before sending client-facing messages?",
         answer:
-          "Your first revenue-critical workflow—such as instant lead capture, AI qualification, and CRM sync—typically goes live in 7 to 10 days, with complete multi-workflow sales and onboarding systems tested and handed over within 21 days.",
+          "Yes. Many businesses prefer draft-for-approval or rule-based routing—for example, drafting a personalized summary in Slack or CRM for one-click review on complex deals while keeping routine acknowledgements and internal logging automatic.",
       },
       {
         id: "q52",
         num: 52,
-        question: "Will automated AI lead replies sound robotic to high-ticket B2B buyers?",
+        question: "How do you handle data security and access credentials for automations?",
         answer:
-          "No. Technavia Technology designs brand-matched prompts that reference the prospect's exact form answers, company website, and requested bottleneck—sounding like a sharp, helpful account executive while smoothly handing the conversation to your human sales rep the moment they reply or book.",
+          "Automations run inside environments and accounts your business controls, using scoped API keys and access permissions you govern rather than mingling client records in shared multi-tenant scripts.",
       },
       {
         id: "q53",
         num: 53,
-        question: "How do you keep client data and CRM credentials secure in AI automations?",
+        question: "What happens if an external app API updates or a webhook step fails?",
         answer:
-          "Workflows run on isolated, self-hosted instances you control using encrypted API keys, scoped permissions, and zero-training enterprise API endpoints—meaning your proprietary lead lists and CRM records are never shared across other clients or used to train public AI models.",
+          "Well-built workflows include validation checks, retry logic, fallback logging, and immediate team notifications so an unexpected third-party error is surfaced clearly rather than losing an incoming enquiry silently.",
       },
       {
         id: "q54",
         num: 54,
-        question: "What happens if a third-party API changes or an automation hits an error?",
+        question: "Can small teams benefit from workflow automation, or is it only for large enterprises?",
         answer:
-          "Every Technavia Technology workflow includes automated error-handling branches, automatic retries, and instant Slack or email alerts so silent failures never drop a lead. We also provide full documentation and an optional light support retainer as your tech stack evolves.",
+          "Small and growing teams often feel the benefit immediately because fewer people are juggling lead replies, scheduling, spreadsheet updates, and client follow-up alongside core delivery work.",
       },
       {
         id: "q55",
         num: 55,
-        question: "How quickly do B2B teams typically see ROI from AI automations?",
+        question: "How do we figure out whether we need Search Growth, a Website update, or Automation first?",
         answer:
-          "Most B2B teams reclaim 15 to 30 hours per week in eliminated manual CRM entry and follow-up busywork while capturing warm ad leads that previously went cold overnight—often paying back the fixed build fee within the first 30 to 60 days.",
+          "Use our enquiry page to share your main goal and current situation. If finding qualified buyers online is your biggest bottleneck, we typically recommend starting with Search Growth; if visitors struggle to convert on your current site or enquiries slip through the cracks, we will explain honestly where to focus first.",
       },
     ],
   },

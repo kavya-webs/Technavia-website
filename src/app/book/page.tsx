@@ -5,16 +5,16 @@ import { BookForm } from "./BookForm";
 import { CheckCircle2, ShieldCheck, Clock, Code2 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Book a 20-Min Architecture Consultation",
+  title: "Discuss Your Growth Goals — Consultation & Project Brief",
   description:
-    "Schedule a 20-minute screen share with a senior engineer. We map your web speed, LLM answer-engine visibility, and autonomous lead pipeline with zero pitch.",
+    "Schedule an initial growth conversation with Technavia Technology. Review your Google search visibility, AI answer presence (AEO/GEO), website conversion, and workflow needs.",
   alternates: {
     canonical: "https://technaviatechnology.com/book",
   },
   openGraph: {
-    title: "Book a 20-Min Architecture Consultation | Technavia Technology",
+    title: "Discuss Your Growth Goals | Technavia Technology",
     description:
-      "Schedule a 20-minute screen share with a senior engineer. We map your web speed, LLM answer-engine visibility, and autonomous lead pipeline with zero pitch.",
+      "Review your Google search visibility, AI answer presence (AEO & GEO), website experience, and workflow opportunities with Technavia Technology.",
     url: "https://technaviatechnology.com/book",
     type: "website",
     images: [
@@ -22,15 +22,15 @@ export const metadata: Metadata = {
         url: "https://technaviatechnology.com/images/technavia/Banner-1.png",
         width: 1200,
         height: 630,
-        alt: "Technavia Technology — Book a 20-Minute Architecture Consultation",
+        alt: "Technavia Technology — Discuss Your Growth Goals",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Book a 20-Min Architecture Consultation | Technavia Technology",
+    title: "Discuss Your Growth Goals | Technavia Technology",
     description:
-      "Schedule a 20-minute screen share with a senior engineer. We map your web speed, LLM answer-engine visibility, and autonomous lead pipeline with zero pitch.",
+      "Review your search visibility, AI answer presence, website conversion, and workflow opportunities directly with Technavia Technology.",
     images: ["https://technaviatechnology.com/images/technavia/Banner-1.png"],
   },
 };
@@ -41,7 +41,7 @@ export default function BookPage() {
       <BreadcrumbJsonLd
         items={[
           { name: "Home", item: "/" },
-          { name: "Book Consultation", item: "/book" },
+          { name: "Discuss Your Growth Goals", item: "/book" },
         ]}
       />
 
@@ -57,17 +57,17 @@ export default function BookPage() {
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-[#D4F542] shadow-[0_0_8px_#D4F542]" />
             <span className="text-[11px] font-mono uppercase tracking-[0.16em] text-[#D4F542] font-semibold">
-              20-MIN LIVE AUDIT CALL
+              DISCUSS YOUR GROWTH GOALS
             </span>
           </div>
 
           <div className="flex flex-col gap-2.5">
             <h1 className="text-3xl sm:text-4xl lg:text-[46px] font-tight font-semibold tracking-[-0.04em] text-[#F8F8F5] leading-[1.05]">
-              Twenty minutes. <br />
-              <span className="text-[#D4F542]">No pitch deck.</span>
+              Practical strategy. <br />
+              <span className="text-[#D4F542]">Zero pressure.</span>
             </h1>
             <p className="text-xs sm:text-sm text-white/70 leading-relaxed font-sans max-w-md">
-              Screen share live with our SEO &amp; growth desk. We walk through your Google rankings, ChatGPT visibility, site speed, and lead follow-up with zero fluff or pitch decks.
+              Share your priorities with Technavia Technology. We review how prospects find your business across Google and AI assistants, where your website can turn more visits into enquiries, and what scope fits best.
             </p>
           </div>
 
@@ -76,24 +76,24 @@ export default function BookPage() {
             <div className="flex items-start gap-3 p-3 rounded-xl bg-white/[0.03] border border-white/[0.06]">
               <Code2 className="w-4 h-4 text-[#D4F542] shrink-0 mt-0.5" />
               <div className="flex flex-col">
-                <span className="text-xs font-mono font-medium text-white">Direct Engineer Screen Share</span>
-                <span className="text-[11px] text-white/50">Talk directly to builders, never a commissioned junior sales rep.</span>
+                <span className="text-xs font-mono font-medium text-white">Tailored Monthly Search Growth</span>
+                <span className="text-[11px] text-white/50">SEO, AEO &amp; GEO scope shaped around your competition and goals—not rigid packages.</span>
               </div>
             </div>
 
             <div className="flex items-start gap-3 p-3 rounded-xl bg-white/[0.03] border border-white/[0.06]">
               <Clock className="w-4 h-4 text-[#D4F542] shrink-0 mt-0.5" />
               <div className="flex flex-col">
-                <span className="text-xs font-mono font-medium text-white">Custom 48-Hour Tear-Down</span>
-                <span className="text-[11px] text-white/50">Yours to keep with actionable next steps, even if we never work together.</span>
+                <span className="text-xs font-mono font-medium text-white">Clear Project Scoping</span>
+                <span className="text-[11px] text-white/50">Website Development &amp; AI Automation quoted cleanly by project needs.</span>
               </div>
             </div>
 
             <div className="flex items-start gap-3 p-3 rounded-xl bg-white/[0.03] border border-white/[0.06]">
               <ShieldCheck className="w-4 h-4 text-[#D4F542] shrink-0 mt-0.5" />
               <div className="flex flex-col">
-                <span className="text-xs font-mono font-medium text-white">Zero Obligation · Zero Slide Decks</span>
-                <span className="text-[11px] text-white/50">Live inspection of your real DOM, entity nodes, or n8n workflow blueprints.</span>
+                <span className="text-xs font-mono font-medium text-white">Honest Recommendations</span>
+                <span className="text-[11px] text-white/50">Plain-English next steps focused on long-term search visibility and enquiries.</span>
               </div>
             </div>
           </div>

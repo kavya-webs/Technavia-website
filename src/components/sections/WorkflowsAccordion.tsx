@@ -2,6 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { SectionLabel } from "../ui/SectionLabel";
 import { Button } from "../ui/Button";
@@ -18,6 +19,8 @@ interface CapabilityCard {
   tools: string[];
   metric: string;
   metricLabel: string;
+  img: string;
+  imgAlt: string;
   featured?: boolean;
 }
 
@@ -25,57 +28,63 @@ const CAPABILITIES: CapabilityCard[] = [
   {
     id: "seo",
     num: "01",
-    roleLabel: "FLAGSHIP SERVICE · 3 CLEAR PACKAGES",
-    title: "SEO & AI Search Visibility",
+    roleLabel: "FLAGSHIP MONTHLY PARTNERSHIP",
+    title: "Search Growth Partnership",
     href: "/services/seo",
-    ctaLabel: "Explore Basic, Advanced & Enterprise SEO",
+    ctaLabel: "Explore Search Growth",
     tagline:
-      "Stop hiding on page 3 like a showroom with no signboard. We put you at #1 on Google and inside ChatGPT, Gemini & Perplexity recommendations—in Basic, Advanced & Enterprise tiers.",
+      "Recurring monthly SEO, Answer Engine Optimization (AEO), and Generative Engine Optimization (GEO)—customized to your business, competition, website, and target market.",
     bullets: [
-      "Basic SEO: Small & local businesses",
-      "Advanced SEO: E-commerce & high competition",
-      "Enterprise SEO: Multi-location & established brands",
+      "Technical SEO, intent research & competitor gaps",
+      "Content improvements, linking & ethical backlinks",
+      "AEO clarity, GEO entities & consistent prompt checks",
     ],
-    tools: ["Google SEO", "ChatGPT Search", "Perplexity"],
-    metric: "#1 TARGET",
-    metricLabel: "Google & AI Search",
+    tools: ["SEO", "AEO", "GEO & Schema"],
+    metric: "FLAGSHIP",
+    metricLabel: "Monthly Partnership",
+    img: "/images/office/seo-studio.webp",
+    imgAlt: "Search growth strategist reviewing search visibility and website structure",
     featured: true,
   },
   {
     id: "web-development",
     num: "02",
-    roleLabel: "SUPPORTING GROWTH SERVICE",
-    title: "Web Development",
+    roleLabel: "PROJECT-SCOPED SUPPORT",
+    title: "Website Development & Optimization",
     href: "/services/web-development",
-    ctaLabel: "Explore Web Development",
+    ctaLabel: "Explore Website Development",
     tagline:
-      "Already running ads or SEO? Don't lose half your visitors on a slow site. We build fast, clear websites & e-commerce stores designed to pair cleanly with our SEO packages.",
+      "Separately scoped website builds and improvements engineered for clarity, mobile usability, speed fundamentals, and stronger conversion from organic and campaign traffic.",
     bullets: [
-      "Conversion UI & clear sales messaging",
-      "Opens in under 1 second on mobile",
-      "100% ownership with zero monthly fees",
+      "Clear buyer messaging & conversion flow",
+      "Mobile usability & practical Core Web Vitals speed",
+      "Search-ready markup & full asset ownership",
     ],
-    tools: ["E-Commerce", "Business Sites", "Mobile First"],
-    metric: "< 1.0s",
-    metricLabel: "Mobile Speed",
+    tools: ["Business Sites", "E-Commerce", "Speed & UX"],
+    metric: "SCOPED",
+    metricLabel: "Web Projects",
+    img: "/images/case-studies/insights_4.webp",
+    imgAlt: "Web developer building clean responsive interfaces at dual monitors",
   },
   {
     id: "ai-automations",
     num: "03",
-    roleLabel: "SUPPORTING GROWTH SERVICE",
-    title: "Custom AI Automations",
+    roleLabel: "PROJECT-SCOPED SUPPORT",
+    title: "AI & Workflow Automation",
     href: "/services/ai-automations",
-    ctaLabel: "Explore AI Automations",
+    ctaLabel: "Explore Workflow Automation",
     tagline:
-      "Once your SEO and ads bring in inquiries, make sure none go cold. Our AI workflows respond, qualify, and book B2B leads in under 60 seconds—with zero per-task Zapier fees.",
+      "Practical project-scoped workflows connecting inbound website enquiries, instant notifications, CRM syncing, and follow-up processes—with optional ongoing support.",
     bullets: [
-      "Instant reply & booking under 60s",
-      "Two-way CRM sync & rep briefings",
-      "Hosted on infrastructure you own",
+      "Prompt enquiry notifications & structured routing",
+      "Clean CRM updates & lead status tracking",
+      "Clear error alerts & optional support",
     ],
-    tools: ["CRM Sync", "WhatsApp & Email", "Lead Triage"],
-    metric: "< 60s",
-    metricLabel: "Lead Response Time",
+    tools: ["Lead Routing", "CRM Sync", "Workflow Ops"],
+    metric: "SCOPED",
+    metricLabel: "Ops & CRM Systems",
+    img: "/images/case-studies/insights_3.webp",
+    imgAlt: "Structured enquiry routing and CRM workflow interface",
   },
 ];
 
@@ -86,18 +95,18 @@ export function WorkflowsAccordion() {
         {/* Top Header Row */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
           <div className="lg:col-span-7 flex flex-col gap-4">
-            <SectionLabel>CORE GROWTH LINEUP</SectionLabel>
+            <SectionLabel>CORE CAPABILITIES</SectionLabel>
             <h2 className="text-3xl sm:text-5xl lg:text-[62px] font-tight font-semibold tracking-[-0.04em] text-[#F8F8F5] leading-[1.03]">
-              Rank #1 on Google &amp; ChatGPT first.{" "}
-              <span className="text-[#D4F542]">Convert every click after.</span>
+              Get found in search.{" "}
+              <span className="text-[#D4F542]">Turn more visits into enquiries.</span>
             </h2>
           </div>
           <div className="lg:col-span-5 flex flex-col items-start lg:items-end gap-6">
             <p className="text-base text-white/75 leading-relaxed font-sans max-w-md lg:text-right">
-              Need a faster site to rank or an AI system to follow up on the leads we bring you? We build those too.
+              Start with our flagship monthly Search Growth Partnership (SEO, AEO &amp; GEO), and add project-scoped Website Development or AI Workflow Automation whenever they fit your priorities.
             </p>
             <Button href="/services" variant="ghost" hasArrow={false} hasLamp={true}>
-              Compare All Services →
+              Explore Our Services →
             </Button>
           </div>
         </div>
@@ -131,8 +140,22 @@ export function WorkflowsAccordion() {
                 </div>
               </div>
 
+              {/* Card Visual Preview Strip */}
+              <div className="relative z-10 mt-5 h-36 sm:h-40 w-full rounded-2xl overflow-hidden border border-white/[0.08] bg-zinc-900">
+                <Image
+                  src={cap.img}
+                  alt={cap.imgAlt}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 380px"
+                  loading="lazy"
+                  decoding="async"
+                  className="object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0E1116]/90 via-transparent to-transparent" />
+              </div>
+
               {/* Card Body: Role Label, Title, Copy & Bullets */}
-              <div className="relative z-10 flex-1 flex flex-col gap-4 py-6">
+              <div className="relative z-10 flex-1 flex flex-col gap-3.5 py-5">
                 <span className="text-[10.5px] font-mono uppercase tracking-[0.14em] text-[#D4F542] font-semibold">
                   {cap.roleLabel}
                 </span>

@@ -21,14 +21,14 @@ export function AdHeaderBar({ offerText }: { offerText?: string }) {
       <div className="max-w-7xl mx-auto flex items-center justify-between text-xs font-mono">
         <div className="flex items-center gap-2 text-white/90">
           <Sparkles className="w-3.5 h-3.5 text-[#D4F542]" />
-          <span className="hidden sm:inline text-white/70">DIRECT AUDIT INVITATION:</span>
-          <span className="text-[#F8F8F5] font-semibold">{offerText || "Claim your free 48-hr tear-down blueprint"}</span>
+          <span className="hidden sm:inline text-white/70">GROWTH BRIEF:</span>
+          <span className="text-[#F8F8F5] font-semibold">{offerText || "Explore Search Growth, Website Development & AI Automation"}</span>
         </div>
         <a
           href="#service-book"
           className="px-3 py-1 rounded-full bg-[#D4F542] text-black font-semibold text-[11px] flex items-center gap-1.5 hover:bg-[#D4F542]/90 transition-transform active:scale-95 shadow-[0_0_10px_rgba(212,245,66,0.3)] cursor-pointer"
         >
-          <span>Claim Audit Below</span>
+          <span>Discuss Your Goals</span>
           <ArrowDown className="w-3 h-3" />
         </a>
       </div>

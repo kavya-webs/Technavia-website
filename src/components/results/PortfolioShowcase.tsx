@@ -25,10 +25,10 @@ const PORTFOLIO_ITEMS: PortfolioItem[] = [
     id: "seravolve",
     title: "Seravolve",
     category: "Web Development",
-    industry: "D2C SKINCARE E-COMMERCE",
-    metric: "+64% Quiz-to-Checkout Conversion · < 1.0s LCP",
+    industry: "PRODUCTION BUILD · D2C SKINCARE",
+    metric: "Live Storefront & Interactive Skin Quiz",
     summary:
-      "Fast D2C skincare store featuring an interactive 3-step skin quiz and custom routine builder.",
+      "Fast D2C skincare store featuring an interactive 3-step skin assessment and guided product routine builder.",
     previewImg: "/images/results/seravolve.webp",
     liveUrl: "https://seravolve.com/",
     caseStudyHref: "/results/seravolve",
@@ -37,10 +37,10 @@ const PORTFOLIO_ITEMS: PortfolioItem[] = [
     id: "tg-media",
     title: "TG media",
     category: "B2B Automations",
-    industry: "GROWTH & MARKETING AGENCY",
-    metric: "+310% Pipeline Engagement · 42s Lead Triage",
+    industry: "CONCEPT DEMO · MARKETING AGENCY",
+    metric: "Interactive Showcase & Automated Lead Routing",
     summary:
-      "Interactive agency showcase paired with an automated under-60-second lead qualification and booking flow.",
+      "Interactive agency concept build demonstrating clear service positioning paired with structured enquiry intake and routing.",
     previewImg: "/images/results/tg_media.webp",
     liveUrl: "https://marketing-agency-neon.vercel.app/",
     caseStudyHref: "/results/tg-media",
@@ -49,35 +49,13 @@ const PORTFOLIO_ITEMS: PortfolioItem[] = [
     id: "cosmo-solor",
     title: "COSMO SOLOR",
     category: "SEO & AI Search",
-    industry: "COMMERCIAL SOLAR ENERGY",
-    metric: "+185% Inquiry Surge · < 0.6s LCP",
+    industry: "CONCEPT DEMO · COMMERCIAL SOLAR",
+    metric: "Search-Structured Landing System",
     summary:
-      "Renewable solar platform structured for Google search rankings and AI assistant recommendations.",
+      "Renewable solar concept platform structured for clear Google topic coverage, structured schema, and commercial quote enquiries.",
     previewImg: "/images/results/cosmo_solor.webp",
     liveUrl: "https://concept-cosmoenergy.vercel.app/",
     caseStudyHref: "/results/cosmo-solor",
-  },
-  {
-    id: "upcoming-ecommerce-seo",
-    title: "Multi-Category Storefront + AI Search",
-    category: "SEO & AI Search",
-    industry: "UPCOMING BUILD · D2C RETAIL",
-    metric: "Coming Soon · Private Demo Available",
-    summary:
-      "Full Advanced SEO + high-speed catalog showcase currently in final sprint validation.",
-    previewImg: "/images/brand/seo-visibility-hud.webp",
-    isComingSoon: true,
-  },
-  {
-    id: "upcoming-b2b-portal",
-    title: "Enterprise B2B Multi-Location Hub",
-    category: "Web Development",
-    industry: "UPCOMING BUILD · B2B SERVICES",
-    metric: "Coming Soon · Private Demo Available",
-    summary:
-      "Regional SEO landing system + custom fast web experience ready for private walkthroughs.",
-    previewImg: "/images/brand/web-architecture-hud.webp",
-    isComingSoon: true,
   },
 ];
 
@@ -201,18 +179,18 @@ export function PortfolioShowcase() {
         ))}
       </div>
 
-      {/* Bottom Guided Audit CTA */}
+      {/* Bottom Discussion CTA */}
       <div className="rounded-3xl bg-[#14161A] border border-[#D4F542]/35 p-8 sm:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
         <div className="flex flex-col gap-2 max-w-2xl">
           <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-[#D4F542] font-semibold">
             <Sparkles className="w-4 h-4" aria-hidden="true" />
-            <span>READY TO RANK &amp; CONVERT?</span>
+            <span>SEARCH GROWTH &amp; WEB SYSTEMS</span>
           </div>
           <h3 className="text-2xl sm:text-3xl font-tight font-semibold text-[#F8F8F5]">
-            Want your website built to rank #1 on Google &amp; ChatGPT next?
+            Want your website structured to earn stronger search visibility and enquiries?
           </h3>
           <p className="text-sm text-[#A8B0BC] font-sans">
-            Book a free 5-minute website &amp; AI visibility audit—zero pressure, pure actionable wins.
+            Share your business goals and website URL for a straightforward conversation about where to focus first.
           </p>
         </div>
 
@@ -220,7 +198,7 @@ export function PortfolioShowcase() {
           href="/services/seo#service-book"
           className="min-h-[48px] px-7 py-3.5 rounded-xl bg-[#D4F542] hover:bg-[#e1fa6c] text-[#0B0D10] font-tight font-semibold text-sm inline-flex items-center gap-2 shrink-0 shadow-[0_0_24px_rgba(212,245,66,0.3)] transition-colors"
         >
-          <span>Get My Free 5-Min Audit</span>
+          <span>Discuss Your Growth Goals</span>
           <ArrowRight className="w-4 h-4" aria-hidden="true" />
         </Link>
       </div>

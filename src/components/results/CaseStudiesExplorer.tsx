@@ -24,69 +24,41 @@ const CASE_STUDIES: CaseStudyScaffold[] = [
   {
     id: "cosmo-solor-seo",
     category: "SEO & AI Search",
-    industry: "RENEWABLE ENERGY · COMMERCIAL SOLAR",
-    title: "COSMO SOLOR: Page-One Rankings & Search Visibility Engine",
+    industry: "CONCEPT DEMO · COMMERCIAL SOLAR",
+    title: "COSMO SOLOR: Commercial Solar Search & Enquiry Architecture",
     problem:
-      "Invisible in local and commercial Google searches, losing qualified property managers to larger incumbents.",
+      "Commercial solar buyers often struggle to compare system sizes, commercial incentives, and installation scope across cluttered vendor websites.",
     systemBuilt:
-      "Google SEO architecture, structured service entity graph, fast mobile delivery, and automated commercial quote routing.",
-    resultMetric: "+185% Search Inquiry Surge · < 0.6s LCP",
-    img: "/images/brand/seo-visibility-hud.webp",
+      "Clear commercial service architecture, structured entity schema, responsive mobile layouts, and a guided quote intake pathway.",
+    resultMetric: "Concept Build · Search & Enquiry Focus",
+    img: "/images/results/cosmo_solor.webp",
     href: "/results/cosmo-solor",
   },
   {
     id: "seravolve-web",
     category: "Web Development",
-    industry: "D2C SKINCARE · E-COMMERCE",
-    title: "Seravolve: Sub-Second Quiz Storefront Turning Paid Clicks Into Orders",
+    industry: "LIVE PRODUCTION · D2C SKINCARE",
+    title: "Seravolve: Guided Routine Storefront for Clear Product Discovery",
     problem:
-      "Heavy store pages loaded slowly on phones and caused 78% of mobile shoppers to bounce before checkout.",
+      "Shoppers visiting skincare catalogues with too many similar products often hesitate when they cannot quickly tell which routine fits them.",
     systemBuilt:
-      "Conversion-focused storefront with interactive 3-step skincare quiz and routine builder loading in under 1 second.",
-    resultMetric: "+64% Quiz-to-Checkout Conversion",
-    img: "/images/brand/web-architecture-hud.webp",
+      "Conversion-focused storefront with an interactive 3-step skin assessment, clean mobile navigation, and direct routine recommendations.",
+    resultMetric: "Live Storefront · Interactive Routine UX",
+    img: "/images/results/seravolve.webp",
     href: "/results/seravolve",
   },
   {
     id: "tg-media-ai",
     category: "AI Automations",
-    industry: "B2B MARKETING AGENCY",
-    title: "TG media: Automated 42-Second Inbound Lead Triage",
+    industry: "CONCEPT DEMO · B2B MARKETING AGENCY",
+    title: "TG media: Agency Showcase & Structured Inbound Triage",
     problem:
-      "Warm agency leads waited hours for manual email replies while competitors booked calls first.",
+      "Service agencies lose momentum when inbound enquiries arrive across disconnected forms without structured context or fast routing.",
     systemBuilt:
-      "Automated lead capture, company qualification, instant calendar routing, and conversion showcase.",
-    resultMetric: "+310% Pipeline Engagement · 42s Response",
-    img: "/images/brand/ai-automation-bus.webp",
+      "Conversion-focused agency showcase paired with automated lead capture, CRM tagging, notification routing, and calendar handoff.",
+    resultMetric: "Concept Build · Workflow Routing Demo",
+    img: "/images/results/tg_media.webp",
     href: "/results/tg-media",
-  },
-  {
-    id: "scaffold-seo-local",
-    category: "SEO & AI Search",
-    industry: "LOCAL & REGIONAL B2B SERVICES · UPCOMING SLOT",
-    title: "Basic & Advanced SEO Blueprint — Local Market & ChatGPT Capture",
-    problem:
-      "[Client Industry / Revenue & Ranking Problem Slot — Ready for your next published SEO + AI Search case study.]",
-    systemBuilt:
-      "Google Business Profile dominance, buyer-intent service pages, and ChatGPT/Perplexity recommendation signals.",
-    resultMetric: "Case Study Publishing Soon · View SEO Packages",
-    img: "/images/brand/seo-visibility-hud.webp",
-    href: "/services/seo",
-    isTemplate: true,
-  },
-  {
-    id: "scaffold-enterprise-seo",
-    category: "SEO & AI Search",
-    industry: "MULTI-LOCATION & E-COMMERCE · UPCOMING SLOT",
-    title: "Enterprise SEO Blueprint — Multi-City Search & AI Authority",
-    problem:
-      "[Client Industry / Organic Revenue Gap Slot — Ready for your next Enterprise multi-location search breakdown.]",
-    systemBuilt:
-      "Enterprise technical hierarchy, 50+ buyer prompt monitoring, and verified off-site brand authority alignment.",
-    resultMetric: "Request Private SEO Breakdown",
-    img: "/images/brand/process-sprint-stage.webp",
-    href: "/book?service=seo",
-    isTemplate: true,
   },
 ];
 
@@ -191,18 +163,18 @@ export function CaseStudiesExplorer() {
         ))}
       </div>
 
-      {/* Guided Free Audit CTA */}
+      {/* Guided Discussion CTA */}
       <div className="rounded-3xl bg-[#14161A] border border-[#D4F542]/35 p-8 sm:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
         <div className="flex flex-col gap-2 max-w-2xl">
           <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-[#D4F542] font-semibold">
             <Sparkles className="w-4 h-4" aria-hidden="true" />
-            <span>WANT RESULTS LIKE THESE?</span>
+            <span>READY TO PLAN YOUR NEXT STEP?</span>
           </div>
           <h3 className="text-2xl sm:text-3xl font-tight font-semibold text-[#F8F8F5]">
-            Get a free 5-minute video audit of your Google &amp; ChatGPT visibility.
+            Review your search visibility, website experience, and enquiry flow.
           </h3>
           <p className="text-sm text-[#A8B0BC] font-sans">
-            See which competitors are taking your clicks today—and the exact roadmap to take that spot back.
+            Share your business goals and website URL for a straightforward conversation about where Search Growth, web improvements, or workflow automation fit best.
           </p>
         </div>
 
@@ -210,7 +182,7 @@ export function CaseStudiesExplorer() {
           href="/services/seo#service-book"
           className="min-h-[48px] px-7 py-3.5 rounded-xl bg-[#D4F542] hover:bg-[#e1fa6c] text-[#0B0D10] font-tight font-semibold text-sm inline-flex items-center gap-2 shrink-0 shadow-[0_0_24px_rgba(212,245,66,0.3)] transition-colors"
         >
-          <span>Get My Free 5-Min Audit</span>
+          <span>Discuss Your Growth Goals</span>
           <ArrowRight className="w-4 h-4" aria-hidden="true" />
         </Link>
       </div>

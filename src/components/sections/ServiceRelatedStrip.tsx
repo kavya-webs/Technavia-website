@@ -16,52 +16,52 @@ interface RelatedLinkItem {
 const SERVICE_RELATED_LINKS: Record<ServiceGuideKey, RelatedLinkItem[]> = {
   seo: [
     {
-      tag: "AI SEARCH GUIDE",
-      label: "How to rank your brand in ChatGPT, Perplexity, and Gemini",
+      tag: "AEO & GEO GUIDE",
+      label: "How AEO & GEO help buyers find and trust your brand in AI search",
       href: "/blogs/ranking-in-chatgpt-perplexity",
     },
     {
-      tag: "ENTITY AUTHORITY",
-      label: "Entity Graph Optimization: Structuring Schema for LLM Crawlers",
+      tag: "ENTITY CLARITY",
+      label: "Entity SEO & Structured Data: Making Your Brand Clear to Search & AI",
       href: "/blogs/entity-graph-optimization-geo",
     },
     {
-      tag: "PROOF & ROI",
-      label: "See Real Client Growth & Live Case Studies",
+      tag: "SELECTED WORK",
+      label: "Explore Client Breakdowns & Live Website Examples",
       href: "/case-studies",
     },
   ],
   "web-development": [
     {
-      tag: "SPEED & SALES",
-      label: "Why sub-400ms speed protects your paid ad spend and Google rankings",
+      tag: "SPEED & UX",
+      label: "Why Core Web Vitals and clarity matter for mobile visitor conversion",
       href: "/blogs/core-web-vitals-100-guide",
     },
     {
-      tag: "LIVE WEBSITES",
-      label: "Inspect Live Production Sites in Our Interactive Portfolio",
+      tag: "PORTFOLIO",
+      label: "Inspect Live Production & Interactive Concept Builds",
       href: "/portfolio",
     },
     {
-      tag: "RANK #1 NEXT",
-      label: "Pair Your Fast Website With Basic, Advanced or Enterprise SEO",
+      tag: "SEARCH GROWTH",
+      label: "Explore Our Monthly Search Growth Partnership (SEO, AEO & GEO)",
       href: "/services/seo",
     },
   ],
   "ai-automations": [
     {
-      tag: "PIPELINE GUIDE",
-      label: "Automating B2B lead capture: From 4 hours to 42 seconds",
+      tag: "LEAD HANDLING",
+      label: "Why timely enquiry routing prevents warm leads from slipping away",
       href: "/blogs/automating-b2b-lead-pipeline",
     },
     {
-      tag: "INFRASTRUCTURE",
-      label: "Building Resilient AI Agents with n8n, Supabase Vector & Webhooks",
+      tag: "WORKFLOW SYSTEMS",
+      label: "Designing resilient CRM & intake automations with clear error logging",
       href: "/blogs/autonomous-crm-sync-agents",
     },
     {
-      tag: "OUR PROCESS",
-      label: "See How Our 21-Day Growth Sprint Launches Your System",
+      tag: "HOW WE WORK",
+      label: "See How Search Growth Connects With Web & Workflow Projects",
       href: "/process",
     },
   ],

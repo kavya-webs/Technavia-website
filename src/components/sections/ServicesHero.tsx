@@ -8,11 +8,11 @@ import { Button } from "../ui/Button";
 export function ServicesHero() {
   return (
     <section className="relative w-full min-h-[92vh] flex flex-col justify-between pt-36 pb-16 px-6 md:px-8 lg:px-14 bg-[#0B0D10] text-[#F8F8F5] overflow-hidden border-b border-white/[0.08]">
-      {/* Background Photography: Tech Engineering Lab */}
+      {/* Background Photography: Architectural Twilight Engineering Studio */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
         <img
-          src="/images/brand/seo-visibility-hud.webp"
-          alt="Technavia Technology SEO and AI search visibility architecture"
+          src="/images/office/hero-office.webp"
+          alt="Technavia Technology architectural engineering studio"
           className="w-full h-full object-cover object-[55%_40%] opacity-85 contrast-[1.04] brightness-[1.02]"
         />
         {/* Directional left scrim focused behind text, clear on the right */}
@@ -50,7 +50,7 @@ export function ServicesHero() {
               transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1], delay: 0.12 }}
               className="block"
             >
-              Three core services,
+              Search growth first,
             </motion.span>
           </span>
           <span className="block overflow-hidden py-1">
@@ -60,7 +60,7 @@ export function ServicesHero() {
               transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1], delay: 0.26 }}
               className="block text-[#D4F542]"
             >
-              engineered to scale.
+              websites &amp; AI to convert.
             </motion.span>
           </span>
         </h1>
@@ -72,7 +72,7 @@ export function ServicesHero() {
           transition={{ duration: 0.8, delay: 0.42, ease: [0.16, 1, 0.3, 1] }}
           className="text-base sm:text-xl text-white/75 leading-relaxed font-sans max-w-2xl"
         >
-          Fast web architecture, semantic LLM visibility, and custom AI automations engineered to turn your digital presence into an autonomous growth engine.
+          Technavia leads with a recurring monthly Search Growth Partnership (SEO, AEO &amp; GEO), supported by separately scoped Website Development and AI &amp; Workflow Automation projects.
         </motion.p>
 
         {/* Action Buttons */}
@@ -83,7 +83,7 @@ export function ServicesHero() {
           className="flex flex-wrap items-center gap-4 pt-2"
         >
           <Button href="/book" variant="solid">
-            Book a call
+            Discuss Your Growth Goals
           </Button>
 
           <Link
@@ -91,7 +91,7 @@ export function ServicesHero() {
             className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white/[0.08] hover:bg-white/[0.14] text-white text-sm font-tight font-semibold transition-colors border border-white/[0.1]"
           >
             <span className="w-2 h-2 rounded-full bg-[#D4F542] shadow-[0_0_6px_#D4F542]" />
-            <span>See results</span>
+            <span>View Our Work</span>
           </Link>
         </motion.div>
       </div>
@@ -104,13 +104,13 @@ export function ServicesHero() {
         className="relative z-10 max-w-[1280px] mx-auto w-full pt-12 border-t border-white/[0.08] flex flex-wrap items-center gap-3"
       >
         <span className="px-4 py-2 rounded-full bg-[#D4F542] text-black font-mono text-xs font-semibold uppercase tracking-wider shadow-[0_0_12px_rgba(212,245,66,0.3)]">
-          100/100 CORE WEB VITALS
+          MONTHLY SEARCH GROWTH (SEO · AEO · GEO)
         </span>
         <span className="px-4 py-2 rounded-full bg-white/[0.06] border border-white/[0.1] text-white/80 font-mono text-xs uppercase tracking-wider">
-          AEO & GEO VISIBILITY
+          WEBSITE DEVELOPMENT &amp; OPTIMIZATION
         </span>
         <span className="px-4 py-2 rounded-full bg-white/[0.06] border border-white/[0.1] text-white/80 font-mono text-xs uppercase tracking-wider">
-          3 CORE DISCIPLINES
+          AI &amp; WORKFLOW AUTOMATION
         </span>
       </motion.div>
     </section>

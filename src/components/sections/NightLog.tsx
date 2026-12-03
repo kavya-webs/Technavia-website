@@ -20,58 +20,58 @@ interface LogEntry {
 
 const TERMINAL_LOGS: LogEntry[] = [
   {
-    time: "23:52",
-    event: "Inbound enterprise lead qualified via AI",
-    workflow: "Custom AI Automations",
-    category: "AI LEAD ROUTING",
-    result: "Scored 94/100, enriched with company metrics, CRM updated",
-    href: "/services/ai-automations",
-    linkLabel: "See AI Automations →",
-  },
-  {
-    time: "00:07",
-    event: "Google SEO & page speed health check passed",
-    workflow: "SEO & AI Search Visibility",
-    category: "GOOGLE SEO",
-    result: "Clean mobile speed & indexation live across all key pages",
+    time: "STEP 01",
+    event: "Technical SEO & indexation health audit reviewed",
+    workflow: "Search Growth Partnership",
+    category: "TECHNICAL SEO",
+    result: "Broken canonicals resolved, XML sitemap & internal linking updated",
     href: "/services/seo",
-    linkLabel: "See SEO Packages →",
+    linkLabel: "Explore Search Growth →",
   },
   {
-    time: "00:41",
-    event: "Brand recommended by ChatGPT & Perplexity",
-    workflow: "SEO & AI Search Visibility",
-    category: "AI SEARCH",
-    result: "Buyer prompt match verified with direct brand citation link",
+    time: "STEP 02",
+    event: "Question-led AEO answer blocks published",
+    workflow: "Search Growth Partnership",
+    category: "AEO CLARITY",
+    result: "Buyer FAQs structured clearly to match common pre-purchase searches",
     href: "/services/seo",
-    linkLabel: "See SEO & AI Search →",
+    linkLabel: "Explore Search Growth →",
   },
   {
-    time: "01:15",
-    event: "Storefront speed tuned for mobile ad clicks",
-    workflow: "Web Development",
-    category: "WEB DEVELOPMENT",
-    result: "Sub-second page load reducing mobile bounce on paid traffic",
+    time: "STEP 03",
+    event: "Consistent AI prompt benchmark run logged",
+    workflow: "Search Growth Partnership",
+    category: "GEO MONITORING",
+    result: "Brand descriptions & structured schema reviewed across test queries",
+    href: "/services/seo",
+    linkLabel: "Explore Search Growth →",
+  },
+  {
+    time: "STEP 04",
+    event: "Mobile usability & core page layout refined",
+    workflow: "Website Development",
+    category: "CONVERSION UX",
+    result: "Headline clarity and mobile enquiry flow streamlined for visitors",
     href: "/services/web-development",
-    linkLabel: "See Web Development →",
+    linkLabel: "Explore Web Dev →",
   },
   {
-    time: "01:48",
-    event: "Automated webhook pipeline triggered",
-    workflow: "Custom AI Automations",
-    category: "AI AUTOMATIONS",
-    result: "Contract signed, staging repo initialized, client notified",
+    time: "STEP 05",
+    event: "Inbound enquiry routed & logged cleanly",
+    workflow: "AI & Workflow Automation",
+    category: "LEAD WORKFLOW",
+    result: "Prospect enquiry saved to CRM & team alerted with summary notes",
     href: "/services/ai-automations",
-    linkLabel: "See AI Automations →",
+    linkLabel: "Explore Automation →",
   },
   {
-    time: "02:14",
-    event: "Weekly ranking & AI mention report delivered",
-    workflow: "SEO & AI Search Visibility",
-    category: "LIVE TRACKING",
-    result: "Position #1 secured for 14 buyer keywords, summary sent",
+    time: "STEP 06",
+    event: "Monthly search progress & enquiry report compiled",
+    workflow: "Search Growth Partnership",
+    category: "MONTHLY REVIEW",
+    result: "Search impressions, priority pages & next month's focus reviewed",
     href: "/services/seo",
-    linkLabel: "See SEO Packages →",
+    linkLabel: "Explore Search Growth →",
   },
 ];
 
@@ -79,7 +79,6 @@ export function NightLog() {
   const [activeIdx, setActiveIdx] = useState<number>(TERMINAL_LOGS.length - 1);
   const [isPaused, setIsPaused] = useState<boolean>(false);
   const [typedText, setTypedText] = useState<string>("");
-  const [taskCount, setTaskCount] = useState<number>(1284);
 
   // Typewriter effect state
   const activeEntry = TERMINAL_LOGS[activeIdx];
@@ -108,7 +107,6 @@ export function NightLog() {
 
     const advanceTimer = setInterval(() => {
       setActiveIdx((prev) => (prev + 1) % TERMINAL_LOGS.length);
-      setTaskCount((prev) => prev + 1);
     }, 4500);
 
     return () => clearInterval(advanceTimer);
@@ -131,16 +129,16 @@ export function NightLog() {
 
   return (
     <section className="relative w-full bg-[#0B0D10] text-[#F8F8F5] py-24 md:py-36 px-6 md:px-8 lg:px-14 border-t border-white/[0.08] overflow-hidden">
-      {/* Background Visual: Custom Dark-Obsidian Signal Conduit */}
+      {/* Background Visual: Evening Engineering & Lead Notification Desk */}
       <div className="absolute inset-0 z-0 pointer-events-none">
         <Image
-          src="/images/brand/ai-automation-bus.webp"
-          alt="Dark obsidian telemetry bus with neon-lime light lines"
+          src="/images/case-studies/insights_3.webp"
+          alt="Evening operations desk with live lead dashboard and mobile triage"
           fill
           sizes="100vw"
           loading="lazy"
           decoding="async"
-          className="object-cover object-[50%_50%] opacity-25"
+          className="object-cover object-center opacity-25"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#0B0D10] via-[#0B0D10]/85 to-[#0B0D10]" />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0B0D10] via-transparent to-[#0B0D10]" />
@@ -149,16 +147,16 @@ export function NightLog() {
       <div className="relative z-10 max-w-[1280px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         {/* Left Column Text */}
         <div className="lg:col-span-5 flex flex-col gap-6">
-          <SectionLabel>SAMPLE AUTOMATION TELEMETRY</SectionLabel>
+          <SectionLabel>CONNECTED GROWTH RHYTHM</SectionLabel>
           <h2 className="text-3xl sm:text-5xl font-tight font-semibold tracking-[-0.04em] text-[#F8F8F5] leading-[1.05]">
-            What our growth system does <br />
-            <span className="text-[#D4F542]">for your rankings &amp; leads.</span>
+            How search visibility and conversion <br />
+            <span className="text-[#D4F542]">reinforce each other.</span>
           </h2>
           <p className="text-sm sm:text-base text-white/70 leading-relaxed font-sans">
-            See how Technavia Technology keeps you ranking #1 on Google, recommended on ChatGPT, and replying to every buyer automatically:
+            See an illustrative look at how ongoing Search Growth tasks connect with website improvements and practical lead workflows over time:
           </p>
           <Button href="/services/seo" variant="ghost" hasArrow={false} hasLamp={true}>
-            Explore SEO Packages
+            Explore Our Services
           </Button>
         </div>
 
@@ -169,15 +167,15 @@ export function NightLog() {
             <div className="flex items-center gap-2.5">
               <span className="w-2.5 h-2.5 rounded-full bg-[#D4F542] shadow-[0_0_10px_#D4F542] animate-pulse" />
               <span className="text-xs font-mono uppercase tracking-widest text-white/90">
-                Live Telemetry · 6 Nodes Active
+                Illustrative Workflow Sequence
               </span>
             </div>
             <div className="text-right">
               <div className="text-xs font-mono font-bold text-[#D4F542] tracking-wider uppercase">
-                CRITICAL WORKFLOWS ONLINE
+                SEO · AEO · GEO · OPS
               </div>
               <div className="text-[10px] font-mono uppercase tracking-widest text-white/50 mt-0.5">
-                Latency &lt; 60ms
+                Example Milestones
               </div>
             </div>
           </div>

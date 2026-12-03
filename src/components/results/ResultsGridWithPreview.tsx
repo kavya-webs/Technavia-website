@@ -178,7 +178,7 @@ export function ResultsGridWithPreview() {
 
       {/* Footnote */}
       <div className="p-4 rounded-2xl bg-black/40 border border-white/[0.08] text-xs font-mono text-white/50 text-center sm:text-left leading-relaxed">
-        Client mirrors are self-hosted with permission to preserve client domain privacy while letting you inspect live UI and engineering quality.
+        Interactive previews let you inspect layout, structure, and responsiveness across live production builds and clearly labelled demonstration concepts.
       </div>
 
       {/* Interactive Preview Modal */}

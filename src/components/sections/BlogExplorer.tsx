@@ -101,7 +101,7 @@ export function BlogExplorer({ articles }: BlogExplorerProps) {
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search blueprints by title, concept, or tag (e.g. Next.js, GEO, Schema)..."
+              placeholder="Search guides by title, topic, or tag (e.g. SEO, AEO, GEO, Schema)..."
               className="w-full pl-11 pr-10 py-3 rounded-xl bg-[#0B0D10] border border-white/[0.12] text-sm text-[#F8F8F5] placeholder:text-white/40 focus:outline-none focus:border-[#D4F542] focus:ring-1 focus:ring-[#D4F542] transition-all"
             />
             {searchQuery && (
@@ -175,7 +175,7 @@ export function BlogExplorer({ articles }: BlogExplorerProps) {
 
           {/* Active Result Count */}
           <span className="text-xs font-mono text-white/50">
-            Showing {filteredArticles.length} {filteredArticles.length === 1 ? "blueprint" : "blueprints"}
+            Showing {filteredArticles.length} {filteredArticles.length === 1 ? "guide" : "guides"}
           </span>
         </div>
       </div>
@@ -185,7 +185,7 @@ export function BlogExplorer({ articles }: BlogExplorerProps) {
         <div className="flex flex-col gap-4">
           <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-[#D4F542]">
             <span className="w-2 h-2 rounded-full bg-[#D4F542] animate-pulse" />
-            FEATURED BLUEPRINT
+            FEATURED GUIDE
           </div>
 
           <Link
@@ -236,7 +236,7 @@ export function BlogExplorer({ articles }: BlogExplorerProps) {
 
               <div className="pt-4 border-t border-white/[0.1]">
                 <span className="text-xs font-mono uppercase tracking-wider text-[#D4F542] group-hover:translate-x-2 transition-transform inline-flex items-center gap-2">
-                  Read full blueprint →
+                  Read full guide →
                 </span>
               </div>
             </div>
@@ -244,11 +244,11 @@ export function BlogExplorer({ articles }: BlogExplorerProps) {
             {/* Right Metric Box / Badge */}
             <div className="relative z-10 flex lg:flex-col items-start lg:items-end justify-between border-t lg:border-t-0 lg:border-l border-white/[0.1] pt-6 lg:pt-0 lg:pl-10 shrink-0">
               <div className="flex flex-col lg:items-end">
-                <span className="text-4xl sm:text-5xl font-tight font-semibold text-white">
-                  TOP 1
+                <span className="text-3xl sm:text-4xl font-tight font-semibold text-white">
+                  SEO · AEO · GEO
                 </span>
                 <span className="text-[11px] font-mono text-white/50 uppercase tracking-widest mt-1">
-                  CITATION RANK
+                  PRACTICAL FIELD GUIDE
                 </span>
               </div>
 
@@ -274,7 +274,7 @@ export function BlogExplorer({ articles }: BlogExplorerProps) {
       <div className="flex flex-col gap-6">
         {showFeaturedSpotlight && (
           <h3 className="text-xl font-tight font-semibold text-white/90">
-            All blueprints & engineering field notes
+            All guides &amp; insights
           </h3>
         )}
 
@@ -296,7 +296,7 @@ export function BlogExplorer({ articles }: BlogExplorerProps) {
               </svg>
             </div>
             <h4 className="text-xl font-tight font-semibold text-white">
-              No blueprints found
+              No guides found
             </h4>
             <p className="text-sm text-white/60 max-w-md">
               We couldn't find any articles matching &ldquo;{searchQuery}&rdquo; in category &ldquo;{selectedCategory}&rdquo;.
@@ -375,7 +375,7 @@ export function BlogExplorer({ articles }: BlogExplorerProps) {
                       <div className="flex items-center justify-between text-xs font-mono">
                         <span className="text-white/40">{article.date}</span>
                         <span className="text-[#D4F542] group-hover:translate-x-1 transition-transform inline-flex items-center gap-1 font-semibold">
-                          Read blueprint →
+                          Read guide →
                         </span>
                       </div>
                     </div>

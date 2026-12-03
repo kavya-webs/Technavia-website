@@ -58,18 +58,18 @@ export function ResultsSection() {
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8">
           <div className="max-w-2xl">
-            <SectionLabel>PROVEN ARCHITECTURE</SectionLabel>
+            <SectionLabel>SELECTED WORK</SectionLabel>
             <h2 className="text-3xl sm:text-5xl lg:text-[68px] font-tight font-semibold tracking-[-0.04em] text-[#F8F8F5] leading-[1.02]">
-              Real hosted builds, <br />
-              <span className="text-[#D4F542]">sub-second engineering quality.</span>
+              Live websites &amp; builds, <br />
+              <span className="text-[#D4F542]">structured for clarity and action.</span>
             </h2>
           </div>
           <div className="flex flex-col items-start md:items-end gap-6 max-w-md">
             <p className="text-base text-white/60 leading-relaxed font-sans md:text-right">
-              Inspect our production deployments and self-hosted client mirrors. Every system is engineered for sub-second Core Web Vitals, conversion UX, and automated pipeline scale.
+              Inspect live websites and interactive concept deployments across e-commerce, B2B agency growth, and commercial energy.
             </p>
             <Button href="/results" variant="ghost" hasArrow={false} hasLamp={true}>
-              All results & live mirrors
+              View Our Work
             </Button>
           </div>
         </div>
@@ -567,16 +567,16 @@ export function ResultsSection() {
           <div className="flex flex-col sm:flex-row items-center justify-between gap-6">
             <div className="flex items-center gap-3 text-xs font-mono text-white/60">
               <span className="w-2 h-2 rounded-full bg-[#D4F542] shadow-[0_0_8px_#D4F542] animate-pulse" />
-              <span>Production builds verified for sub-second Core Web Vitals</span>
+              <span>Live production builds and interactive concept showcases</span>
             </div>
 
             <Button href="/results" variant="solid" className="w-full sm:w-auto">
-              All results & live mirrors
+              View All Work &amp; Breakdowns
             </Button>
           </div>
 
           <p className="text-xs font-mono text-[#A8B0BC] text-center sm:text-left leading-relaxed">
-            Client mirrors are self-hosted with permission to preserve client domain privacy while letting you inspect live UI and engineering quality.
+            Live previews include production client work (Seravolve) alongside self-hosted interactive concept and demo builds (TG media, COSMO SOLOR).
           </p>
         </div>
       </div>

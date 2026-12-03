@@ -7,28 +7,28 @@ import { Play, CheckCircle2, Clock, Zap, ArrowRight, Activity } from "lucide-rea
 export function AutomationsHeroMockup() {
   const steps = [
     {
-      time: "00:01s",
-      title: "Ad or Website Lead Received",
-      desc: "Instant capture from website forms, Meta Ads, or LinkedIn Lead Gen",
-      tag: "TRIGGER",
+      time: "STAGE 01",
+      title: "Enquiry Captured & Logged",
+      desc: "Captures website, campaign, or WhatsApp enquiries cleanly into a structured intake queue",
+      tag: "INTAKE",
     },
     {
-      time: "00:30s",
-      title: "Company Researched & Lead Qualified by AI",
-      desc: "Enriches company details & scores prospect against your exact ICP in under 30s",
-      tag: "ENRICHED",
+      time: "STAGE 02",
+      title: "Context Structured & Routed",
+      desc: "Organizes the submitted requirements and routes high-priority requests to the right owner",
+      tag: "ROUTING",
     },
     {
-      time: "00:40s",
-      title: "Personalized Email/WhatsApp + Booking Link Sent",
-      desc: "Prospect receives tailored outreach with calendar link in seconds",
-      tag: "ENGAGED",
+      time: "STAGE 03",
+      title: "Prompt Acknowledgement Sent",
+      desc: "Sends a clear confirmation and next-step link so prospects aren't left waiting",
+      tag: "REPLY",
     },
     {
-      time: "00:45s",
-      title: "CRM Updated & Sales Team Notified in Slack",
-      desc: "HubSpot/Salesforce synced & team gets executive pre-call brief",
-      tag: "RESOLVED",
+      time: "STAGE 04",
+      title: "CRM Updated & Team Alerted",
+      desc: "Logs contact history into your CRM or spreadsheet and notifies your team with a clear summary",
+      tag: "SYNC",
     },
   ];
 
@@ -41,14 +41,14 @@ export function AutomationsHeroMockup() {
       <div className="flex items-center justify-between pb-3 border-b border-white/[0.08]">
         <div className="flex items-center gap-2">
           <Activity className="w-4 h-4 text-[#D4F542] animate-pulse" />
-          <span className="text-[11px] font-mono text-white/50">LIVE AUTONOMOUS EXECUTION BUS</span>
+          <span className="text-[11px] font-mono text-white/50">EXAMPLE WORKFLOW ARCHITECTURE</span>
         </div>
         <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-[#D4F542]/10 text-[#D4F542] border border-[#D4F542]/30 font-semibold uppercase">
-          0.42s TOTAL DURATION
+          CUSTOM SCOPED
         </span>
       </div>
 
-      {/* Live Pipeline Steps */}
+      {/* Pipeline Steps */}
       <div className="flex flex-col gap-2.5">
         {steps.map((st, idx) => (
           <motion.div
@@ -81,13 +81,13 @@ export function AutomationsHeroMockup() {
         ))}
       </div>
 
-      {/* Bottom KPI strip */}
+      {/* Bottom strip */}
       <div className="p-3 rounded-xl bg-[#D4F542]/[0.05] border border-[#D4F542]/30 flex items-center justify-between text-xs font-mono">
         <div className="flex items-center gap-2 text-white">
           <Zap className="w-4 h-4 text-[#D4F542]" />
-          <span>Sub-60s Inbound Guarantee</span>
+          <span>Built Around Your Existing Tools</span>
         </div>
-        <span className="text-[#D4F542] font-semibold">Zero Monthly Zapier Tax</span>
+        <span className="text-[#D4F542] font-semibold">Logging &amp; Error Alerts Included</span>
       </div>
     </div>
   );

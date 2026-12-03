@@ -7,9 +7,9 @@ import { BookSection } from "@/components/sections/BookSection";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Industries & Sectors Engineered to Rank",
+  title: "Industries We Work With — Search Growth & Web Systems",
   description:
-    "Discover our specialized web engineering and LLM search optimization across six core B2B sectors: SaaS, agencies, healthcare clinics, logistics, and D2C.",
+    "See how Technavia Technology helps service businesses, B2B teams, clinics, real estate groups, and e-commerce brands improve search visibility and enquiries.",
   alternates: {
     canonical: "https://technaviatechnology.com/industries",
   },
@@ -49,18 +49,18 @@ export default function IndustriesPage() {
       {/* Subpage Hero with Photographic Background & Split-Line Animation */}
       <SubpageHero
         pageName="Industries"
-        titleLine1="Six sectors,"
-        titleLine2="the same ten jobs."
-        subtitle="Battle-tested architectures engineered for your industry constraints and regulatory requirements."
-        backgroundImage="/images/brand/seo-visibility-hud.webp"
+        titleLine1="Built for businesses"
+        titleLine2="that rely on trust."
+        subtitle="Search visibility strategies, clear websites, and practical follow-up systems tailored to how your buyers actually research and enquire."
+        backgroundImage="/images/industries/agencies.webp"
         wireframeNumber="06"
         statusPills={[
-          { text: "6 SECTORS AUTOMATED", variant: "brass" },
-          { text: "PRE-BUILT BLUEPRINTS", variant: "ghost" },
-          { text: "48,200 TASKS/MO", variant: "outline" },
+          { text: "SERVICE & B2B TEAMS", variant: "brass" },
+          { text: "E-COMMERCE BRANDS", variant: "ghost" },
+          { text: "INDIA & INTERNATIONAL", variant: "outline" },
         ]}
         primaryCta={{ label: "EXPLORE SERVICES", href: "/services" }}
-        secondaryCta={{ label: "BOOK ARCHITECT CALL", href: "/book" }}
+        secondaryCta={{ label: "DISCUSS YOUR GOALS", href: "/book" }}
       />
 
       {/* Enriched Industry Directory Grid with Local Photography & Glassmorphic Plates */}

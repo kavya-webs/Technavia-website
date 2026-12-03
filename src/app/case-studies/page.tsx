@@ -6,9 +6,9 @@ import { BookSection } from "@/components/sections/BookSection";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Case Studies — SEO Rankings, AI Visibility & Conversion ROI",
+  title: "Case Studies — SEO, AEO, GEO & Website Growth Work",
   description:
-    "Explore Technavia Technology case studies across SEO & AI Search Visibility, fast conversion Web Development, and Custom B2B AI Automations.",
+    "Inspect selected project breakdowns from Technavia Technology across Search Growth Partnerships (SEO, AEO & GEO), Website Development, and AI & Workflow Automation.",
   alternates: {
     canonical: "https://technaviatechnology.com/case-studies",
   },
@@ -49,14 +49,14 @@ export default function CaseStudiesPage() {
 
       <SubpageHero
         pageName="CASE STUDIES"
-        parentCrumb={{ label: "Results", href: "/results" }}
-        titleLine1="Real ranking &amp; revenue"
+        parentCrumb={{ label: "Selected Work", href: "/results" }}
+        titleLine1="Practical project"
         titleLine2="breakdowns."
         highlightLine2={true}
-        subtitle="Filter by service to inspect how Technavia Technology turns invisible websites into #1 Google & ChatGPT recommendations, fast storefronts, and 42-second lead pipelines."
-        primaryCta={{ label: "Get Free 5-Min Audit", href: "/services/seo#service-book" }}
-        secondaryCta={{ label: "Explore Live Portfolio", href: "/portfolio" }}
-        backgroundImage="/images/brand/seo-visibility-hud.webp"
+        subtitle="Filter by capability to see how Technavia Technology approaches search visibility, clear website structure, and reliable enquiry handling across live projects and concept builds."
+        primaryCta={{ label: "Discuss Your Growth Goals", href: "/services/seo#service-book" }}
+        secondaryCta={{ label: "Explore Portfolio", href: "/portfolio" }}
+        backgroundImage="/images/office/seo-studio.webp"
         wireframeNumber="05"
         statusPills={[
           { text: "SEO & AI SEARCH", variant: "brass" },

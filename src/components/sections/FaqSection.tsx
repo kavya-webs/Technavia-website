@@ -27,13 +27,15 @@ export function FaqSection({ showHeader = true }: FaqSectionProps = {}) {
         {/* Left Column: Sticky Question Image Card with Laser Line Animation */}
         <div className="lg:col-span-5 sticky top-28 hidden lg:block">
           <div className="relative w-full aspect-[4/5] max-h-[620px] rounded-[32px] overflow-hidden border border-white/[0.12] bg-[#12151B] shadow-[0_24px_50px_rgba(0,0,0,0.8)]">
-            {/* Dark Studio Visual with Deep Vignette */}
+            {/* Dark Architectural Studio Photography with Deep Vignette */}
             <img
-              src="/images/brand/faq-about-obsidian.webp"
-              alt="Technavia Technology dark architectural studio"
-              className="w-full h-full object-cover select-none pointer-events-none opacity-60"
+              src="/images/office/faq-studio.webp"
+              alt="Technavia Technology executive engineering desk and walnut library at dusk"
+              loading="lazy"
+              decoding="async"
+              className="w-full h-full object-cover select-none pointer-events-none opacity-80"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#0B0D10] via-black/40 to-transparent pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#0B0D10] via-[#0B0D10]/35 to-transparent pointer-events-none" />
 
             {/* Glowing Green Laser Scan Line Animation on Question Change */}
             <AnimatePresence mode="wait">
@@ -80,13 +82,13 @@ export function FaqSection({ showHeader = true }: FaqSectionProps = {}) {
           {/* Section Heading — De-duplicated when showHeader is false */}
           {showHeader && (
             <div className="flex flex-col gap-4">
-              <SectionLabel>Questions</SectionLabel>
+              <SectionLabel>Common Questions</SectionLabel>
               <h2 className="text-4xl sm:text-5xl lg:text-6xl font-tight font-semibold tracking-[-0.03em] text-[#F8F8F5] leading-[1.05]">
                 Asked before <br />
-                <span className="text-[#D4F542]">every first workflow.</span>
+                <span className="text-[#D4F542]">starting a partnership.</span>
               </h2>
               <p className="text-base sm:text-lg text-white/70 leading-relaxed font-sans max-w-xl">
-                Straight answers on tools, access, timelines and what happens when something breaks at 2 a.m.
+                Straight answers on Search Growth Partnerships, SEO, AEO, GEO, separate website and automation projects, and realistic expectations.
               </p>
             </div>
           )}
@@ -167,7 +169,7 @@ export function FaqSection({ showHeader = true }: FaqSectionProps = {}) {
                 Still have a question?
               </h3>
               <p className="text-sm text-white/60 font-sans leading-relaxed">
-                Write to us with the tool stack you run. A real person replies inside one working day.
+                Write to us with your website or business priorities. Our team replies directly with clear, practical answers.
               </p>
             </div>
             <a

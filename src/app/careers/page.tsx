@@ -6,9 +6,9 @@ import { BookSection } from "@/components/sections/BookSection";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Careers — Web Engineers & AI Builders",
+  title: "Careers — Search Strategists, Web Builders & Automation Talent",
   description:
-    "Join Technavia Technology's remote engineering studio. We build sub-second web applications, AEO visibility systems, and autonomous lead workflows with zero busywork.",
+    "Explore opportunities with Technavia Technology in Surat, India and remote roles across SEO, AEO/GEO strategy, conversion web development, and practical workflow automation.",
   alternates: {
     canonical: "https://technaviatechnology.com/careers",
   },
@@ -17,9 +17,9 @@ export const metadata: Metadata = {
     follow: true,
   },
   openGraph: {
-    title: "Careers at Technavia Technology — Web Engineers & AI Builders",
+    title: "Careers at Technavia Technology — Search, Web & AI Systems",
     description:
-      "Join Technavia Technology's remote engineering studio. We build sub-second web applications, AEO visibility systems, and autonomous lead workflows with zero busywork.",
+      "Work on practical search growth partnerships, clear conversion websites, and reliable workflow automation for Indian and global businesses.",
     url: "https://technaviatechnology.com/careers",
     type: "website",
     images: [
@@ -27,15 +27,15 @@ export const metadata: Metadata = {
         url: "https://technaviatechnology.com/images/technavia/Banner-1.png",
         width: 1200,
         height: 630,
-        alt: "Technavia Technology — Careers & Engineering Opportunities",
+        alt: "Technavia Technology — Careers & Opportunities",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Careers at Technavia Technology — Web Engineers & AI Builders",
+    title: "Careers at Technavia Technology",
     description:
-      "Join Technavia Technology's remote engineering studio. We build sub-second web applications, AEO visibility systems, and autonomous lead workflows with zero busywork.",
+      "Opportunities across SEO, AEO/GEO, web development, and business workflow automation.",
     images: ["https://technaviatechnology.com/images/technavia/Banner-1.png"],
   },
 };
@@ -53,57 +53,57 @@ interface RoleItem {
 const ROLES: RoleItem[] = [
   {
     num: "01",
-    title: "Senior Automation Engineer",
-    team: "Engineering · Full-time",
-    location: "Remote-First · Worldwide",
-    tags: ["Make", "n8n", "TypeScript", "Python", "Webhook APIs"],
+    title: "SEO, AEO & GEO Strategist",
+    team: "Search Growth · Full-time",
+    location: "Surat, India / Remote",
+    tags: ["Technical SEO", "AEO & GEO", "Search Intent", "Content Strategy", "Analytics"],
     description:
-      "Build resilient multi-step webhook pipelines in Make, n8n, Python and TypeScript connecting enterprise CRMs, billing engines and custom ERPs.",
+      "Lead keyword research, technical audits, on-page structure, entity clarity, ethical outreach planning, and clear monthly search reporting for client partnerships.",
     outcomes:
-      "Take technical ownership of mission-critical client pipelines processing up to 50k events per month with sub-minute execution SLAs.",
+      "Turn complex site issues and buyer questions into practical monthly execution roadmaps.",
   },
   {
     num: "02",
-    title: "Operations Solutions Architect",
-    team: "Solutions · Full-time",
-    location: "Remote-First · Worldwide",
-    tags: ["Systems Architecture", "Client Audits", "Process Mapping", "API Design"],
+    title: "Web Developer (Conversion & Technical SEO)",
+    team: "Web Development · Full-time",
+    location: "Surat, India / Remote",
+    tags: ["Next.js", "TypeScript", "Core Web Vitals", "CMS", "UI/UX"],
     description:
-      "Lead on-site and remote client audits, interview operations directors, and translate messy manual office workflows into clean technical specifications.",
+      "Build responsive, fast-loading websites and storefronts structured cleanly for user conversion, clear copy presentation, and technical search health.",
     outcomes:
-      "Lead discovery audits from first walkthrough to prioritized ROI roadmaps and fixed-price blueprints in five working days.",
+      "Ship accessible, clean web builds that support search teams cleanly.",
   },
   {
     num: "03",
-    title: "Client Automation Success Lead",
-    team: "Client Operations · Full-time",
-    location: "Remote-First · Worldwide",
-    tags: ["Workflow Monitoring", "Slack Connect", "Incident Response", "Account Expansion"],
+    title: "Workflow & Automation Specialist",
+    team: "Growth Systems · Project / Full-time",
+    location: "Surat, India / Remote",
+    tags: ["n8n", "Webhooks", "CRM Integration", "Error Handling", "TypeScript"],
     description:
-      "Manage live workflow monitoring, triage client Slack Connect requests, and proactively discover new automation opportunities for active retainers.",
+      "Connect website forms, notifications, email/WhatsApp handoffs, and CRMs cleanly—documenting integrations and alerts reliably.",
     outcomes:
-      "Serve as the trusted technical advisor for our retainer clients, maintaining >99.8% automated workflow uptime.",
+      "Eliminate manual enquiry copy-pasting for client teams with transparent logging.",
   },
 ];
 
 const PRINCIPLES = [
   {
     num: "01",
-    title: "Silent Infrastructure",
+    title: "Plain-English Ownership",
     description:
-      "The best software is the kind nobody has to open. We build silent background engines that execute while the office is empty.",
+      "Every deliverable is documented and explained without hiding behind obscure jargon.",
   },
   {
     num: "02",
-    title: "Production From Week 1",
+    title: "Measured Execution",
     description:
-      "No 90-day onboarding ramps or endless internal slide decks. Every engineer ships live automation code to production within their first 5 days.",
+      "We prefer consistent technical improvements and honest feedback over flashy one-week hacks.",
   },
   {
     num: "03",
-    title: "High Leverage, Small Headcount",
+    title: "Focused Collaboration",
     description:
-      "We believe a 10-person agency operating on automated infrastructure delivers higher output than a 100-person traditional consultancy.",
+      "Direct communication across search strategists, web builders, and client stakeholders keeps work moving cleanly.",
   },
 ];
 
@@ -123,7 +123,7 @@ export default function CareersPage() {
         titleLine1="Work you can"
         titleLine2="point at."
         subtitle="We build silent infrastructure for growing teams. Small headcount, high leverage, zero busywork."
-        backgroundImage="/images/brand/faq-about-obsidian.webp"
+        backgroundImage="/images/industries/agencies.webp"
         wireframeNumber="03"
         statusPills={[
           { text: "3 OPEN ROLES", variant: "brass" },
@@ -219,7 +219,7 @@ export default function CareersPage() {
                   <span>Apply for role</span>
                   <span className="text-sm font-bold">→</span>
                 </a>
-                <span className="text-[11px] font-mono text-[#A8B0BC]">Reviewed in 48h</span>
+                <span className="text-[11px] font-mono text-[#A8B0BC]">Direct portfolio &amp; work review</span>
               </div>
             </div>
           ))}

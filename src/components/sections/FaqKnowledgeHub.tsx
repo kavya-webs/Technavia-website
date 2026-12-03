@@ -12,11 +12,11 @@ export interface FaqKnowledgeHubProps {
 
 const FILTER_TABS: Array<{ id: "all" | FaqCategoryId; label: string }> = [
   { id: "all", label: "All (55)" },
-  { id: "about-technavia", label: "About Technavia Technology" },
-  { id: "web-design-ecommerce", label: "Web & E-Commerce" },
+  { id: "about-technavia", label: "About Technavia" },
+  { id: "web-design-ecommerce", label: "Websites & Storefronts" },
   { id: "google-seo", label: "Google SEO" },
-  { id: "ai-search-geo", label: "AI Search (GEO)" },
-  { id: "b2b-ai-automations", label: "B2B Automations" },
+  { id: "ai-search-geo", label: "AEO & GEO (AI Search)" },
+  { id: "b2b-ai-automations", label: "AI & Workflow Automation" },
 ];
 
 const MARKDOWN_LINK_REGEX = /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g;
@@ -101,13 +101,13 @@ export function FaqKnowledgeHub({ clusters }: FaqKnowledgeHubProps) {
       <div className="max-w-[1280px] mx-auto flex flex-col gap-12">
         {/* Knowledge Hub Primary H1 & Freshness Line */}
         <div className="flex flex-col gap-4 border-b border-white/[0.08] pb-10">
-          <SectionLabel>AEO / GEO Knowledge Hub</SectionLabel>
+          <SectionLabel>Questions &amp; Answers</SectionLabel>
           <h1 className="text-3xl sm:text-5xl lg:text-[54px] font-tight font-semibold tracking-[-0.03em] text-[#F8F8F5] leading-[1.08] max-w-4xl">
-            Frequently Asked Questions: Web Design, Google SEO, AI Search &amp; B2B Automations
+            Frequently Asked Questions: SEO, AEO, GEO, Websites &amp; AI Automation
           </h1>
           <div className="flex flex-wrap items-center justify-between gap-4 pt-1">
             <p className="font-mono text-xs sm:text-[13px] uppercase tracking-[0.14em] text-[#A8B0BC]">
-              Last updated: November 2026 &middot; {totalQuestions} plain-English answers
+              {totalQuestions} plain-English answers covering Search Growth (SEO, AEO &amp; GEO), Website Development, and AI &amp; Workflow Automation.
             </p>
             <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#D4F542]">
               Showing {visibleCount} of {totalQuestions}
@@ -127,7 +127,7 @@ export function FaqKnowledgeHub({ clusters }: FaqKnowledgeHubProps) {
               type="search"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Filter 55 answers by keyword (e.g. Core Web Vitals, Shopify, ChatGPT, n8n, cost)..."
+              placeholder="Search 55 answers by keyword (e.g. Search Growth, AEO, GEO, website speed, CRM)..."
               aria-label="Filter frequently asked questions by keyword"
               className="w-full bg-[#0B0D10] border border-white/[0.1] focus:border-[#D4F542]/60 rounded-2xl pl-11 pr-11 py-3.5 text-sm sm:text-base text-[#F8F8F5] placeholder:text-[#A8B0BC]/70 outline-none transition-colors"
             />
@@ -280,7 +280,7 @@ export function FaqKnowledgeHub({ clusters }: FaqKnowledgeHubProps) {
                 {/* 1-Line Contextual Service CTA Bar per Cluster */}
                 <div className="mt-2 bg-[#14161A] border border-white/[0.08] rounded-2xl px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                   <span className="text-sm text-[#A8B0BC] font-sans">
-                    Want the full technical breakdown for <strong className="text-[#F8F8F5] font-medium">{cluster.shortLabel}</strong>?
+                    Have questions about <strong className="text-[#F8F8F5] font-medium">{cluster.shortLabel}</strong> for your business?
                   </span>
                   <Link
                     href={cluster.relatedServiceHref}
@@ -299,10 +299,10 @@ export function FaqKnowledgeHub({ clusters }: FaqKnowledgeHubProps) {
         <div className="bg-[#14161A] border border-white/[0.1] rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div className="flex flex-col gap-1.5">
             <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#D4F542]">
-              Still have a specific technical question?
+              Still have a specific question?
             </span>
             <p className="text-lg sm:text-xl font-tight font-medium text-[#F8F8F5]">
-              Book a free 20-minute architecture review or write directly to our engineers.
+              Share your business goals or write directly to our team for a straightforward conversation.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-3 shrink-0">
@@ -310,7 +310,7 @@ export function FaqKnowledgeHub({ clusters }: FaqKnowledgeHubProps) {
               href="/book"
               className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#D4F542] text-[#0B0D10] font-tight font-semibold text-sm hover:bg-[#e1fa6c] transition-colors"
             >
-              <span>Book a Free 20-Min Audit Call</span>
+              <span>Discuss Your Growth Goals</span>
               <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
             </Link>
             <a

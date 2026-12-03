@@ -10,16 +10,16 @@ import { ServiceRelatedStrip } from "@/components/sections/ServiceRelatedStrip";
 import { AdHeaderBar } from "@/components/ui/AdHeaderBar";
 
 export const metadata: Metadata = {
-  title: "SEO & AI Search Visibility — Rank #1 on Google, ChatGPT & Perplexity",
+  title: "Search Growth Partnership — Monthly SEO, AEO & GEO Services",
   description:
-    "Rank #1 on Google and get recommended by ChatGPT & Perplexity. Explore Basic, Advanced, and Enterprise SEO + AI Search Visibility packages from Technavia Technology.",
+    "Technavia Technology's flagship monthly Search Growth Partnership combining SEO, AEO, and GEO tailored to your competition, website, market, and commercial goals.",
   alternates: {
     canonical: "https://technaviatechnology.com/services/seo",
   },
   openGraph: {
-    title: "SEO & AI Search Visibility — Rank #1 on Google, ChatGPT & Perplexity | Technavia Technology",
+    title: "Search Growth Partnership — Monthly SEO, AEO & GEO | Technavia Technology",
     description:
-      "Basic, Advanced, and Enterprise SEO + AI Search Visibility packages built to win Google rankings and ChatGPT recommendations.",
+      "Recurring monthly SEO, Answer Engine Optimization (AEO), and Generative Engine Optimization (GEO) scoped cleanly around your business and competition.",
     url: "https://technaviatechnology.com/services/seo",
     type: "website",
     images: [
@@ -27,89 +27,89 @@ export const metadata: Metadata = {
         url: "https://technaviatechnology.com/images/technavia/Banner-1.png",
         width: 1200,
         height: 630,
-        alt: "Technavia Technology — SEO & AI Search Visibility",
+        alt: "Technavia Technology — Monthly Search Growth Partnership",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "SEO & AI Search Visibility — Google & ChatGPT Rankings | Technavia Technology",
+    title: "Search Growth Partnership — Monthly SEO, AEO & GEO | Technavia Technology",
     description:
-      "Rank #1 on Google and get recommended by ChatGPT & Perplexity with Basic, Advanced & Enterprise packages.",
+      "Monthly SEO, AEO & GEO partnership designed to earn search visibility, build AI answer clarity, and drive qualified enquiries.",
     images: ["https://technaviatechnology.com/images/technavia/Banner-1.png"],
   },
 };
 
 const COMPARISON_ROWS = [
   {
-    before: "Great offer hidden on page 3—a showroom with no signboard on the highway.",
-    after: "Top Google rankings for the exact searches ready-to-buy customers type every day.",
+    before: "Strong capabilities hidden deep in Google search while active buyers choose visible alternatives.",
+    after: "Structured technical & on-page SEO aligning key service or category pages with real commercial intent.",
   },
   {
-    before: "ChatGPT, Gemini & Perplexity recommend your loudest competitor when buyers ask.",
-    after: "AI assistants clearly understand your brand and recommend you as the #1 option.",
+    before: "ChatGPT, Gemini, and Perplexity lack clear facts about your business or cite clearer competitors.",
+    after: "Answer-first AEO content, structured data, and consistent brand profiles helping AI assistants understand your offer accurately.",
   },
   {
-    before: "Paying agency retainers every month with confusing PDFs and zero real inquiries.",
-    after: "Plain-English tracking backed by verified search impressions, leads & real AI prompt checks.",
+    before: "Rigid cookie-cutter retainers and vague reports full of vanity numbers.",
+    after: "Custom monthly strategy shaped around your market, supported by analytics, enquiry review, and consistent AI prompt benchmarking.",
   },
   {
-    before: "Slow pages & broken site structure wasting the money you already spend on ads.",
-    after: "Clean, Google-verified structure that converts free organic searches into booked calls.",
+    before: "Technical crawl errors, weak internal links, or thin pages limiting organic growth.",
+    after: "Clean site hierarchy, helpful content improvements, ethical backlinks, and sustained search equity.",
   },
 ];
 
 const ENGINE_STEPS = [
   {
     num: "01",
-    window: "DAYS 1 – 5 · AUDIT & BLUEPRINT",
-    title: "Find Every Hidden Leak & Easy Ranking Win",
-    desc: "We check why Google overlooks your site today, test 10–25 real buyer questions on ChatGPT and Perplexity, and hand you a clear roadmap in plain English.",
+    window: "FOUNDATION · DISCOVERY & GAPS",
+    title: "Technical, Intent & Competitor Audit",
+    desc: "We inspect your website crawlability, keyword & search intent, competitor gaps, and run a baseline check across a consistent set of AI prompts.",
   },
   {
     num: "02",
-    window: "DAYS 6 – 14 · GOOGLE & AI REBUILD",
-    title: "Fix Your Pages So Google & AI Trust You First",
-    desc: "We sharpen your titles, speed, local signals, and clear question-and-answer blocks so Google and AI assistants pull directly from your pages instead of guessing.",
+    window: "EXECUTION · SEO, AEO & GEO",
+    title: "Improve Structure, Content & Clarity",
+    desc: "We execute technical SEO fixes, sharpen on-page content, strengthen internal linking, structure AEO FAQs, align GEO entity signals, and apply appropriate schema.",
   },
   {
     num: "03",
-    window: "DAYS 15 – 21 · AUTHORITY & LIVE PROOF",
-    title: "Connect Off-Site Signals & Track Real Buyers",
-    desc: "We align your Google Business Profile, directories, and verified proof, then show you live before-and-after ranking improvements with zero platform lock-in.",
+    window: "MONTHLY · AUTHORITY & REVIEW",
+    title: "Build Ethical Authority & Refine",
+    desc: "Each month we pursue relevant ethical backlinks, monitor search performance, conversion analytics, and consistent AI prompt visibility, and refine priorities with you.",
   },
 ];
 
 const SEO_FAQS = [
   {
-    question: "Which SEO package is right for me—Basic, Advanced, or Enterprise?",
+    question: "What is included in Technavia's Search Growth Partnership?",
     answer:
-      "Choose Basic SEO if you run a small or local business and want steady Google & local map inquiries. Choose Advanced SEO if you run an e-commerce store or compete in a crowded market and want both top Google rankings and ChatGPT/Perplexity recommendations. Choose Enterprise SEO if you operate across multiple cities, regions, or large product catalogs.",
+      "It combines traditional SEO, technical SEO, keyword and search-intent research, competitor gap analysis, on-page optimization, content strategy and improvements, internal linking, ethical backlink acquisition, AEO question optimization, GEO entity work, appropriate structured data, consistent AI prompt-set testing, conversion analytics review, and monthly reporting.",
   },
   {
-    question: "How does Technavia Technology price SEO packages?",
+    question: "How is scope and pricing decided without fixed tiers?",
     answer:
-      "We work on transparent, fixed scope pricing tailored to your tier and competition level—never vague hourly billing or hidden markups. Request a free 5-minute audit and you will get an exact quote based on what will actually move the needle for your business.",
+      "Monthly scope depends on your business model, market competition, current website condition, target geographies, and priorities. Rather than forcing every company into a fixed checklist, we evaluate your actual starting point before proposing a realistic monthly engagement.",
   },
   {
-    question: "How fast will I see improvements on Google and ChatGPT?",
+    question: "Can you guarantee top Google rankings or ChatGPT recommendations?",
     answer:
-      "Foundational Google & AI Search fixes go live within 21 days. AI assistants (ChatGPT Search and Perplexity) often update within 2 to 4 weeks once your pages and third-party profiles are clear, while competitive Google keywords build steadily over 30 to 90 days.",
+      "No reputable SEO or GEO partner can truthfully guarantee specific positions or permanent AI recommendations—search rankings depend on competition and evolving algorithms, and AI responses vary by platform, user, location, context, and time. We focus on technical clarity, useful authority, and honest measurement.",
   },
   {
-    question: "What does SEO + AI Search Visibility actually mean in plain English?",
+    question: "What is the difference between SEO, AEO, and GEO?",
     answer:
-      "Classic Google SEO helps buyers find your link when they search keywords. AI Search Visibility makes sure that when buyers ask ChatGPT, Gemini, or Perplexity 'Who is the best company for X?', those AI tools actually name, trust, and link to your business.",
+      "SEO focuses on helping Google crawl and rank your pages for relevant searches. AEO focuses on structuring direct, clear answers to customer questions. GEO focuses on entity consistency, trustworthy citations, and checking how AI assistants describe or reference your business over time.",
   },
   {
-    question: "Do I have to rebuild my current website first to use your SEO packages?",
+    question: "Do I have to rebuild my entire website to start Search Growth?",
     answer:
-      "Usually no. In most cases we optimize your existing website directly. If your current site is severely slow or blocking mobile buyers, we will tell you honestly in your free audit—and we offer Web Development as a supporting service if an upgrade is worthwhile.",
+      "Usually no. In most cases we work directly on improving your existing website. If serious technical, UX, or structural limits hold your site back, we can scope Website Development separately as a dedicated project rather than bundling unwanted rebuilds.",
   },
   {
-    question: "Do I keep 100% ownership of everything built during our SEO sprint?",
+    question: "Do we keep ownership of content and technical improvements made on our site?",
     answer:
-      "Yes. You keep 100% ownership of every content update, schema setup, account, and tracking dashboard—with zero lock-in.",
+      "Yes. All content updates, page structures, schema markup, and improvements published on your domain belong to your business.",
   },
 ];
 
@@ -118,44 +118,44 @@ export default function SeoServicePage() {
     "@context": "https://schema.org",
     "@type": "Service",
     "@id": "https://technaviatechnology.com/services/seo#service",
-    "name": "SEO & AI Search Visibility (Google SEO, AEO & GEO)",
+    "name": "Search Growth Partnership (SEO, AEO & GEO)",
     "description":
-      "Flagship Google SEO and AI Search Visibility (ChatGPT, Gemini, Perplexity) service with Basic, Advanced, and Enterprise packages.",
+      "Flagship recurring monthly Search Growth Partnership combining traditional SEO, technical SEO, AEO, GEO, ethical authority building, and search reporting tailored to each client.",
     "url": "https://technaviatechnology.com/services/seo",
-    "serviceType": "Search Engine Optimization & AI Search Visibility",
+    "serviceType": "Search Engine Optimization, Answer Engine Optimization & Generative Engine Optimization",
     "provider": {
       "@id": "https://technaviatechnology.com/#organization",
     },
     "areaServed": "Worldwide",
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
-      "name": "Technavia Technology SEO Packages",
+      "name": "Search Growth Partnership Capabilities",
       "itemListElement": [
         {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Basic SEO",
+            "name": "Traditional & Technical SEO",
             "description":
-              "For small and local businesses: website SEO health & speed fix, Google Business Profile & local setup, core page optimization, basic AI search readiness, and monthly progress summary.",
+              "Technical SEO health, keyword & search-intent research, competitor gap analysis, on-page optimization, internal linking, and ethical backlink acquisition.",
           },
         },
         {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Advanced SEO",
+            "name": "Answer Engine Optimization (AEO)",
             "description":
-              "For e-commerce and high-competition businesses: e-commerce & buyer-intent SEO, complete AI Search (ChatGPT, Gemini & Perplexity) optimization, competitor gap breakdown, FAQ & conversion content, and live tracking.",
+              "Question-focused service content, plain-English answer blocks, and structured headings aligned with real customer research queries.",
           },
         },
         {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Enterprise SEO",
+            "name": "Generative Engine Optimization (GEO)",
             "description":
-              "For multi-location and established companies: multi-location / national search architecture, full brand Entity Authority & off-site signals, monitoring across 50+ buyer prompts, and custom integrations.",
+              "Brand & entity consistency, appropriate Schema.org structured data, off-site clarity, and periodic AI visibility benchmarking using a consistent prompt set.",
           },
         },
       ],
@@ -165,7 +165,7 @@ export default function SeoServicePage() {
   return (
     <div className="relative min-h-screen bg-[#0B0D10] text-[#F8F8F5] selection:bg-[#D4F542] selection:text-black">
       <Suspense fallback={null}>
-        <AdHeaderBar offerText="Flagship Service: Free 5-Min Google & ChatGPT Audit for Your Business" />
+        <AdHeaderBar offerText="Flagship Offer: Recurring Monthly Search Growth Partnership (SEO, AEO & GEO)" />
       </Suspense>
 
       <script
@@ -177,11 +177,11 @@ export default function SeoServicePage() {
         items={[
           { name: "Home", item: "/" },
           { name: "Services", item: "/services" },
-          { name: "SEO & AI Search Visibility", item: "/services/seo" },
+          { name: "Search Growth Partnership", item: "/services/seo" },
         ]}
       />
 
-      {/* SECTION 1: HERO + TOP 5-MIN AUDIT MICRO-FORM */}
+      {/* SECTION 1: HERO + TOP ENQUIRY MICRO-FORM */}
       <section className="relative pt-24 pb-16 md:pt-32 md:pb-24 px-6 md:px-10 lg:px-16 border-b border-white/[0.08] overflow-hidden">
         <div className="absolute top-1/4 left-1/3 w-[600px] h-[350px] bg-[#D4F542]/[0.04] rounded-full blur-[140px] pointer-events-none" />
 
@@ -191,17 +191,17 @@ export default function SeoServicePage() {
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.05] border border-white/[0.12] w-fit max-w-full">
               <span className="w-2 h-2 rounded-full bg-[#D4F542] shadow-[0_0_8px_#D4F542] shrink-0" />
               <span className="text-[10.5px] sm:text-[11px] font-mono uppercase tracking-[0.12em] text-[#F8F8F5]/90 leading-snug">
-                FOR BUSINESS OWNERS TIRED OF LOSING READY-TO-BUY CUSTOMERS TO LOUDER COMPETITORS
+                FLAGSHIP MONTHLY PARTNERSHIP · SEO, AEO &amp; GEO
               </span>
             </div>
 
             <h1 className="text-3xl sm:text-5xl lg:text-[54px] font-tight font-semibold tracking-[-0.035em] text-[#F8F8F5] leading-[1.06]">
-              Rank #1 on Google and get recommended by{" "}
-              <span className="text-[#D4F542]">ChatGPT &amp; Perplexity</span>—without wasting money on guesswork.
+              Get found in search. Earn trust in{" "}
+              <span className="text-[#D4F542]">AI answers</span>—built on fundamentals that last.
             </h1>
 
             <p className="text-sm sm:text-lg text-[#F2F3EE]/80 leading-relaxed font-sans max-w-2xl">
-              A great business hidden on page 3 is a showroom with no signboard on the highway. We fix your Google SEO and AI search visibility so high-intent buyers find and trust you first.
+              Our monthly Search Growth Partnership helps your business become easier to find on Google and easier to understand and cite inside ChatGPT, Gemini, and Perplexity—scoped honestly around your market, competition, and website.
             </p>
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-1">
@@ -209,61 +209,61 @@ export default function SeoServicePage() {
                 href="#seo-packages"
                 className="h-12 sm:h-14 px-8 rounded-xl bg-[#D4F542] hover:bg-[#e1fa6c] text-[#0B0D10] font-mono font-semibold text-xs tracking-wider uppercase flex items-center justify-center gap-2 transition-transform active:scale-95 shadow-[0_0_24px_rgba(212,245,66,0.35)] cursor-pointer"
               >
-                <span>Compare Basic, Advanced &amp; Enterprise</span>
+                <span>See What Monthly Search Growth Includes</span>
                 <ArrowRight className="w-4 h-4" />
               </a>
               <a
                 href="#how-it-works"
                 className="h-12 sm:h-14 px-6 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.12] text-[#F8F8F5] font-mono text-xs tracking-wider uppercase flex items-center justify-center gap-2 transition-colors cursor-pointer"
               >
-                <span>How Our 21-Day Sprint Works ↓</span>
+                <span>How Our Partnership Works ↓</span>
               </a>
             </div>
 
             <div className="flex flex-wrap items-center gap-y-2 gap-x-4 pt-2 text-[11px] font-mono text-[#A8B0BC]">
               <div className="flex items-center gap-1.5">
                 <Search className="w-3.5 h-3.5 text-[#D4F542]" />
-                <span>GOOGLE #1 RANKING FOCUS</span>
+                <span>GOOGLE SEO &amp; TECHNICAL HEALTH</span>
               </div>
               <span className="text-white/20">·</span>
               <div className="flex items-center gap-1.5">
                 <Sparkles className="w-3.5 h-3.5 text-[#D4F542]" />
-                <span>CHATGPT, GEMINI &amp; PERPLEXITY READY</span>
+                <span>AEO &amp; GEO ANSWER CLARITY</span>
               </div>
               <span className="text-white/20">·</span>
               <div className="flex items-center gap-1.5">
                 <TrendingUp className="w-3.5 h-3.5 text-[#D4F542]" />
-                <span>100% ASSET OWNERSHIP</span>
+                <span>CUSTOM MONTHLY SCOPE</span>
               </div>
             </div>
           </div>
 
-          {/* Right Column on Desktop / Directly Below Hero CTA on Mobile: Free 5-Min Audit Micro-Form */}
+          {/* Right Column: Top Enquiry Micro-Form */}
           <div className="lg:col-span-5 w-full max-w-md mx-auto lg:max-w-none">
             <TopAuditMicroForm
-              headline="Get Your Free 5-Min Google & ChatGPT Audit"
-              subhead="See why competitors show up ahead of you—and the exact fixes we recommend, with zero obligation."
-              serviceName="SEO & AI Search Visibility"
+              headline="Discuss Your Search Growth Priorities"
+              subhead="Share your business details and optional website URL. We'll review your search presence and respond directly."
+              serviceName="Search Growth Partnership (SEO, AEO & GEO)"
               sourcePage="/services/seo"
-              submitLabel="Send My Free Audit →"
+              submitLabel="Discuss Your Growth Goals →"
             />
           </div>
         </div>
       </section>
 
-      {/* SECTION 2: 3-TIER PACKAGES + CONNECTED BOTTOM BOOKING FORM */}
+      {/* SECTION 2: SEARCH GROWTH SCOPE PILLARS + CONNECTED BRIEF FORM */}
       <SeoPackagesAndForm />
 
-      {/* SECTION 3: VISUAL PROOF & PLAIN BEFORE-VS-AFTER */}
+      {/* SECTION 3: VISUAL & PLAIN BEFORE-VS-AFTER */}
       <section className="py-20 md:py-28 px-6 md:px-10 lg:px-16 border-b border-white/[0.08] bg-[#0E1014]">
         <div className="max-w-[1280px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <div className="lg:col-span-5">
             <div className="relative rounded-3xl overflow-hidden border border-white/[0.12] bg-[#14161A] shadow-2xl">
               <Image
-                src="/images/brand/seo-visibility-hud.webp"
-                alt="Dark obsidian visualization of search and AI entity connections"
-                width={1376}
-                height={768}
+                src="/images/office/seo-studio.webp"
+                alt="Search growth strategist reviewing search visibility and entity clarity inside Technavia studio"
+                width={1280}
+                height={714}
                 loading="lazy"
                 className="w-full h-auto object-cover"
               />
@@ -272,10 +272,10 @@ export default function SeoServicePage() {
 
           <div className="lg:col-span-7 flex flex-col gap-6">
             <span className="text-[11px] font-mono uppercase tracking-[0.16em] text-[#D4F542] font-semibold">
-              WHY MOST BUSINESSES STAY INVISIBLE
+              WHY SEARCH VISIBILITY STALLS
             </span>
             <h2 className="text-2xl sm:text-4xl font-tight font-semibold tracking-tight text-[#F8F8F5] leading-tight">
-              Being better than your competitor doesn&apos;t matter if buyers can&apos;t find you first.
+              Great products and services still need search clarity to win online trust.
             </h2>
 
             <div className="grid grid-cols-1 gap-4 pt-2">
@@ -299,7 +299,7 @@ export default function SeoServicePage() {
         </div>
       </section>
 
-      {/* SECTION 4: HOW OUR 21-DAY ENGINE WORKS */}
+      {/* SECTION 4: HOW THE PARTNERSHIP WORKS */}
       <section
         id="how-it-works"
         className="py-20 md:py-28 px-6 md:px-10 lg:px-16 border-b border-white/[0.08] bg-[#0B0D10]"
@@ -307,10 +307,10 @@ export default function SeoServicePage() {
         <div className="max-w-[1280px] mx-auto flex flex-col gap-12">
           <div className="flex flex-col gap-3 max-w-3xl">
             <span className="text-[11px] font-mono uppercase tracking-[0.16em] text-[#D4F542] font-semibold">
-              HOW OUR 21-DAY SEO &amp; AI ENGINE WORKS
+              HOW OUR SEARCH GROWTH PARTNERSHIP WORKS
             </span>
             <h2 className="text-2xl sm:text-4xl font-tight font-semibold text-[#F8F8F5]">
-              Clear milestones. Real tracking. Zero confusing reports.
+              Structured monthly execution. Honest reporting. Built around your business.
             </h2>
           </div>
 
@@ -334,7 +334,7 @@ export default function SeoServicePage() {
             ))}
           </div>
 
-          {/* Guarantee Banner */}
+          {/* Clarity & Realism Banner */}
           <div className="p-6 sm:p-8 rounded-3xl bg-[#14161A] border border-[#D4F542]/40 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
             <div className="flex items-start gap-4 max-w-2xl">
               <div className="w-12 h-12 rounded-2xl bg-[#D4F542]/10 border border-[#D4F542]/40 flex items-center justify-center text-[#D4F542] shrink-0">
@@ -342,10 +342,10 @@ export default function SeoServicePage() {
               </div>
               <div className="flex flex-col gap-1.5">
                 <span className="font-mono text-xs uppercase tracking-widest text-[#D4F542] font-semibold">
-                  THE TRANSPARENCY &amp; OWNERSHIP GUARANTEE
+                  REALISTIC EXPECTATIONS &amp; CLEAR OWNERSHIP
                 </span>
                 <p className="text-sm sm:text-base text-[#F8F8F5]/90 leading-relaxed">
-                  You get verified before-and-after search &amp; AI visibility proof—plus 100% ownership of every improvement we make. If anything misses agreed speed or indexing standards, we keep fixing it free until it passes.
+                  No reputable agency controls Google algorithms or AI model outputs—answers vary by platform, user, location, context, and time. We focus on technical clarity, ethical authority, consistent prompt-set testing, and transparent reporting across every change we deliver.
                 </p>
               </div>
             </div>
@@ -353,13 +353,13 @@ export default function SeoServicePage() {
               href="/case-studies"
               className="px-6 py-3 rounded-xl bg-white/[0.07] hover:bg-[#D4F542] text-[#F8F8F5] hover:text-[#0B0D10] border border-white/[0.14] font-mono text-xs font-semibold uppercase tracking-wider transition-colors whitespace-nowrap"
             >
-              See Case Studies →
+              View Our Work →
             </Link>
           </div>
         </div>
       </section>
 
-      {/* SECTION 5: 6 PLAIN-ENGLISH FAQS */}
+      {/* SECTION 5: PLAIN-ENGLISH FAQS */}
       <section className="py-20 md:py-24 px-6 md:px-10 lg:px-16 border-b border-white/[0.08] bg-[#0E1014]">
         <div className="max-w-[960px] mx-auto flex flex-col gap-10">
           <div className="flex flex-col gap-2 text-center">
@@ -367,7 +367,7 @@ export default function SeoServicePage() {
               STRAIGHT ANSWERS
             </span>
             <h2 className="text-2xl sm:text-4xl font-tight font-semibold text-[#F8F8F5]">
-              Questions business owners ask before starting SEO
+              Questions business owners ask before starting SEO, AEO &amp; GEO
             </h2>
           </div>
 

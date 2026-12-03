@@ -19,32 +19,32 @@ const LEFT_TOOLS: ToolCardData[] = [
   {
     id: "architecture",
     num: "01",
-    category: "ARCHITECTURE",
-    name: "Next.js & React",
+    category: "WEBSITES",
+    name: "Modern Web Frameworks",
     description:
-      "Server-rendered, statically generated edge performance with sub-second LCP and zero client-side bloat.",
-    connectsTo: "TypeScript, Vercel, TailwindCSS",
-    meta: "WEB FRAMEWORK • PRODUCTION GRADE",
+      "Clean, responsive frontends built for usability, fast rendering, and straightforward team editing.",
+    connectsTo: "Next.js, TypeScript, CMS Platforms",
+    meta: "WEB DEVELOPMENT • PROJECT SCOPED",
   },
   {
     id: "search",
     num: "03",
-    category: "SEARCH",
+    category: "SEARCH SEO",
     name: "Technical SEO & Schema",
     description:
-      "Rich entity graphs, JSON-LD microdata, and Core Web Vitals optimization to win top organic positions.",
-    connectsTo: "Google Search Console, Schema.org, Ahrefs",
-    meta: "ORGANIC INDEXING • CONTINUOUS",
+      "Crawlable site structures, search-intent architecture, and JSON-LD structured data applied where helpful.",
+    connectsTo: "Search Console, Analytics, Schema.org",
+    meta: "SEARCH VISIBILITY • MONTHLY PARTNERSHIP",
   },
   {
     id: "reasoning",
     num: "05",
-    category: "REASONING",
-    name: "OpenAI & Claude",
+    category: "AI TESTING",
+    name: "Consistent AI Prompt Benchmarking",
     description:
-      "Generative AI reasoning engines analyzing user queries, enriching content, and qualifying inbound leads.",
-    connectsTo: "GPT-4o, Claude 3.5 Sonnet, Gemini Pro",
-    meta: "INTELLIGENCE LAYER • ACTIVE",
+      "Periodic prompt-set checks across leading AI assistants to observe brand mentions and citations honestly over time.",
+    connectsTo: "ChatGPT, Gemini, Perplexity",
+    meta: "GEO MONITORING • BENCHMARKING",
   },
 ];
 
@@ -52,32 +52,32 @@ const RIGHT_TOOLS: ToolCardData[] = [
   {
     id: "visibility",
     num: "02",
-    category: "VISIBILITY",
-    name: "Perplexity & AEO",
+    category: "AEO CLARITY",
+    name: "Answer & Entity Structure",
     description:
-      "Entity mapping and answer engine citations so AI assistants cite and recommend your brand first.",
-    connectsTo: "Perplexity API, SearchGPT, Bing IndexNow",
+      "Question-led content blocks and aligned business profiles making your expertise easy to summarize accurately.",
+    connectsTo: "FAQ Hubs, Entity Profiles, Citations",
     meta: "ANSWER ENGINE OPTIMIZATION",
   },
   {
     id: "automation",
     num: "04",
     category: "AUTOMATION",
-    name: "n8n & Workflow Bus",
+    name: "Workflow & CRM Connectors",
     description:
-      "Mission-critical webhook pipelines routing leads, scheduling demos, and syncing systems on autopilot.",
-    connectsTo: "n8n, Make, Zapier, Webhooks",
-    meta: "PIPELINE ORCHESTRATION • 24/7",
+      "Practical enquiry routing, CRM syncing, and automated notifications wired around tools your business already uses.",
+    connectsTo: "n8n, Webhooks, CRMs & Mailboxes",
+    meta: "LEAD WORKFLOWS • PROJECT SCOPED",
   },
   {
     id: "knowledge",
     num: "06",
-    category: "KNOWLEDGE",
-    name: "Vector & Semantic DB",
+    category: "MEASUREMENT",
+    name: "Analytics & Conversion Tracking",
     description:
-      "High-dimensional vector embeddings powering custom domain knowledge retrieval and RAG architectures.",
-    connectsTo: "Pinecone, Supabase, pgvector",
-    meta: "SEMANTIC MEMORY • REAL-TIME",
+      "Practical tracking of search impressions, core web vitals, and real visitor enquiries without vanity noise.",
+    connectsTo: "GA4, Search Console, Event Logs",
+    meta: "REPORTING • TRANSPARENT REVIEW",
   },
 ];
 
@@ -194,37 +194,38 @@ export function ToolsStack() {
 
   return (
     <section className="relative w-full bg-[#0B0D10] text-[#F8F8F5] py-24 md:py-36 px-6 md:px-14 border-t border-white/[0.08] overflow-hidden">
-      {/* Background Photography: team in glass meeting room with lighter tint */}
+      {/* Background Visual: Lightweight Animated Server Room Corridor GIF */}
       <div className="absolute inset-0 z-0 pointer-events-none">
         <Image
-          src="/images/brand/hero-seo-ai.webp"
-          alt="Dark obsidian architectural environment"
+          src="/images/office/server-room-under-the-hood.gif"
+          alt="Enterprise dark server corridor with live telemetry rack status indicators"
           fill
+          unoptimized
           sizes="100vw"
           loading="lazy"
           decoding="async"
-          className="object-cover object-[50%_50%] opacity-55"
+          className="object-cover object-center opacity-70"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-[#0B0D10]/80 via-transparent to-[#0B0D10]/85" />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#0B0D10]/75 via-transparent to-[#0B0D10]/75" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#0B0D10]/90 via-[#0B0D10]/35 to-[#0B0D10]/90" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#0B0D10]/85 via-transparent to-[#0B0D10]/85" />
       </div>
 
       <div className="relative z-10 max-w-[1340px] mx-auto flex flex-col gap-16">
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8">
           <div className="max-w-2xl">
-            <SectionLabel>UNDER THE HOOD</SectionLabel>
+            <SectionLabel>CAPABILITIES &amp; TOOLING</SectionLabel>
             <h2 className="text-3xl sm:text-5xl lg:text-[68px] font-tight font-semibold tracking-[-0.04em] text-[#F8F8F5] leading-[1.02]">
-              Production architecture, <br />
-              <span className="text-[#D4F542]">not fragile agency templates.</span>
+              Practical search &amp; web stack, <br />
+              <span className="text-[#D4F542]">matched to your goals.</span>
             </h2>
           </div>
           <div className="flex flex-col items-start md:items-end gap-5 max-w-md">
             <p className="text-base text-white/60 leading-relaxed font-sans md:text-right">
-              We engineer modern Jamstack code connected to leading AI reasoning models and automation buses — built for speed, rankings, and conversions.
+              We use search analytics, structured data, clean web architecture, and workflow tools selectively based on what your business already runs and where growth is constrained.
             </p>
-            <Button href="/book?type=audit" variant="ghost" hasArrow={false} hasLamp={true} className="!h-[42px] !text-xs">
-              Request a Stack Audit
+            <Button href="/book" variant="ghost" hasArrow={false} hasLamp={true} className="!h-[42px] !text-xs">
+              Discuss Your Growth Goals
             </Button>
           </div>
         </div>
@@ -292,7 +293,7 @@ export function ToolsStack() {
           {/* Grid Layout: Left 3 Cards | Center Rectangle Hub | Right 3 Cards */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-12 items-center">
             {/* Center Hub on Mobile & Tablet: Shown prominently at top; On Desktop: centered in col-span-4 */}
-            <div className="md:col-span-2 lg:col-span-4 flex items-center justify-center py-4 lg:py-6 order-first lg:order-none">
+            <div className="md:col-span-2 lg:col-span-4 flex items-center justify-center py-4 lg:py-6 order-first lg:order-2">
               <div
                 ref={hubRef}
                 className="relative z-10 w-full max-w-[340px] h-[155px] sm:h-[165px] rounded-2xl bg-[#0B0D10]/95 border border-[#D4F542] shadow-[0_0_28px_rgba(212,245,66,0.25)] flex flex-col items-center justify-center p-6 text-center backdrop-blur-2xl"
@@ -313,8 +314,8 @@ export function ToolsStack() {
               </div>
             </div>
 
-            {/* Left Column (01 CRM, 03 Inbox, 05 Docs) */}
-            <div className="md:col-span-1 lg:col-span-4 flex flex-col gap-6">
+            {/* Left Column (01 Architecture, 03 Search, 05 Reasoning) */}
+            <div className="md:col-span-1 lg:col-span-4 lg:order-1 flex flex-col gap-6">
               {LEFT_TOOLS.map((tool) => (
                 <div
                   key={tool.id}
@@ -352,8 +353,8 @@ export function ToolsStack() {
               ))}
             </div>
 
-            {/* Right Column (02 Invoicing, 04 Helpdesk, 06 Reporting) */}
-            <div className="md:col-span-1 lg:col-span-4 flex flex-col gap-6">
+            {/* Right Column (02 Visibility, 04 Automation, 06 Knowledge) */}
+            <div className="md:col-span-1 lg:col-span-4 lg:order-3 flex flex-col gap-6">
               {RIGHT_TOOLS.map((tool) => (
                 <div
                   key={tool.id}

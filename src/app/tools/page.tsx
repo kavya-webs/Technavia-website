@@ -9,16 +9,16 @@ import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { TOOLS } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Engineering Stack & Infrastructure Tools",
+  title: "Technology & Measurement Stack — Search, Web & Automation Tools",
   description:
-    "Explore our production technology stack: Next.js 16 Server Components, React 19, Tailwind CSS, Schema.org entity graphs, n8n automation, and edge cloud networks.",
+    "The web frameworks, search consoles, structured data workflows, and automation tooling Technavia selects based on each client engagement.",
   alternates: {
     canonical: "https://technaviatechnology.com/tools",
   },
   openGraph: {
-    title: "Engineering Stack & Infrastructure Tools | Technavia Technology",
+    title: "Technology & Measurement Stack | Technavia Technology",
     description:
-      "Explore our production technology stack: Next.js 16 Server Components, React 19, Tailwind CSS, Schema.org entity graphs, n8n automation, and edge cloud networks.",
+      "The web platforms, analytics, structured data, and automation tools Technavia uses selectively based on each client's business needs.",
     url: "https://technaviatechnology.com/tools",
     type: "website",
     images: [
@@ -26,15 +26,15 @@ export const metadata: Metadata = {
         url: "https://technaviatechnology.com/images/technavia/Banner-1.png",
         width: 1200,
         height: 630,
-        alt: "Technavia Technology — Technology Stack & Tools",
+        alt: "Technavia Technology — Technology & Measurement Stack",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Engineering Stack & Infrastructure Tools | Technavia Technology",
+    title: "Technology & Measurement Stack | Technavia Technology",
     description:
-      "Explore our production technology stack: Next.js 16 Server Components, React 19, Tailwind CSS, Schema.org entity graphs, n8n automation, and edge cloud networks.",
+      "Web engineering, search analytics, structured data, and workflow tools matched to each client project.",
     images: ["https://technaviatechnology.com/images/technavia/Banner-1.png"],
   },
 };
@@ -51,27 +51,27 @@ export default function ToolsPage() {
       {/* Hero */}
       <SubpageHero
         pageName="TOOLS"
-        titleLine1="Your stack,"
-        titleLine2="wired."
+        titleLine1="Selected tools,"
+        titleLine2="matched to scope."
         highlightLine2={true}
-        subtitle="We engineer fast Next.js frontends connected to semantic search schemas, LLM reasoning engines, and autonomous workflow buses."
-        primaryCta={{ label: "Book a stack audit", href: "/book" }}
-        secondaryCta={{ label: "How we connect them", href: "/process" }}
-        backgroundImage="/images/brand/ai-automation-bus.webp"
+        subtitle="We choose reliable web frameworks, search telemetry consoles, structured data formats, and workflow systems selectively—matched to what your business actually uses."
+        primaryCta={{ label: "Discuss Your Growth Goals", href: "/book" }}
+        secondaryCta={{ label: "How We Work", href: "/process" }}
+        backgroundImage="/images/office/server-room-poster.webp"
         wireframeNumber="60"
         statusPills={[
-          { text: "PRODUCTION STACK", variant: "brass" },
-          { text: "EDGE & API NATIVE", variant: "ghost" },
-          { text: "SUB-SECOND SPEEDS", variant: "outline" },
+          { text: "SEARCH & TELEMETRY", variant: "brass" },
+          { text: "CLEAN WEB ARCHITECTURE", variant: "ghost" },
+          { text: "PRACTICAL WORKFLOWS", variant: "outline" },
         ]}
       />
 
       {/* Detailed Tool Matrix */}
       <section className="py-24 px-6 md:px-14 max-w-[1280px] mx-auto w-full flex flex-col gap-12">
         <div className="flex flex-col gap-3">
-          <SectionLabel>Every tool we connect</SectionLabel>
+          <SectionLabel>Core areas</SectionLabel>
           <h2 className="text-3xl sm:text-4xl font-tight font-semibold text-white">
-            Six categories. One night shift.
+            Platforms and tooling used selectively by scope.
           </h2>
         </div>
 
@@ -117,8 +117,8 @@ export default function ToolsPage() {
                   ))}
                 </div>
                 <div className="flex items-center justify-between text-[11px] font-mono text-white/40 pt-3 mt-1 border-t border-white/[0.04]">
-                  <span>Used in {tool.workflowCount} workflows</span>
-                  <span>Since {tool.since}</span>
+                  <span>Used selectively by scope</span>
+                  <span>Search · Web · Ops</span>
                 </div>
               </div>
             </div>

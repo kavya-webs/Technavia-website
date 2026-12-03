@@ -1,41 +1,42 @@
 # Technavia Technology
 
-> Technavia Technology (technaviatechnology.com) is a Surat, Gujarat, India-based SEO & AI Search Visibility company serving global clients, with Web Development and Custom AI Automations as supporting growth services — unaffiliated with Technavia Pvt Ltd or Technavio market research.
+> Technavia Technology (technaviatechnology.com) is a Surat, Gujarat, India-based digital growth and technology partner serving businesses across India and international markets — unaffiliated with Technavia Pvt Ltd or Technavio market research.
 
-We put businesses at the top of Google Search and inside ChatGPT, Gemini, and Perplexity recommendations through three transparent SEO tiers (Basic SEO, Advanced SEO, Enterprise SEO), supported by sub-second conversion websites and sub-60s B2B lead automations. Contact: inquiry@technaviatechnology.com.
+We help businesses improve online search visibility, AI answer clarity, website conversion, and lead-handling workflows across four connected capabilities: Search Engine Optimization (SEO), Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), and Website Development & AI Automation. Contact: inquiry@technaviatechnology.com.
 
-## Core Services
+## Core Commercial Structure
 
-- [SEO & AI Search Visibility (Basic, Advanced & Enterprise)](https://technaviatechnology.com/services/seo): Flagship Google SEO and ChatGPT/Perplexity/Gemini visibility across Basic SEO (small/local businesses), Advanced SEO (e-commerce & high competition), and Enterprise SEO (multi-location & established companies).
-- [Web Development (Supporting Service)](https://technaviatechnology.com/services/web-development): Fast, mobile-first conversion websites and e-commerce storefronts built ready to rank and convert paid ad clicks in 21 days.
-- [Custom AI Automations (Supporting Service)](https://technaviatechnology.com/services/ai-automations): Event-driven workflows that qualify and route inbound B2B leads and sync CRMs in under 60 seconds with zero Zapier per-task fees.
+- [Search Growth Partnership — SEO, AEO & GEO](https://technaviatechnology.com/services/seo): Flagship recurring monthly partnership tailored to each client's business, competition, website state, and target market. Combines traditional & technical SEO, keyword intent research, competitor gap analysis, content strategy, internal linking, ethical authority & backlinks, AEO answer optimization, GEO entity clarity, structured data, and consistent AI prompt benchmarking over time.
+- [Website Development & Optimization](https://technaviatechnology.com/services/web-development): Separately scoped project service focused on responsive, fast-loading business websites and online stores structured cleanly for buyer trust, search crawlability, and visitor enquiries.
+- [AI & Workflow Automation](https://technaviatechnology.com/services/ai-automations): Project-scoped service automating inbound enquiry notifications, lead routing, CRM syncing, and repetitive workflows around the client's existing tools—with optional ongoing maintenance support.
 
-## Proof Builds & Case Studies
+## Selected Work & Interactive Showcases
 
-- [Verified Client Results](https://technaviatechnology.com/results): Overview of verified growth outcomes across SEO, web conversion, and automations.
-- [Case Studies](https://technaviatechnology.com/case-studies): Deep-dive ranking and revenue breakdowns by service area.
-- [Live Portfolio](https://technaviatechnology.com/portfolio): Interactive websites and client mirrors including Seravolve, TG media, and COSMO SOLOR.
-- [Seravolve](https://technaviatechnology.com/results/seravolve): D2C skincare conversion build (+64% quiz-to-checkout conversion).
-- [TG media](https://technaviatechnology.com/results/tg-media): B2B growth platform with 42-second automated lead triage (+310% pipeline engagement).
-- [COSMO SOLOR](https://technaviatechnology.com/results/cosmo-solor): Commercial solar platform (+185% search inquiry surge, sub-0.6s LCP).
+- [Selected Work Overview](https://technaviatechnology.com/results): Overview of live websites and project breakdowns built by Technavia Technology.
+- [Case Studies](https://technaviatechnology.com/case-studies): Project breakdowns detailing business challenges, structural solutions, and technical focus areas across SEO, Web Development, and Workflow Automation.
+- [Portfolio](https://technaviatechnology.com/portfolio): Inspectable live websites and concept builds including Seravolve, TG media, and COSMO SOLOR.
+- [Seravolve](https://technaviatechnology.com/results/seravolve): Production D2C skincare Shopify storefront with an interactive 3-step skincare routine quiz and collection-focused SEO structure.
+- [TG media](https://technaviatechnology.com/results/tg-media): Self-hosted interactive agency showcase demo illustrating clear service positioning and streamlined B2B intake.
+- [COSMO SOLOR](https://technaviatechnology.com/results/cosmo-solor): Self-hosted commercial solar platform demo demonstrating structured service clarity and enquiry capture.
 
-## Technical Blueprints
+## Insights & Guides
 
-- [How to Rank in ChatGPT, Perplexity, and Gemini](https://technaviatechnology.com/blogs/ranking-in-chatgpt-perplexity): Structuring entity signals and answer blocks for AI recommendations.
-- [Why Sub-400ms LCP Is the Highest-ROI Technical SEO Lever](https://technaviatechnology.com/blogs/core-web-vitals-100-guide): Fast-loading site foundations for Google ranking velocity and ad ROAS.
-- [Automating B2B Lead Pipelines](https://technaviatechnology.com/blogs/automating-b2b-lead-pipeline): Capturing and booking inbound leads in under 60 seconds.
-- [Entity Graph Optimization for LLM Crawlers](https://technaviatechnology.com/blogs/entity-graph-optimization-geo): Schema.org graphs for consistent AI brand retrieval.
-- [Next.js 15 Server Components for SEO](https://technaviatechnology.com/blogs/nextjs-15-server-components-seo): Server-rendered HTML for faster search engine indexing.
-- [Autonomous CRM Sync Agents](https://technaviatechnology.com/blogs/autonomous-crm-sync-agents): Resilient B2B CRM and webhook workflows.
+- [How AEO & GEO Help Businesses Earn Visibility in AI Answers](https://technaviatechnology.com/blogs/ranking-in-chatgpt-perplexity): Explaining entity clarity, helpful answer structure, and realistic AI search expectations.
+- [Why Website Speed & Core Web Vitals Still Matter for Conversion & SEO](https://technaviatechnology.com/blogs/core-web-vitals-100-guide): Understanding lab metrics vs real-world user experience and why mobile clarity drives enquiries.
+- [Practical Lead Handling & Workflow Automation for Growing Teams](https://technaviatechnology.com/blogs/automating-b2b-lead-pipeline): Connecting enquiry intake, notifications, and CRM tracking responsibly.
+- [Entity SEO & Schema Markup in Plain English](https://technaviatechnology.com/blogs/entity-graph-optimization-geo): Aligning brand profiles, Organization schema, and clear positioning across the web.
+- [Why Clean HTML & Site Structure Help Both Users and Search Crawlers](https://technaviatechnology.com/blogs/nextjs-15-server-components-seo): Architectural clarity for indexation and maintainable websites.
+- [Connecting Website Enquiries to Your CRM Without Fragile Hacks](https://technaviatechnology.com/blogs/autonomous-crm-sync-agents): Validation, error alerts, and clean handover in business workflow automation.
 
-## Optional
+## Key Pages & Profiles
 
-- [Book a Free 5-Minute Google & ChatGPT Audit](https://technaviatechnology.com/book): Submit your URL (optional) and contact details for a free live review.
-- [Contact Growth Desk](https://technaviatechnology.com/contact): Direct inquiries to inquiry@technaviatechnology.com.
-- [21-Day Growth Process](https://technaviatechnology.com/process): How our 21-day search and conversion sprint works.
-- [55-Question Knowledge Hub (FAQs)](https://technaviatechnology.com/faq): Plain-English answers on Basic, Advanced & Enterprise SEO, AI search, websites, and automations.
+- [Discuss Your Growth Goals](https://technaviatechnology.com/book): Share your website URL (optional) and growth priorities to explore the right scope.
+- [Contact Technavia Technology](https://technaviatechnology.com/contact): Direct enquiries via inquiry@technaviatechnology.com or +91 7048617190 (Surat, Gujarat, India).
+- [How We Work](https://technaviatechnology.com/process): How monthly Search Growth Partnerships align with standalone web and automation projects.
+- [Frequently Asked Questions (55 Answers)](https://technaviatechnology.com/faq): Plain-English answers on SEO, AEO, GEO, websites, workflow automation, and working with Technavia.
 - [Technavia Technology on LinkedIn](https://www.linkedin.com/company/technavia-technology/): Official LinkedIn company profile.
 - [Technavia Technology on Crunchbase](https://www.crunchbase.com/organization/technavia-b25e): Official Crunchbase organization profile.
-- [Technavia Technology on Clutch](https://clutch.co/profile/technavia-technology): Verified B2B agency profile on Clutch.
+- [Technavia Technology on Clutch](https://clutch.co/profile/technavia-technology): B2B profile on Clutch.
+- [Technavia Technology on GoodFirms](https://www.goodfirms.co/company/technavia-technology): B2B profile on GoodFirms.
 - [Technavia Technology on Instagram](https://www.instagram.com/technavia/): Official Instagram profile.
 - [Technavia Technology on Pinterest](https://www.pinterest.com/technaviatechnology/): Official Pinterest profile.

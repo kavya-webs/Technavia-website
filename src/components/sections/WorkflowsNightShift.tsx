@@ -21,38 +21,38 @@ const WORKFLOW_DETAILS: WorkflowDetail[] = [
   {
     id: "seo",
     num: "01",
-    title: "SEO & AI Search Visibility",
-    tagline: "Flagship service with Basic, Advanced & Enterprise packages built for Google #1 & ChatGPT recommendations.",
+    title: "Search Growth Partnership",
+    tagline: "Flagship monthly SEO, AEO & GEO programme tailored around your business, market, and competition.",
     summary:
-      "A great business hidden on page 3 is a showroom with no signboard on the highway. We optimize your local, e-commerce, and enterprise SEO alongside clear AI entity signals so buyers on Google Search, ChatGPT, Gemini, and Perplexity find and trust you first.",
-    tools: ["Google SEO", "ChatGPT Search", "Perplexity", "Google Business", "Live Tracking"],
-    time: "TOP 1",
-    action: "Google & AI Recommendations Active",
-    img: "/images/brand/seo-visibility-hud.webp",
+      "Consistent search visibility comes from strong fundamentals: technical SEO health, keyword and search-intent mapping, competitor gap analysis, clear on-page content, internal linking, ethical authority building, AEO answer hubs, GEO entity consistency, and periodic AI prompt testing.",
+    tools: ["Technical & On-Page SEO", "AEO Clarity", "GEO & Entities", "Ethical Authority", "Monthly Reporting"],
+    time: "FLAGSHIP",
+    action: "Monthly Search Growth Partnership",
+    img: "/images/office/seo-studio.webp",
   },
   {
     id: "web-development",
     num: "02",
-    title: "Web Development",
-    tagline: "Fast, conversion-focused websites built to convert paid ad clicks and pair cleanly with SEO.",
+    title: "Website Development & Optimization",
+    tagline: "Separately scoped website builds and upgrades engineered for speed, usability, and enquiries.",
     summary:
-      "Don't send ready-to-buy ad clicks or SEO traffic to a slow website that loses half your mobile visitors. We design and launch sub-second websites and D2C storefronts in 21 days with 100% ownership.",
-    tools: ["Mobile Speed", "Conversion UI", "E-Commerce", "Zero Bloat", "100% Owned"],
-    time: "< 1.0s",
-    action: "Fast Mobile Load · Built to Convert",
-    img: "/images/brand/web-architecture-hud.webp",
+      "When your current website makes buyers hesitate or creates technical friction for search engines, we scope clean, mobile-usable web development and conversion optimization separately from ongoing SEO—delivering clear asset ownership.",
+    tools: ["Mobile Usability", "Conversion Clarity", "Search Structure", "Clean Code", "Client Owned"],
+    time: "PROJECT",
+    action: "Conversion & Speed Foundations",
+    img: "/images/case-studies/insights_4.webp",
   },
   {
     id: "ai-automations",
     num: "03",
-    title: "Custom AI Automations",
-    tagline: "Sub-60-second B2B lead follow-up, CRM sync, and automated booking workflows.",
+    title: "AI & Workflow Automation",
+    tagline: "Project-scoped enquiry routing, CRM syncing, and follow-up workflows around your tools.",
     summary:
-      "Once your SEO and ads bring in inquiries, make sure none go cold waiting hours in an inbox. We wire automated qualification, personalized outreach, and CRM sync in under 60 seconds with zero per-task Zapier fees.",
-    tools: ["Lead Triage", "CRM Sync", "WhatsApp & Email", "Calendar Booking", "Zero Zapier Tax"],
-    time: "< 60s",
-    action: "Lead qualified · CRM updated · Call booked",
-    img: "/images/brand/ai-automation-bus.webp",
+      "As visibility brings more enquiries into your business, manual copy-pasting lets warm opportunities cool off. We connect inbound enquiries, prompt confirmations, CRM records, and error logging cleanly—with optional ongoing support.",
+    tools: ["Lead Routing", "CRM Sync", "Email & WhatsApp", "Error Alerts", "Optional Support"],
+    time: "PROJECT",
+    action: "Inbound Enquiries Connected Cleanly",
+    img: "/images/case-studies/insights_3.webp",
   },
 ];
 
@@ -96,24 +96,24 @@ export function WorkflowsNightShift() {
       {/* Intro Header */}
       <section className="py-20 md:py-28 px-6 md:px-8 lg:px-14 max-w-[1280px] mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
         <div className="lg:col-span-7 flex flex-col gap-4">
-          <SectionLabel>Engineered Capabilities</SectionLabel>
+          <SectionLabel>Core Growth System</SectionLabel>
           <h2 className="text-4xl sm:text-6xl lg:text-[76px] font-tight font-semibold tracking-[-0.04em] text-[#F8F8F5] leading-[0.98]">
-            Three core services. <br />
-            <span className="text-[#D4F542]">Zero bottlenecks.</span>
+            Connected growth. <br />
+            <span className="text-[#D4F542]">Scoped honestly.</span>
           </h2>
         </div>
         <div className="lg:col-span-5 pb-2">
           <p className="text-base sm:text-lg text-white/70 font-sans leading-relaxed">
-            Engineered from first principles with modern code, semantic LLM visibility, and autonomous workflow pipelines.
+            Monthly Search Growth Partnerships paired with standalone Website Development and AI Workflow Automation when your business needs them.
           </p>
         </div>
       </section>
 
-      {/* Un-sticky Subnav Strip as requested in Item 3 */}
+      {/* Subnav Strip */}
       <div className="relative w-full bg-[#0B0D10] border-y border-white/[0.08] py-5 px-6 md:px-8 lg:px-14">
         <div className="max-w-[1280px] mx-auto flex items-center justify-between gap-6 overflow-x-auto no-scrollbar">
           <span className="text-xs font-mono font-semibold tracking-widest uppercase text-white/40 flex-shrink-0">
-            WORKFLOWS
+            CAPABILITIES
           </span>
 
           <div className="flex items-center gap-2 sm:gap-4 md:gap-6 flex-shrink-0">
@@ -219,7 +219,7 @@ export function WorkflowsNightShift() {
                 >
                   {/* Step Pill */}
                   <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-white/50">
-                    <span>WORKFLOW</span>
+                    <span>SERVICE</span>
                     <span className="text-[#D4F542] font-semibold">{wf.num}</span>
                     <span>/</span>
                     <span>03</span>
@@ -272,7 +272,7 @@ export function WorkflowsNightShift() {
                       className="group inline-flex items-center gap-3 text-sm font-tight font-semibold text-white hover:text-[#D4F542] transition-colors"
                     >
                       <span className="underline underline-offset-4 decoration-white/30 group-hover:decoration-[#D4F542]">
-                        See how it runs
+                        Explore service details
                       </span>
                       <span className="w-8 h-8 rounded-full bg-[#D4F542] text-black flex items-center justify-center font-bold text-xs group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform shadow-[0_0_12px_rgba(212,245,66,0.3)]">
                         ↗

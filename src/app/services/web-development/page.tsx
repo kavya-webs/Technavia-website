@@ -10,16 +10,16 @@ import { ServiceRelatedStrip } from "@/components/sections/ServiceRelatedStrip";
 import { AdHeaderBar } from "@/components/ui/AdHeaderBar";
 
 export const metadata: Metadata = {
-  title: "Fast, Conversion-Focused Websites Built to Rank",
+  title: "Website Development & Optimization — Built for Conversion & Search",
   description:
-    "Supporting Web Development service for e-commerce and business owners: fast, mobile-first websites engineered to convert paid ad clicks and pair cleanly with SEO packages.",
+    "Separately scoped website development and optimization by Technavia Technology: fast, mobile-usable sites structured clearly to support SEO and convert visitors into enquiries.",
   alternates: {
     canonical: "https://technaviatechnology.com/services/web-development",
   },
   openGraph: {
-    title: "Fast, Conversion-Focused Websites Built to Rank | Technavia Technology",
+    title: "Website Development & Optimization | Technavia Technology",
     description:
-      "A fast, modern website built to turn ad clicks and Google visitors into paying customers in 21 days—100% yours to own.",
+      "Separately scoped business websites and online stores engineered for clarity, mobile speed, technical SEO health, and higher visitor enquiries.",
     url: "https://technaviatechnology.com/services/web-development",
     type: "website",
     images: [
@@ -27,49 +27,49 @@ export const metadata: Metadata = {
         url: "https://technaviatechnology.com/images/technavia/Banner-1.png",
         width: 1200,
         height: 630,
-        alt: "Technavia Technology — Fast Conversion Web Development",
+        alt: "Technavia Technology — Website Development & Optimization",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Fast, Conversion-Focused Websites Built to Rank | Technavia Technology",
+    title: "Website Development & Optimization | Technavia Technology",
     description:
-      "Fast, conversion-focused websites and e-commerce builds delivered in 21 days with 100% ownership.",
+      "Separately scoped business websites and online stores built for usability, speed, search readiness, and enquiries.",
     images: ["https://technaviatechnology.com/images/technavia/Banner-1.png"],
   },
 };
 
 const BEFORE_AFTER = [
   {
-    before: "Slow pages waste ad spend—over half of mobile visitors leave if a site stalls past 3 seconds.",
-    after: "Opens almost instantly on every phone so more paid ad clicks and Google visits turn into sales.",
+    before: "Slow pages and heavy plugins create friction—making mobile visitors leave before reading what you offer.",
+    after: "Clean, lightweight code tuned for desktop and mobile responsiveness so more traffic engages with your pages.",
   },
   {
-    before: "Cluttered layouts make visitors wonder what you sell and leave without buying or inquiring.",
-    after: "Clear, persuasion-led layout and copy that explains why buyers should trust you in 5 seconds.",
+    before: "Vague headlines and cluttered navigation leave visitors unsure why they should trust or contact you.",
+    after: "Structured, buyer-focused layouts and plain-English copy that guide prospects smoothly toward an enquiry.",
   },
   {
-    before: "Tied to slow templates and agencies charging recurring fees just to keep your own site online.",
-    after: "100% ownership of your site, domain, and content—built ready to dominate Google & ChatGPT SEO.",
+    before: "Hard-to-manage templates and rigid vendor lock-in slow down future SEO and content improvements.",
+    after: "Search-friendly technical structure and full ownership of your website domain, code, and content.",
   },
 ];
 
 const WHO_FOR = [
   {
+    tag: "SERVICE & B2B COMPANIES",
+    title: "Businesses Outgrowing Outdated Sites",
+    desc: "Your company delivers strong work offline, but an unclear or dated website hurts credibility when prospects look you up.",
+  },
+  {
     tag: "E-COMMERCE & D2C BRANDS",
-    title: "E-Commerce Owners Losing Cart Checkouts",
-    desc: "Running Meta or Google Ads to a heavy store template that drags on mobile and leaks buyers before checkout.",
+    title: "Stores Losing Mobile Shoppers to Friction",
+    desc: "When paid campaigns or organic search send visitors to slow product pages, fixing UX and speed directly supports conversion.",
   },
   {
-    tag: "SERVICE & B2B BUSINESSES",
-    title: "Growing Companies Outgrowing Outdated Sites",
-    desc: "Your offline reputation is strong, but your outdated website undersells your credibility to serious buyers.",
-  },
-  {
-    tag: "PAIRING WITH SEO PACKAGES",
-    title: "Founders Ready to Rank #1",
-    desc: "Starting our Basic, Advanced, or Enterprise SEO package and wanting a clean, ultra-fast site built to win top rankings.",
+    tag: "SUPPORTING SEARCH GROWTH",
+    title: "Teams Preparing for Long-Term SEO",
+    desc: "Scoping a clean website build or technical rebuild separately gives ongoing SEO, AEO, and GEO efforts a stronger foundation.",
   },
 ];
 
@@ -78,8 +78,8 @@ const LIVE_BUILDS = [
     slug: "seravolve",
     client: "Seravolve",
     category: "D2C SKINCARE E-COMMERCE",
-    metric: "+64% Quiz-to-Checkout Conversion",
-    summary: "Interactive 3-step skincare quiz and routine builder loading in under 1 second on mobile.",
+    metric: "Production Storefront · Shopify Architecture",
+    summary: "Interactive 3-step skincare quiz and routine shopping experience engineered around mobile clarity and product education.",
     previewImg: "/images/results/seravolve.webp",
     liveUrl: "https://seravolve.com/",
   },
@@ -87,8 +87,8 @@ const LIVE_BUILDS = [
     slug: "tg-media",
     client: "TG media",
     category: "B2B GROWTH AGENCY",
-    metric: "+310% Pipeline Engagement",
-    summary: "Interactive showcase with instant lead capture connecting prospects to calendar booking in 42 seconds.",
+    metric: "Interactive Showcase · Concept Demo Build",
+    summary: "High-contrast digital showcase with case presentation and streamlined lead intake designed for agency prospects.",
     previewImg: "/images/results/tg_media.webp",
     liveUrl: "https://marketing-agency-neon.vercel.app/",
   },
@@ -96,8 +96,8 @@ const LIVE_BUILDS = [
     slug: "cosmo-solor",
     client: "COSMO SOLOR",
     category: "RENEWABLE ENERGY",
-    metric: "185% Commercial Inquiry Surge",
-    summary: "Clean conversion platform engineered to rank on page 1 and capture commercial solar leads.",
+    metric: "Commercial Platform · Concept Demo Build",
+    summary: "Clean informational and enquiry platform structuring commercial solar offerings and consultation paths clearly.",
     previewImg: "/images/results/cosmo_solor.webp",
     liveUrl: "https://concept-cosmoenergy.vercel.app/",
   },
@@ -105,29 +105,29 @@ const LIVE_BUILDS = [
 
 const WEB_FAQS = [
   {
-    question: "How long does it take to launch a new website?",
+    question: "How does Website Development work alongside Search Growth?",
     answer:
-      "Most conversion websites and business storefronts launch within 21 days from kickoff. Focused landing pages can ship in 5–7 days so your ads can run without delay.",
+      "Search Growth Partnerships are recurring monthly SEO, AEO, and GEO engagements, while full websites, redesigns, and store builds are scoped separately as project engagements. That keeps pricing fair and lets you add web development only when your site actually needs rebuilding.",
   },
   {
     question: "Will I lose my existing Google traffic during a redesign?",
     answer:
-      "No. Before switching domains, we map every existing URL, keep winning headlines intact, and put clean permanent redirects in place so every ranked page keeps its search strength.",
+      "We take careful precautions to protect search equity: mapping live URLs before launch, maintaining strong on-page structure, setting up permanent 301 redirects where paths change, and keeping clean crawlable markup.",
   },
   {
-    question: "Do I have to write all the copy or design anything myself?",
+    question: "Do I have to write all the copy or handle design myself?",
     answer:
-      "No. After one quick 30-minute kickoff conversation, we write clear, buyer-friendly copy and handle the entire mobile layout, speed tuning, and launch.",
+      "No. After our discovery conversation, we help structure your messaging in plain language so visitors immediately understand what you offer, who you help, and how to get in touch.",
   },
   {
-    question: "Can I update text, pricing, or products on my own later?",
+    question: "Can I update text, pricing, or content on my own later?",
     answer:
-      "Yes. You get simple access plus a custom handover walkthrough video so your team can edit copy, swap photos, or publish new content anytime.",
+      "Yes. We hand over clear documentation and walkthrough guidance so your team can update core pages, articles, or listings without relying on developer help for simple changes.",
   },
   {
-    question: "Do I own my website 100%?",
+    question: "Do I retain full ownership of my website?",
     answer:
-      "Yes. Once paid, you own 100% of your code, design, domain, and content—no hidden lock-in fees or monthly platform rent to us.",
+      "Yes. Once agreed project milestones are completed and paid, you own your domain, website codebase, and content outright—with zero proprietary agency lock-in.",
   },
 ];
 
@@ -135,13 +135,13 @@ export default function WebDevelopmentPage() {
   return (
     <div className="relative min-h-screen bg-[#0B0D10] text-[#F8F8F5] selection:bg-[#D4F542] selection:text-black">
       <Suspense fallback={null}>
-        <AdHeaderBar offerText="Supporting Service: Fast, conversion-focused websites built ready to rank on Google & ChatGPT." />
+        <AdHeaderBar offerText="Project-Scoped Service: Fast, conversion-focused websites built to support search growth." />
       </Suspense>
 
       <ServiceJsonLd
-        name="Conversion-Focused Web Development"
-        description="Fast, mobile-first websites and e-commerce builds engineered to convert paid ad clicks and pair seamlessly with SEO packages."
-        serviceType="Web Design & Conversion Website Development"
+        name="Website Development & Optimization"
+        description="Separately scoped business and e-commerce websites engineered for speed, mobile usability, search crawlability, and clear buyer conversion."
+        serviceType="Website Development & Conversion Optimization"
         url="https://technaviatechnology.com/services/web-development"
       />
       <FaqJsonLd
@@ -152,11 +152,11 @@ export default function WebDevelopmentPage() {
         items={[
           { name: "Home", item: "/" },
           { name: "Services", item: "/services" },
-          { name: "Web Development", item: "/services/web-development" },
+          { name: "Website Development", item: "/services/web-development" },
         ]}
       />
 
-      {/* SECTION 1: HERO + TOP MICRO-FORM */}
+      {/* SECTION 1: HERO + TOP ENQUIRY FORM */}
       <section className="relative pt-24 pb-16 md:pt-32 md:pb-24 px-6 md:px-10 lg:px-16 border-b border-white/[0.08] overflow-hidden">
         <div className="absolute top-1/4 left-1/3 w-[600px] h-[350px] bg-[#D4F542]/[0.04] rounded-full blur-[140px] pointer-events-none" />
 
@@ -165,17 +165,17 @@ export default function WebDevelopmentPage() {
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.05] border border-white/[0.12] w-fit max-w-full">
               <span className="w-2 h-2 rounded-full bg-[#D4F542] shadow-[0_0_8px_#D4F542] shrink-0" />
               <span className="text-[10.5px] sm:text-[11px] font-mono uppercase tracking-[0.12em] text-[#F8F8F5]/90 leading-snug">
-                SUPPORTING SERVICE · FOR E-COMMERCE &amp; BUSINESS OWNERS LOSING SALES TO SLOW WEBSITES
+                PROJECT-SCOPED CAPABILITY · WEBSITES BUILT FOR CLARITY, SPEED &amp; SEARCH
               </span>
             </div>
 
             <h1 className="text-3xl sm:text-5xl lg:text-[54px] font-tight font-semibold tracking-[-0.035em] text-[#F8F8F5] leading-[1.06]">
-              A fast, modern website built to turn ad clicks and Google visitors into{" "}
-              <span className="text-[#D4F542]">paying customers</span>—in 21 days.
+              Fast, clear websites built to turn visits into{" "}
+              <span className="text-[#D4F542]">trusted enquiries</span>.
             </h1>
 
             <p className="text-sm sm:text-lg text-[#F2F3EE]/80 leading-relaxed font-sans max-w-2xl">
-              Already investing in ads or SEO? Don&apos;t send buyers to a slow site that loses half your traffic on mobile. We design and launch clean, instant-loading websites built ready to pair with our SEO packages.
+              Your search visibility only pays off when your website earns trust and guides buyers to take action. We scope Website Development and Optimization separately from monthly SEO so your business gets the exact technical and UX improvements it needs.
             </p>
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-1">
@@ -183,25 +183,25 @@ export default function WebDevelopmentPage() {
                 href="#service-book"
                 className="h-12 sm:h-14 px-8 rounded-xl bg-[#D4F542] hover:bg-[#e1fa6c] text-[#0B0D10] font-mono font-semibold text-xs tracking-wider uppercase flex items-center justify-center gap-2 transition-transform active:scale-95 shadow-[0_0_24px_rgba(212,245,66,0.35)] cursor-pointer"
               >
-                <span>Get My Free Website Review</span>
+                <span>Discuss Your Growth Goals</span>
                 <ArrowRight className="w-4 h-4" />
               </a>
               <a
                 href="#live-builds"
                 className="h-12 sm:h-14 px-6 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.12] text-[#F8F8F5] font-mono text-xs tracking-wider uppercase flex items-center justify-center gap-2 transition-colors cursor-pointer"
               >
-                <span>Inspect Real Live Sites ↓</span>
+                <span>View Our Work ↓</span>
               </a>
             </div>
           </div>
 
           <div className="lg:col-span-5 w-full max-w-md mx-auto lg:max-w-none">
             <TopAuditMicroForm
-              headline="Get Your Free 5-Min Speed & Sales Website Review"
-              subhead="We check what's making mobile visitors bounce—and send you a quick 5-minute video fix list."
-              serviceName="Web Development"
+              headline="Discuss Your Website Goals"
+              subhead="Share your website URL and priorities. We'll review usability, messaging clarity, and technical readiness."
+              serviceName="Website Development & Optimization"
               sourcePage="/services/web-development"
-              submitLabel="Send My Free Audit →"
+              submitLabel="Discuss Your Growth Goals →"
             />
           </div>
         </div>
@@ -212,10 +212,10 @@ export default function WebDevelopmentPage() {
         <div className="max-w-[1280px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <div className="lg:col-span-7 flex flex-col gap-6">
             <span className="text-[11px] font-mono uppercase tracking-[0.16em] text-[#D4F542] font-semibold">
-              WHY SPEED &amp; CLARITY WIN CUSTOMERS
+              WHY EXPERIENCE &amp; CLARITY MATTER
             </span>
             <h2 className="text-2xl sm:text-4xl font-tight font-semibold tracking-tight text-[#F8F8F5] leading-tight">
-              Your ads and SEO can only work as fast as the page people land on.
+              Search traffic and campaigns work harder when your landing page makes sense right away.
             </h2>
 
             <div className="flex flex-col gap-4">
@@ -240,10 +240,10 @@ export default function WebDevelopmentPage() {
           <div className="lg:col-span-5">
             <div className="relative rounded-3xl overflow-hidden border border-white/[0.12] bg-[#14161A] shadow-2xl">
               <Image
-                src="/images/brand/web-architecture-hud.webp"
-                alt="Dark obsidian layered viewport architecture visual"
-                width={1376}
-                height={768}
+                src="/images/case-studies/insights_4.webp"
+                alt="Web developer working on responsive site structure and performance optimization"
+                width={1280}
+                height={720}
                 loading="lazy"
                 className="w-full h-auto object-cover"
               />
@@ -257,10 +257,10 @@ export default function WebDevelopmentPage() {
         <div className="max-w-[1280px] mx-auto flex flex-col gap-10">
           <div className="flex flex-col gap-3 max-w-2xl">
             <span className="text-[11px] font-mono uppercase tracking-[0.16em] text-[#D4F542] font-semibold">
-              BUILT FOR REVENUE, NOT VANITY
+              BUILT FOR CLARITY &amp; CONVERSION
             </span>
             <h2 className="text-2xl sm:text-4xl font-tight font-semibold text-[#F8F8F5]">
-              When a new website pays for itself fastest
+              When a separate website project makes the biggest difference
             </h2>
           </div>
 
@@ -354,7 +354,7 @@ export default function WebDevelopmentPage() {
             ))}
           </div>
 
-          {/* Speed & Ownership Guarantee */}
+          {/* Performance & Ownership Banner */}
           <div className="p-6 sm:p-8 rounded-3xl bg-[#14161A] border border-[#D4F542]/40 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
             <div className="flex items-start gap-4 max-w-2xl">
               <div className="w-12 h-12 rounded-2xl bg-[#D4F542]/10 border border-[#D4F542]/40 flex items-center justify-center text-[#D4F542] shrink-0">
@@ -362,10 +362,10 @@ export default function WebDevelopmentPage() {
               </div>
               <div className="flex flex-col gap-1">
                 <span className="font-mono text-xs uppercase tracking-widest text-[#D4F542] font-semibold">
-                  95+ SPEED &amp; 100% FULL-OWNERSHIP GUARANTEE
+                  TECHNICAL QUALITY &amp; ASSET OWNERSHIP
                 </span>
                 <p className="text-sm sm:text-base text-[#F8F8F5]/90 leading-relaxed">
-                  Every launch passes Google&apos;s 95+ mobile speed benchmark and hands over 100% ownership of your site—or we tune it free until it does.
+                  Every project prioritizes clean responsive layouts, strong lab &amp; Core Web Vitals foundations, search-friendly markup, and 100% client ownership of domain, website code, and content.
                 </p>
               </div>
             </div>
@@ -418,13 +418,13 @@ export default function WebDevelopmentPage() {
           <div className="max-w-2xl mx-auto w-full rounded-2xl bg-[#14161A]/80 border border-[#D4F542]/30 px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div className="flex items-center gap-2.5 text-xs sm:text-sm text-[#F8F8F5]">
               <Sparkles className="w-4 h-4 text-[#D4F542] shrink-0" aria-hidden="true" />
-              <span>Want this site to rank #1 on Google &amp; ChatGPT?</span>
+              <span>Want consistent organic visibility alongside a stronger website?</span>
             </div>
             <Link
               href="/services/seo"
               className="font-mono text-xs text-[#D4F542] hover:underline font-semibold shrink-0"
             >
-              Pair it with our SEO Packages →
+              Explore Search Growth Partnership →
             </Link>
           </div>
         </div>

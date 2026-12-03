@@ -10,7 +10,7 @@ export function OrganizationJsonLd() {
         "name": "Technavia Technology",
         "alternateName": ["TECHNAVIA"],
         "disambiguatingDescription":
-          "Technavia Technology (technaviatechnology.com) is an SEO & AI Search Visibility (ChatGPT, Gemini, Perplexity) company based in Surat, India serving global clients, with supporting Web Development and Custom AI Automation services — unaffiliated with Technavia Pvt Ltd or Technavio market research.",
+          "Technavia Technology (technaviatechnology.com) is a digital growth and technology partner based in Surat, Gujarat, India serving Indian and international businesses across SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Website Development & Optimization, and AI & Workflow Automation — unaffiliated with Technavia Pvt Ltd or Technavio market research.",
         "url": "https://technaviatechnology.com",
         "logo": {
           "@type": "ImageObject",
@@ -19,8 +19,8 @@ export function OrganizationJsonLd() {
           "caption": "Technavia Technology Logo",
         },
         "description":
-          "Technavia Technology (technaviatechnology.com) is an SEO and AI Search Visibility company offering Basic, Advanced, and Enterprise SEO packages plus fast Web Development and Custom B2B AI Automations.",
-        "slogan": "RANK #1 ON GOOGLE & AI. CONVERT EVERY CLICK.",
+          "Technavia Technology is a digital growth and technology partner helping businesses get found in search, earn trust in AI answers (AEO & GEO), improve website conversion, and streamline lead workflows.",
+        "slogan": "Search visibility. Better websites. Smarter growth systems.",
         "email": "inquiry@technaviatechnology.com",
         "telephone": "+91 7048617190",
         "address": {
@@ -42,6 +42,7 @@ export function OrganizationJsonLd() {
           "https://www.linkedin.com/company/technavia-technology/",
           "https://www.crunchbase.com/organization/technavia-b25e",
           "https://clutch.co/profile/technavia-technology",
+          "https://www.goodfirms.co/company/technavia-technology",
           "https://www.instagram.com/technavia/",
           "https://www.pinterest.com/technaviatechnology/",
         ],
@@ -49,6 +50,11 @@ export function OrganizationJsonLd() {
           {
             "@type": "Thing",
             "name": "Search Engine Optimization",
+            "sameAs": "https://en.wikipedia.org/wiki/Search_engine_optimization",
+          },
+          {
+            "@type": "Thing",
+            "name": "Answer Engine Optimization",
             "sameAs": "https://en.wikipedia.org/wiki/Search_engine_optimization",
           },
           {
@@ -102,7 +108,7 @@ export function OrganizationJsonLd() {
         "@id": "https://technaviatechnology.com/#website",
         "url": "https://technaviatechnology.com",
         "name": "Technavia Technology",
-        "description": "SEO & AI Search Visibility studio plus fast Web Development and Custom AI Automations.",
+        "description": "Digital growth partner specializing in Search Growth Partnerships (SEO, AEO & GEO), Website Development & Optimization, and AI & Workflow Automation.",
         "publisher": {
           "@id": "https://technaviatechnology.com/#organization",
         },
@@ -110,37 +116,37 @@ export function OrganizationJsonLd() {
       {
         "@type": "Service",
         "@id": "https://technaviatechnology.com/#service-seo",
-        "name": "SEO & AI Search Visibility",
+        "name": "Search Growth Partnership (SEO, AEO & GEO)",
         "provider": {
           "@id": "https://technaviatechnology.com/#organization",
         },
         "description":
-          "Flagship Google SEO and AI Search Visibility (ChatGPT, Gemini, Perplexity) packages across Basic, Advanced, and Enterprise tiers.",
-        "serviceType": "Search Engine Optimization & AI Search Visibility",
+          "Flagship recurring monthly Search Growth Partnership combining traditional SEO, technical SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), and search reporting tailored to each business.",
+        "serviceType": "SEO, Answer Engine Optimization (AEO) & Generative Engine Optimization (GEO)",
         "url": "https://technaviatechnology.com/services/seo",
       },
       {
         "@type": "Service",
         "@id": "https://technaviatechnology.com/#service-web-development",
-        "name": "Web Development",
+        "name": "Website Development & Optimization",
         "provider": {
           "@id": "https://technaviatechnology.com/#organization",
         },
         "description":
-          "Supporting Web Development service: fast, mobile-first websites and e-commerce storefronts engineered ready to rank and convert clicks.",
-        "serviceType": "Web Engineering & Conversion Design",
+          "Separately scoped Website Development and Optimization: fast, mobile-usable, search-friendly websites and stores structured to explain your value clearly and turn visitors into enquiries.",
+        "serviceType": "Website Development & Conversion Optimization",
         "url": "https://technaviatechnology.com/services/web-development",
       },
       {
         "@type": "Service",
         "@id": "https://technaviatechnology.com/#service-ai-automations",
-        "name": "Custom AI Automations",
+        "name": "AI & Workflow Automation",
         "provider": {
           "@id": "https://technaviatechnology.com/#organization",
         },
         "description":
-          "Supporting service: B2B lead capture, qualification, and CRM automation workflows responding to inbound prospects in under 60 seconds.",
-        "serviceType": "B2B Lead Pipeline & Workflow Automation",
+          "Project-scoped AI and workflow automation connecting inbound enquiries, notifications, CRM updates, and routine team processes—with optional ongoing support.",
+        "serviceType": "AI & Business Workflow Automation",
         "url": "https://technaviatechnology.com/services/ai-automations",
       },
     ],

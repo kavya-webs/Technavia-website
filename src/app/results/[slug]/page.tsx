@@ -9,6 +9,7 @@ import { BreadcrumbJsonLd, FaqJsonLd } from "@/components/seo/JsonLd";
 import { CaseStudyStickySidebar } from "@/components/results/CaseStudyStickySidebar";
 import { EvidenceScreenshotFrame } from "@/components/results/EvidenceScreenshotFrame";
 import { CaseStudyTrustSection } from "@/components/results/CaseStudyTrustSection";
+import { WebDevShowcasePanel } from "@/components/results/WebDevShowcasePanel";
 import { RESULTS, ARTICLES, FAQS } from "@/lib/data";
 
 export function generateStaticParams() {
@@ -272,7 +273,33 @@ export default async function ResultDetailPage({
                   priority
                 />
               </div>
+
+              {/* Highlighted Metrics Strip directly integrated beneath the Hero Preview */}
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-px bg-white/[0.08] border-t border-white/[0.08]">
+                {res.kpis.map((kpi) => (
+                  <div
+                    key={kpi.label}
+                    className="px-4 py-3.5 bg-[#0E1116] flex flex-col gap-0.5"
+                  >
+                    <span className="text-lg sm:text-xl font-tight font-extrabold text-[#D4F542] tracking-tight leading-tight">
+                      {kpi.metric}
+                    </span>
+                    <span className="text-[10.5px] font-mono text-[#A8B0BC] leading-tight">
+                      {kpi.label}
+                    </span>
+                  </div>
+                ))}
+              </div>
             </div>
+
+            {/* 1B. Web Development Special Showcase: Audited Google Lighthouse + Feature Captures */}
+            {(res.lighthouse || res.featureShowcase) && (
+              <WebDevShowcasePanel
+                client={res.client}
+                lighthouse={res.lighthouse}
+                features={res.featureShowcase}
+              />
+            )}
 
             {/* 2. Overview Card */}
             <article className="p-7 sm:p-9 rounded-3xl bg-[#14161A] border border-white/[0.1] flex flex-col gap-4">
@@ -315,8 +342,10 @@ export default async function ResultDetailPage({
               </ul>
             </article>
 
-            {/* 4. Day-0 Baseline Screenshot Slot (White Blank Canvas Ready for Real Capture) */}
-            <EvidenceScreenshotFrame slot={res.baselineScreenshot} domain={res.url} />
+            {/* 4. Day-0 Baseline Screenshot Slot (Rendered for SEO Ahrefs Proofs) */}
+            {res.baselineScreenshot && (
+              <EvidenceScreenshotFrame slot={res.baselineScreenshot} domain={res.url} />
+            )}
 
             {/* 5. Initial Audit Insights (Day-0 Diagnostics) */}
             <article className="p-7 sm:p-9 rounded-3xl bg-[#14161A] border border-white/[0.1] flex flex-col gap-5">
@@ -386,8 +415,10 @@ export default async function ResultDetailPage({
               </div>
             </article>
 
-            {/* 7. After / Live Outcome Screenshot Slot (White Blank Canvas Ready for Real Capture) */}
-            <EvidenceScreenshotFrame slot={res.outcomeScreenshot} domain={res.url} />
+            {/* 7. After / Live Outcome Screenshot Slot (Rendered for SEO Ahrefs Proofs) */}
+            {res.outcomeScreenshot && (
+              <EvidenceScreenshotFrame slot={res.outcomeScreenshot} domain={res.url} />
+            )}
 
             {/* 8. Results Achieved Breakdown */}
             <article className="p-7 sm:p-9 rounded-3xl bg-[#14161A] border border-[#D4F542]/30 flex flex-col gap-5 shadow-[0_0_30px_rgba(212,245,66,0.06)]">

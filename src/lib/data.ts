@@ -28,6 +28,34 @@ export interface ProofScreenshotSlot {
   caption: string;
 }
 
+export interface LighthouseScoreSet {
+  performance: number;
+  accessibility: number;
+  bestPractices: number;
+  seo: number;
+  fcp: string;
+  lcp: string;
+  tbt: string;
+  cls: string;
+  si?: string;
+}
+
+export interface LighthouseReportSnapshot {
+  urlLabel: string;
+  desktop: LighthouseScoreSet;
+  mobile?: LighthouseScoreSet;
+  note: string;
+}
+
+export interface WebFeatureBreakdown {
+  id: string;
+  title: string;
+  uxTag: string;
+  rationale: string;
+  src: string;
+  alt: string;
+}
+
 export interface CaseStudyStrategyPhase {
   phase: string;
   title: string;
@@ -68,10 +96,12 @@ export interface ResultItem {
   overview: string;
   challenges: { label: string; detail: string }[];
   kpis: { metric: string; label: string }[];
-  baselineScreenshot: ProofScreenshotSlot;
+  baselineScreenshot?: ProofScreenshotSlot;
   auditInsights: { label: string; detail: string }[];
   strategyPhases: CaseStudyStrategyPhase[];
-  outcomeScreenshot: ProofScreenshotSlot;
+  outcomeScreenshot?: ProofScreenshotSlot;
+  lighthouse?: LighthouseReportSnapshot;
+  featureShowcase?: WebFeatureBreakdown[];
   resultsAchieved: {
     category: string;
     items: { label: string; detail: string }[];
@@ -228,7 +258,7 @@ export const RESULTS: ResultItem[] = [
     industry: "D2C SKINCARE",
     year: "2026",
     badge: "SEO CASE STUDY · JUNE – OCT 2026",
-    headline: "From 0 organic traffic and 1 keyword in June 2026 to 1.2K ranked keywords and 1.5K monthly visits by October.",
+    headline: "0 to 1.5K Monthly Organic Traffic",
     metric: "1 → 1.2K",
     metricSub: "RANKED KEYWORDS (JUNE – OCT 2026)",
     summary: "Scaled search authority and organic skincare discovery from a zero-traffic starting point (DR 4.3 to DR 32, 0 to 1.5K monthly traffic).",
@@ -242,7 +272,7 @@ export const RESULTS: ResultItem[] = [
     ],
     url: "https://seravolve.com/",
     ctaText: "View Live Store ↗",
-    previewImg: "/images/case-studies/seravolve-ahrefs-after.webp",
+    previewImg: "/images/results/seravolve.webp",
     quote: {
       text: "Starting in June 2026 with no website and no organic visibility, Seravolve built foundational domain authority (DR 32) and 1.2K ranking skincare keywords by October 2026.",
       author: "Seravolve SEO Growth Dossier",
@@ -388,9 +418,9 @@ export const RESULTS: ResultItem[] = [
     industry: "D2C E-COMMERCE",
     year: "2026",
     badge: "WEBSITE DEVELOPMENT · LIVE PRODUCTION",
-    headline: "Built from zero into a live Shopify skincare storefront with an interactive 3-step skin chemistry quiz and guided routines.",
-    metric: "184 ms",
-    metricSub: "TTFB · 1.96s FCP · SHOPIFY",
+    headline: "Interactive Skincare Storefront",
+    metric: "92 / 100",
+    metricSub: "LIGHTHOUSE DESKTOP · 0.7s FCP · SHOPIFY",
     summary: "Engineered from scratch on Shopify with a 3-step skin assessment, guided day/night routine flow, JSON-LD markup, and 184 ms live server TTFB.",
     before: "No existing website, no online storefront, and no structured digital product discovery flow in June 2026.",
     after: "Live D2C Shopify storefront serving an interactive 3-step skin quiz, 184 ms TTFB, 1.96 s FCP, and 3.28 s full load.",
@@ -428,36 +458,27 @@ export const RESULTS: ResultItem[] = [
       },
     ],
     kpis: [
-      { metric: "184 ms", label: "Measured Server TTFB (Live)" },
-      { metric: "1.96 s", label: "First Contentful Paint (FCP)" },
-      { metric: "3.28 s", label: "Full Page Load (Shopify Assets)" },
+      { metric: "92 / 100", label: "Lighthouse Desktop Performance" },
+      { metric: "92 / 100", label: "Lighthouse Technical SEO Score" },
+      { metric: "1.4 s", label: "Desktop LCP (0.007 CLS)" },
       { metric: "3-Step Quiz", label: "Interactive Routine Matching" },
     ],
-    baselineScreenshot: {
-      slotId: "01",
-      toolLabel: "LIVE PRODUCTION INTERFACE · SERAVOLVE.COM",
-      title: "Seravolve Storefront & Interactive 3-Step Skin Quiz",
-      dimensionHint: "Live Capture (seravolve.com — Desktop)",
-      src: "/images/results/seravolve.webp",
-      caption:
-        "Live hero interface at seravolve.com showcasing the 3-step skincare chemistry finder, routine builder CTA, and clean navigation.",
-    },
     auditInsights: [
       {
-        label: "Fast Edge Server Response (184 ms)",
-        detail: "Live Chrome browser telemetry measured 184 ms Time to First Byte on seravolve.com initial document delivery.",
+        label: "92/100 Desktop Lighthouse Score",
+        detail: "Verified Google Lighthouse desktop audit recorded 92 Performance, 92 SEO, 0.7 s FCP, 1.4 s LCP, 20 ms TBT, and 0.007 CLS on seravolve.com.",
       },
       {
-        label: "Sub-2s First Contentful Paint (1.96 s)",
-        detail: "Above-the-fold hero typography and 3-step quiz render at 1,956 ms FCP before secondary assets finish.",
+        label: "Guided Above-the-Fold Skin Quiz",
+        detail: "Placed interactive skin-type qualification directly in the hero section so visitors build routines instead of bouncing from flat product grids.",
       },
       {
-        label: "2.24 s DOM Readiness / 3.28 s Full Load",
-        detail: "Across 1,515 KB of Shopify scripts and media, DOMContentLoaded completes at 2,242 ms with Schema JSON-LD intact.",
+        label: "Routine-Kit Merchandising UX",
+        detail: "Structured multi-step skincare bundles (`2 STEPS`, `3 STEPS`) alongside a custom builder card to raise session engagement and basket value.",
       },
       {
-        label: "Guided Above-the-Fold Quiz",
-        detail: "Placed skin-type selection directly in the hero section so visitors engage immediately without extra clicks.",
+        label: "Clean Shopify SEO Foundation",
+        detail: "Zero-blocking navigation and valid JSON-LD product markup paired directly with Seravolve's companion Search Growth engagement.",
       },
     ],
     strategyPhases: [
@@ -490,15 +511,60 @@ export const RESULTS: ResultItem[] = [
         ],
       },
     ],
-    outcomeScreenshot: {
-      slotId: "02",
-      toolLabel: "SEO SYNERGY · OCT 2026 AHREFS SNAPSHOT",
-      title: "Companion SEO Foundation After Store Launch (Oct 2026)",
-      dimensionHint: "1024 × 341 WebP (Ahrefs Overview)",
-      src: "/images/case-studies/seravolve-ahrefs-after.webp",
-      caption:
-        "Launching on a clean, crawlable Shopify foundation supported Seravolve reaching DR 32 and 1.2K ranked keywords by October 2026.",
+    lighthouse: {
+      urlLabel: "seravolve.com",
+      desktop: {
+        performance: 92,
+        accessibility: 86,
+        bestPractices: 74,
+        seo: 92,
+        fcp: "0.7 s",
+        lcp: "1.4 s",
+        tbt: "20 ms",
+        cls: "0.007",
+        si: "1.9 s",
+      },
+      mobile: {
+        performance: 61,
+        accessibility: 86,
+        bestPractices: 75,
+        seo: 92,
+        fcp: "2.6 s",
+        lcp: "5.8 s",
+        tbt: "520 ms",
+        cls: "0",
+      },
+      note: "Audited with Google Lighthouse on live production Shopify storefront (https://seravolve.com/) running active third-party analytics and storefront apps.",
     },
+    featureShowcase: [
+      {
+        id: "seravolve-quiz",
+        title: "Above-the-Fold 3-Step Skin Chemistry Quiz",
+        uxTag: "CONVERSION UX",
+        src: "/images/case-studies/features/seravolve-feat-1-quiz.webp",
+        alt: "Seravolve interactive 3-step skincare quiz in the homepage hero",
+        rationale:
+          "Eliminates first-visit confusion by guiding shoppers through Skin Type, Concern, and Season directly in the hero before showing product catalogs.",
+      },
+      {
+        id: "seravolve-routines",
+        title: "Modular 2-Step & 3-Step Routine Kit Builder",
+        uxTag: "MERCHANDISING UI",
+        src: "/images/case-studies/features/seravolve-feat-2-routines.webp",
+        alt: "Seravolve curated routine kit grid and Make Your Own Routine CTA",
+        rationale:
+          "Pairs curated multi-step kits (Daily UV Defence, Smooth Skin, Acne Control) with a dedicated custom routine card to lift cross-SKU discovery.",
+      },
+      {
+        id: "seravolve-compare",
+        title: "Side-by-Side Clean Formulation Comparison Matrix",
+        uxTag: "TRUST ARCHITECTURE",
+        src: "/images/case-studies/features/seravolve-feat-3-compare.webp",
+        alt: "Why Choose Seravolve comparison matrix against mass brands",
+        rationale:
+          "Uses high-contrast column highlighting to let buyers verify clean ingredients, cruelty-free claims, and packaging standards in under three seconds.",
+      },
+    ],
     resultsAchieved: [
       {
         category: "Measured Live Performance (Chrome Telemetry)",
@@ -529,7 +595,7 @@ export const RESULTS: ResultItem[] = [
     industry: "MARKETING AGENCY",
     year: "2026",
     badge: "SEO CASE STUDY · ZERO TO 13.4K TRAFFIC",
-    headline: "Built SEO authority from 0 keywords and 0 traffic in June to DR 29, 1.3K keywords, and 13.4K monthly visits.",
+    headline: "Zero to 13.4K Monthly Visits",
     metric: "0 → 13.4K",
     metricSub: "MONTHLY TRAFFIC (0 → 1.3K KW)",
     summary: "Took TGmedia from DR 0 and 0 organic keywords in June to DR 29, 1.9K referring domains, 39 Top-3 rankings, and $5.6K traffic value.",
@@ -543,7 +609,7 @@ export const RESULTS: ResultItem[] = [
     ],
     url: "https://marketing-agency-neon.vercel.app/",
     ctaText: "Inspect Hosted Site ↗",
-    previewImg: "/images/case-studies/tgmedia-ahrefs-after.webp",
+    previewImg: "/images/results/tg_media.webp",
     quote: {
       text: "Starting in June with no website and no SEO history (DR 0, 0 keywords), TGmedia scaled to 1.3K ranked keywords, 39 Top-3 positions, and 13.4K monthly organic traffic.",
       author: "TGmedia SEO Growth Dossier",
@@ -679,9 +745,9 @@ export const RESULTS: ResultItem[] = [
     industry: "MARKETING AGENCY",
     year: "2026",
     badge: "WEBSITE DEVELOPMENT · HOSTED MIRROR",
-    headline: "Built from zero into a Next.js editorial agency platform delivering 30 ms edge TTFB and 0 console errors.",
-    metric: "30 ms",
-    metricSub: "EDGE TTFB · NEXT.JS · 0 ERRORS",
+    headline: "Next.js Editorial Agency Platform",
+    metric: "96 / 100",
+    metricSub: "LIGHTHOUSE PERF · 100 SEO · NEXT.JS",
     summary: "Custom Next.js agency build hosted at marketing-agency-neon.vercel.app with 30 ms TTFB, 2.94 s load, interactive media showcase, and structured intake.",
     before: "No existing website or digital portfolio presence when partnering with Technavia in June 2026.",
     after: "Live Next.js platform serving editorial creator cards, clean navigation, 30 ms edge TTFB, and 2.94 s load.",
@@ -719,36 +785,27 @@ export const RESULTS: ResultItem[] = [
       },
     ],
     kpis: [
-      { metric: "30 ms", label: "Measured Server TTFB (Vercel Edge)" },
-      { metric: "2.86 s", label: "First Contentful Paint (FCP)" },
-      { metric: "2.94 s", label: "DOM & Full Page Load (49 Req)" },
-      { metric: "0 Errors", label: "Runtime Console Errors" },
+      { metric: "96 / 100", label: "Lighthouse Desktop Performance" },
+      { metric: "100 / 100", label: "Best Practices & Technical SEO" },
+      { metric: "0 ms TBT", label: "Zero Blocking Time · 1.0 s LCP" },
+      { metric: "94 / 100", label: "WCAG Accessibility Score" },
     ],
-    baselineScreenshot: {
-      slotId: "03",
-      toolLabel: "HOSTED MIRROR UI · NEXT.JS BUILD",
-      title: "TGmedia Live Hosted Build (marketing-agency-neon.vercel.app)",
-      dimensionHint: "Live Capture (Hosted Mirror — Domain Redacted)",
-      src: "/images/results/tg_media.webp",
-      caption:
-        "Authorized self-hosted mirror showing the Next.js agency hero, creator showcase grid, and streamlined navigation bar.",
-    },
     auditInsights: [
       {
-        label: "30 ms Edge Document TTFB",
-        detail: "Next.js deployment on Vercel delivers HTML initial bytes in 30 ms.",
+        label: "96 Perf · 100 SEO · 100 Best Practices",
+        detail: "Verified Google Lighthouse desktop audit achieved 96 Performance, 94 Accessibility, 100 Best Practices, 100 SEO, and 0 ms Total Blocking Time.",
       },
       {
-        label: "2.94 s Full Load · 49 Resources",
-        detail: "Even with visual showcase tiles and fonts, DOMContentLoaded finishes at 2,940 ms and load at 2,941 ms.",
+        label: "Data-Led Agency Bento Cards",
+        detail: "Replaced generic paragraphs with custom visual retention bars (`99%`) and inline trend visualizations.",
       },
       {
-        label: "Zero Browser Console Errors",
-        detail: "Verified clean hydration and runtime behavior across desktop inspection with zero JS console errors.",
+        label: "Sticky Split Editorial Flow",
+        detail: "Anchored service benefit positioning on the left while scrollable proof pillars guide visitors naturally down the page.",
       },
       {
-        label: "Search-Connected Navigation",
-        detail: "Dedicated Services, Impact, and Blog paths directly supported TGmedia's companion SEO expansion.",
+        label: "Confidential Domain Architecture",
+        detail: "Hosted mirror (`marketing-agency-neon.vercel.app`) demonstrates full UI craft while keeping the client's production domain private.",
       },
     ],
     strategyPhases: [
@@ -762,7 +819,7 @@ export const RESULTS: ResultItem[] = [
           },
           {
             label: "Edge Hosting on Vercel",
-            detail: "Configured fast static/edge routing delivering 30 ms document TTFB.",
+            detail: "Configured fast static/edge routing delivering 0.7 s FCP and 1.0 s LCP on desktop.",
           },
         ],
       },
@@ -777,15 +834,60 @@ export const RESULTS: ResultItem[] = [
         ],
       },
     ],
-    outcomeScreenshot: {
-      slotId: "04",
-      toolLabel: "SEO SYNERGY · HOSTED SITE FOUNDATION",
-      title: "Companion Search Authority Growth (Protected Domain)",
-      dimensionHint: "1024 × 342 WebP (Redacted Ahrefs Capture)",
-      src: "/images/case-studies/tgmedia-ahrefs-after.webp",
-      caption:
-        "Launching from zero with a search-friendly website architecture supported TGmedia scaling to DR 29 and 1.3K keywords.",
+    lighthouse: {
+      urlLabel: "marketing-agency-neon.vercel.app (Hosted Mirror)",
+      desktop: {
+        performance: 96,
+        accessibility: 94,
+        bestPractices: 100,
+        seo: 100,
+        fcp: "0.7 s",
+        lcp: "1.0 s",
+        tbt: "0 ms",
+        cls: "0.012",
+        si: "1.7 s",
+      },
+      mobile: {
+        performance: 62,
+        accessibility: 94,
+        bestPractices: 100,
+        seo: 100,
+        fcp: "3.1 s",
+        lcp: "10.5 s",
+        tbt: "40 ms",
+        cls: "0",
+      },
+      note: "Audited with Google Lighthouse on the authorized hosted Next.js mirror (marketing-agency-neon.vercel.app). Client production domain redacted per agreement.",
     },
+    featureShowcase: [
+      {
+        id: "tgmedia-bento",
+        title: "Retention Rate & Analytics Bento Card System",
+        uxTag: "DATA VISUALIZATION UI",
+        src: "/images/case-studies/features/tgmedia-feat-1-bento.webp",
+        alt: "TGmedia Performance Marketing retention bar chart and Analytics trend graph",
+        rationale:
+          "Turns abstract agency claims into scannable micro-charts (`99% Audience Retention`) and responsive bento tiles that communicate capability at a glance.",
+      },
+      {
+        id: "tgmedia-benefits",
+        title: "Sticky Editorial Narrative + Pillar Split Architecture",
+        uxTag: "EDITORIAL LAYOUT",
+        src: "/images/case-studies/features/tgmedia-feat-2-benefits.webp",
+        alt: "TGmedia Everything You Need to Grow sticky left column and service pillars",
+        rationale:
+          "Pairs a sticky left positioning summary and topic hashtags with vertical scrollable benefits divided by a crisp 1 px accent rule.",
+      },
+      {
+        id: "tgmedia-impact",
+        title: "Radial Platform Ecosystem & Proof Hub",
+        uxTag: "BRAND STORYTELLING",
+        src: "/images/case-studies/features/tgmedia-feat-3-impact.webp",
+        alt: "TGmedia Real Impact Real Metrics radial social channel motif",
+        rationale:
+          "Establishes multi-platform reach visually before leading visitors into verified metrics (`120+ Projects`) and client feedback.",
+      },
+    ],
     resultsAchieved: [
       {
         category: "Measured Live Telemetry (Chrome)",
@@ -811,9 +913,9 @@ export const RESULTS: ResultItem[] = [
     industry: "RENEWABLE ENERGY",
     year: "2026",
     badge: "WEBSITE DEVELOPMENT · HOSTED MIRROR",
-    headline: "Commercial and residential solar website built for an Iranian clean-energy provider—delivering 30 ms TTFB and 2.48 s full load.",
-    metric: "30 ms",
-    metricSub: "TTFB · 2.48s LOAD · 26 REQ",
+    headline: "Clean-Energy Conversion Site",
+    metric: "95 / 100",
+    metricSub: "LIGHTHOUSE DESKTOP · 90 MOBILE · 100 SEO",
     summary: "Engineered in July 2026 as a custom Next.js solar platform (26 requests, 1,783 KB, 0 console errors), shown via client-approved hosted link.",
     before: "Needed a clean, modern digital platform from July 2026 to present residential and commercial solar solutions clearly.",
     after: "Deployed lightweight Next.js build at concept-cosmoenergy.vercel.app (30 ms TTFB, 2.41 s FCP, 2.48 s full load).",
@@ -851,36 +953,27 @@ export const RESULTS: ResultItem[] = [
       },
     ],
     kpis: [
-      { metric: "30 ms", label: "Measured Edge TTFB" },
-      { metric: "2.41 s", label: "First Contentful Paint (FCP)" },
-      { metric: "2.48 s", label: "Full Page Load (26 Requests)" },
-      { metric: "1,783 KB", label: "Lightweight Asset Footprint" },
+      { metric: "95 / 100", label: "Desktop Lighthouse Performance" },
+      { metric: "90 / 100", label: "Mobile Lighthouse Performance" },
+      { metric: "100 / 100", label: "Best Practices & SEO (0 CLS)" },
+      { metric: "0.3 s FCP", label: "Speed Index 0.6 s · 0 ms TBT" },
     ],
-    baselineScreenshot: {
-      slotId: "05",
-      toolLabel: "HOSTED MIRROR UI · NEXT.JS SOLAR PLATFORM",
-      title: "CosmoSolar Hosted Website (concept-cosmoenergy.vercel.app)",
-      dimensionHint: "Live Capture (Hosted Mirror — July 2026 Build)",
-      src: "/images/results/cosmo_solor.webp",
-      caption:
-        "Live hosted build displaying CosmoSolar's clean architectural aesthetic, trust callout, and direct consultation flow.",
-    },
     auditInsights: [
       {
-        label: "Lean Request Budget (26 Requests)",
-        detail: "Clean Next.js bundling keeps total resource count at 26 requests and total transferred weight at 1,783 KB.",
+        label: "95 Desktop · 90 Mobile Lighthouse",
+        detail: "Verified Google Lighthouse runs scored 95 Performance on desktop (0.3 s FCP, 0.6 s Speed Index) and 90 Performance on mobile with 100/100 SEO & Best Practices.",
       },
       {
-        label: "Fast Initial Document Delivery (30 ms TTFB)",
-        detail: "Vercel edge serving delivers initial HTML in 30 ms, with DOMContentLoaded at 2,310 ms and FCP at 2,408 ms.",
+        label: "Zero Layout Shift & Blocking Time",
+        detail: "Measured 0 CLS and 0 ms Total Blocking Time on desktop, preserving rock-solid visual stability on interactive drawers.",
       },
       {
-        label: "Zero Console Errors",
-        detail: "Verified clean runtime behavior across interactive consultation prompts and navigation links.",
+        label: "Bespoke Vector Solar Iconography",
+        detail: "Custom crisp line illustrations simplify technical residential & commercial solar capabilities for everyday homeowners.",
       },
       {
-        label: "Modular Service Sections",
-        detail: "Organized Home, About, Solution, Projects, FAQ, and Get Consultation into a clear narrative sequence.",
+        label: "Modular 4-Step Conversion Flow",
+        detail: "Guided users from ROI benefits accordions into an explicit 4-step consultation & installation sequence.",
       },
     ],
     strategyPhases: [
@@ -903,20 +996,66 @@ export const RESULTS: ResultItem[] = [
         title: "Lightweight Optimization & Hosted Delivery",
         items: [
           {
-            label: "Disciplined Request Footprint",
-            detail: "Achieved 2.48 s full page load across just 26 requests with 0 runtime errors.",
+            label: "95 Desktop / 90 Mobile Lighthouse",
+            detail: "Engineered lean vector assets and zero-bloat Next.js pages scoring 100 Best Practices and 100 SEO.",
           },
         ],
       },
     ],
-    outcomeScreenshot: {
-      slotId: "06",
-      toolLabel: "PERFORMANCE TELEMETRY · CHROME RUNTIME CHECK",
-      title: "CosmoSolar — Reserve Slot for Regional CrUX / Lighthouse Audit",
-      dimensionHint: "Recommended: 1280 × 520 WebP/PNG (Optional Additional Report)",
-      caption:
-        "Runtime measurements verified via live Chrome evaluation on concept-cosmoenergy.vercel.app (30 ms TTFB, 2.41 s FCP, 2.48 s load, 26 requests).",
+    lighthouse: {
+      urlLabel: "concept-cosmoenergy.vercel.app (Hosted Mirror)",
+      desktop: {
+        performance: 95,
+        accessibility: 96,
+        bestPractices: 100,
+        seo: 100,
+        fcp: "0.3 s",
+        lcp: "1.5 s",
+        tbt: "0 ms",
+        cls: "0",
+        si: "0.6 s",
+      },
+      mobile: {
+        performance: 90,
+        accessibility: 96,
+        bestPractices: 100,
+        seo: 100,
+        fcp: "1.0 s",
+        lcp: "3.6 s",
+        tbt: "80 ms",
+        cls: "0",
+      },
+      note: "Audited with Google Lighthouse on the authorized hosted mirror (concept-cosmoenergy.vercel.app); production Iranian domain remains confidential.",
     },
+    featureShowcase: [
+      {
+        id: "cosmosolar-solutions",
+        title: "Custom Line-Art Residential & Commercial Solutions Grid",
+        uxTag: "VECTOR DESIGN SYSTEM",
+        src: "/images/case-studies/features/cosmosolar-feat-1-solutions.webp",
+        alt: "CosmoSolar custom line-art card grid with electric lime icon anchors",
+        rationale:
+          "Pairs crisp architectural solar line illustrations with bright lime badge anchors so residential and industrial buyers scan offerings without dense technical jargon.",
+      },
+      {
+        id: "cosmosolar-benefits",
+        title: "Interactive Solar ROI Benefits Split Panel",
+        uxTag: "INTERACTIVE ACCORDION UX",
+        src: "/images/case-studies/features/cosmosolar-feat-2-benefits.webp",
+        alt: "CosmoSolar Why Solar Energy is a Smart Long-Term Investment interactive list",
+        rationale:
+          "Combines progressive-disclosure benefit rows (Lower Electricity Bills, Government Incentives, Energy Independence) with real solar site-inspection photography.",
+      },
+      {
+        id: "cosmosolar-steps",
+        title: "Sticky 4-Step Consultation-to-Activation Roadmap",
+        uxTag: "CONVERSION CLARITY",
+        src: "/images/case-studies/features/cosmosolar-feat-3-steps.webp",
+        alt: "CosmoSolar From Consultation to Clean Energy in 4 Simple Steps UI",
+        rationale:
+          "Reduces high-ticket solar purchase anxiety by splitting the onboarding journey into four numbered steps alongside a sticky explainer column.",
+      },
+    ],
     resultsAchieved: [
       {
         category: "Measured Website Engineering Telemetry",

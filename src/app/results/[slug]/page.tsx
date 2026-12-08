@@ -192,11 +192,11 @@ export default async function ResultDetailPage({
                 CASE STUDY {res.num} / {String(RESULTS.length).padStart(2, "0")} · {res.packageUsed}
               </span>
             </div>
-            <h1 className="text-4xl sm:text-6xl lg:text-7xl font-tight font-semibold text-[#F8F8F5] tracking-tight leading-[0.98] mt-3">
-              {res.client}
+            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-tight font-semibold text-[#F8F8F5] tracking-tight leading-[1.04] mt-3">
+              {res.client}: {res.headline}
             </h1>
-            <p className="mt-5 text-lg sm:text-xl text-white/85 font-tight font-medium max-w-2xl leading-relaxed">
-              {res.headline}
+            <p className="mt-5 text-base sm:text-lg text-white/80 font-sans max-w-2xl leading-relaxed">
+              {res.summary}
             </p>
 
             {/* Spec Highlights */}

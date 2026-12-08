@@ -166,7 +166,7 @@ export function PortfolioShowcase() {
             <div className="px-6 py-4 border-t border-white/[0.08] flex items-center justify-between text-xs font-mono">
               {item.isComingSoon ? (
                 <Link
-                  href="/book?type=audit"
+                  href="/book"
                   className="text-[#D4F542] hover:underline font-semibold inline-flex items-center gap-1.5"
                 >
                   <span>Request Private Demo</span>

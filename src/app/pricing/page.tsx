@@ -240,16 +240,25 @@ export default function PricingPage() {
             },
           },
           {
-            "@type": "Service",
-            "@id": "https://technaviatechnology.com/pricing#custom-growth-systems",
-            "name": "Custom Growth Systems (SEO + AI Visibility + Website + AI Automation)",
-            "description":
-              "Custom-scoped solutions combining SEO, AEO, GEO, website development, AI agents, lead qualification, CRM/API integrations, and workflow automation.",
+            "@type": "Offer",
+            "@id": "https://technaviatechnology.com/pricing#offer-custom-growth-systems",
+            "name": "Custom Growth Systems",
             "url": "https://technaviatechnology.com/pricing#custom-growth-systems",
-            "provider": {
+            "seller": {
               "@id": "https://technaviatechnology.com/#organization",
             },
-            "areaServed": "Worldwide",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://technaviatechnology.com/pricing#custom-growth-systems",
+              "name": "Custom Growth Systems (SEO + AI Visibility + Website + AI Automation)",
+              "description":
+                "Custom-scoped solutions combining SEO, AEO, GEO, website development, AI agents, lead qualification, CRM/API integrations, and workflow automation.",
+              "url": "https://technaviatechnology.com/pricing#custom-growth-systems",
+              "provider": {
+                "@id": "https://technaviatechnology.com/#organization",
+              },
+              "areaServed": "Worldwide",
+            },
           },
         ],
       },

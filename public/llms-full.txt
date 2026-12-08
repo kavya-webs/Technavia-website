@@ -48,6 +48,8 @@ We prioritize sustainable search visibility and clear, conversion-focused web ex
 
 - [Services Overview](https://technaviatechnology.com/services): Overview of the flagship Search Growth Partnership alongside standalone Website Development and AI & Workflow Automation.
 - [How We Work](https://technaviatechnology.com/process): Discovery, foundations, monthly Search Growth rhythm, and supporting project alignment.
+- [Industries Served](https://technaviatechnology.com/industries): Digital growth, web builds, and automation tailored for B2B SaaS, D2C e-commerce, agencies, healthcare clinics, and service businesses.
+- [Technology & Measurement Stack](https://technaviatechnology.com/tools): Technical architecture, Core Web Vitals telemetry, Schema.org graph engineering, and repeatable AI search checks.
 - [Insights & Guides](https://technaviatechnology.com/blogs): Plain-English articles on SEO, AEO, GEO, websites, and practical workflows.
 - [About Technavia Technology](https://technaviatechnology.com/about): Studio background, Surat India headquarters, and practical operating principles.
 - [Discuss Your Growth Goals](https://technaviatechnology.com/book): Consultation and project brief intake form.

@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { CheckCircle2, AlertCircle } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { BookSection } from "@/components/sections/BookSection";
-import { BreadcrumbJsonLd, FaqJsonLd } from "@/components/seo/JsonLd";
+import { BreadcrumbJsonLd, CaseStudyJsonLd, FaqJsonLd } from "@/components/seo/JsonLd";
 import { CaseStudyStickySidebar } from "@/components/results/CaseStudyStickySidebar";
 import { EvidenceScreenshotFrame } from "@/components/results/EvidenceScreenshotFrame";
 import { CaseStudyTrustSection } from "@/components/results/CaseStudyTrustSection";
@@ -21,11 +21,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const res = RESULTS.find((r) => r.id === slug);
   if (!res) return { title: "Result Not Found" };
 
-  const ogTitle = `${res.client} | Technavia Technology Selected Work`;
-  const description = `${res.headline} Built with ${res.workflowUsed} for ${res.industry}.`;
+  const ogTitle = `${res.client}: ${res.headline} | Technavia Technology`;
+  const description = res.summary || `${res.headline} Built with ${res.workflowUsed} for ${res.industry}.`;
 
   return {
-    title: `${res.client} — ${res.packageUsed}`,
+    title: `${res.client}: ${res.headline}`,
     description,
     alternates: {
       canonical: `https://technaviatechnology.com/results/${slug}`,
@@ -146,8 +146,18 @@ export default async function ResultDetailPage({
         items={[
           { name: "Home", item: "/" },
           { name: "Selected Work", item: "/results" },
-          { name: res.client, item: `/results/${res.id}` },
+          { name: `${res.client} (${res.category})`, item: `/results/${res.id}` },
         ]}
+      />
+      <CaseStudyJsonLd
+        slug={res.id}
+        headline={`${res.client}: ${res.headline}`}
+        description={res.summary}
+        image={res.previewImg}
+        category={res.category}
+        industry={res.industry}
+        datePublished="2026-12-03"
+        dateModified="2026-12-08"
       />
       <FaqJsonLd
         pageUrl={`https://technaviatechnology.com/results/${res.id}`}

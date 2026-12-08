@@ -186,6 +186,33 @@ export function BreadcrumbJsonLd({
   );
 }
 
+const MONTH_INDEX: Record<string, string> = {
+  january: "01",
+  february: "02",
+  march: "03",
+  april: "04",
+  may: "05",
+  june: "06",
+  july: "07",
+  august: "08",
+  september: "09",
+  october: "10",
+  november: "11",
+  december: "12",
+};
+
+function toIsoDate(dateInput?: string): string | undefined {
+  if (!dateInput) return undefined;
+  const trimmed = dateInput.trim();
+  if (/^\d{4}-\d{2}-\d{2}/.test(trimmed)) return trimmed;
+  const parts = trimmed.split(/\s+/);
+  if (parts.length === 2 && /^\d{4}$/.test(parts[1])) {
+    const month = MONTH_INDEX[parts[0].toLowerCase()];
+    if (month) return `${parts[1]}-${month}-01`;
+  }
+  return trimmed;
+}
+
 export function ArticleJsonLd({
   title,
   excerpt,
@@ -210,14 +237,18 @@ export function ArticleJsonLd({
   if (isDraft) return null;
 
   const pageUrl = `https://technaviatechnology.com/blogs/${slug}`;
+  const isoPublished = toIsoDate(datePublished);
+  const isoModified = toIsoDate(dateModified);
   const schema = {
     "@context": "https://schema.org",
     "@type": schemaType,
+    "@id": `${pageUrl}#article`,
     "headline": title,
     "description": excerpt,
-    "datePublished": datePublished,
-    ...(dateModified ? { "dateModified": dateModified } : {}),
+    ...(isoPublished ? { "datePublished": isoPublished } : {}),
+    ...(isoModified ? { "dateModified": isoModified } : {}),
     "url": pageUrl,
+    "inLanguage": "en",
     "image": coverImage.startsWith("http")
       ? coverImage
       : `https://technaviatechnology.com${coverImage}`,
@@ -227,12 +258,73 @@ export function ArticleJsonLd({
       "url": "https://technaviatechnology.com",
     },
     "publisher": {
-      "@type": "Organization",
-      "name": "Technavia Technology",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://technaviatechnology.com/logo.png",
-      },
+      "@id": "https://technaviatechnology.com/#organization",
+    },
+    "isPartOf": {
+      "@id": "https://technaviatechnology.com/#website",
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": pageUrl,
+    },
+  };
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+    />
+  );
+}
+
+export function CaseStudyJsonLd({
+  slug,
+  headline,
+  description,
+  image,
+  category,
+  industry,
+  datePublished,
+  dateModified,
+}: {
+  slug: string;
+  headline: string;
+  description: string;
+  image: string;
+  category: string;
+  industry: string;
+  datePublished?: string;
+  dateModified?: string;
+}) {
+  const pageUrl = `https://technaviatechnology.com/results/${slug}`;
+  const isoPublished = toIsoDate(datePublished);
+  const isoModified = toIsoDate(dateModified);
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": `${pageUrl}#casestudy`,
+    "headline": headline,
+    "description": description,
+    "url": pageUrl,
+    "inLanguage": "en",
+    "articleSection": category,
+    "about": {
+      "@type": "Thing",
+      "name": industry,
+    },
+    ...(isoPublished ? { "datePublished": isoPublished } : {}),
+    ...(isoModified ? { "dateModified": isoModified } : {}),
+    "image": image.startsWith("http")
+      ? image
+      : `https://technaviatechnology.com${image}`,
+    "author": {
+      "@id": "https://technaviatechnology.com/#organization",
+    },
+    "publisher": {
+      "@id": "https://technaviatechnology.com/#organization",
+    },
+    "isPartOf": {
+      "@id": "https://technaviatechnology.com/#website",
     },
     "mainEntityOfPage": {
       "@type": "WebPage",

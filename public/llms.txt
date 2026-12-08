@@ -38,7 +38,10 @@ We help businesses improve online search visibility, AI answer clarity, website 
 - [Discuss Your Growth Goals](https://technaviatechnology.com/book): Share your website URL (optional) and growth priorities to explore the right scope.
 - [Contact Technavia Technology](https://technaviatechnology.com/contact): Direct enquiries via inquiry@technaviatechnology.com or +91 7048617190 (Surat, Gujarat, India).
 - [How We Work](https://technaviatechnology.com/process): How monthly Search Growth Partnerships align with standalone web and automation projects.
+- [Industries Served](https://technaviatechnology.com/industries): B2B SaaS, D2C e-commerce, professional & financial services, agencies, clinics, and real estate teams served globally.
+- [Technology & Measurement Stack](https://technaviatechnology.com/tools): Next.js, Schema.org, Ahrefs, Search Console, Core Web Vitals telemetry, and AI visibility prompt auditing.
 - [Frequently Asked Questions (55 Answers)](https://technaviatechnology.com/faq): Plain-English answers on SEO, AEO, GEO, websites, workflow automation, and working with Technavia.
+- [XML Sitemap](https://technaviatechnology.com/sitemap.xml): Machine-readable index of all canonical indexable pages on technaviatechnology.com.
 - [Technavia Technology on LinkedIn](https://www.linkedin.com/company/technavia-technology/): Official LinkedIn company profile.
 - [Technavia Technology on Crunchbase](https://www.crunchbase.com/organization/technavia-b25e): Official Crunchbase organization profile.
 - [Technavia Technology on Clutch](https://clutch.co/profile/technavia-technology): B2B profile on Clutch.

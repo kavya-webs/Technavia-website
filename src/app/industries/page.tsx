@@ -7,9 +7,11 @@ import { BookSection } from "@/components/sections/BookSection";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Industries We Work With — Search Growth & Web Systems",
+  title: {
+    absolute: "Industries We Serve: B2B, SaaS & D2C | Technavia",
+  },
   description:
-    "See how Technavia Technology helps service businesses, B2B teams, clinics, real estate groups, and e-commerce brands improve search visibility and enquiries.",
+    "How Technavia helps B2B teams, clinics, real estate groups, agencies, and D2C stores improve Google SEO, AI visibility, and enquiries.",
   alternates: {
     canonical: "https://technaviatechnology.com/industries",
   },

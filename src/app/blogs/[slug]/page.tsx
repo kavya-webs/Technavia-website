@@ -19,7 +19,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     : `https://technaviatechnology.com${post.coverImage}`;
 
   return {
-    title: post.title,
+    title: {
+      absolute:
+        post.title.length <= 44
+          ? `${post.title} | Technavia`
+          : post.title,
+    },
     description: post.excerpt,
     alternates: {
       canonical: `https://technaviatechnology.com/blogs/${slug}`,

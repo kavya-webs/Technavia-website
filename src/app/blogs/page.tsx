@@ -3,13 +3,15 @@ import { Metadata } from "next";
 import { SubpageHero } from "@/components/sections/SubpageHero";
 import { BookSection } from "@/components/sections/BookSection";
 import { BlogExplorer } from "@/components/sections/BlogExplorer";
-import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
+import { BreadcrumbJsonLd, WebPageJsonLd } from "@/components/seo/JsonLd";
 import { ARTICLES } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Insights — Practical Guides on SEO, AEO, GEO & Websites",
+  title: {
+    absolute: "SEO, AEO & AI Visibility Articles | Technavia",
+  },
   description:
-    "Practical guides and plain-English articles from Technavia Technology on Google SEO, Answer Engine Optimization, Generative Engine Optimization, websites, and automation.",
+    "Plain-English guides and articles on SEO and AI visibility, Answer Engine Optimization (AEO), GEO, core web vitals, and workflow automation.",
   alternates: {
     canonical: "https://technaviatechnology.com/blogs",
   },
@@ -46,6 +48,12 @@ export default function BlogsPage() {
           { name: "Insights", item: "/blogs" },
         ]}
       />
+      <WebPageJsonLd
+        url="https://technaviatechnology.com/blogs"
+        name="SEO, AEO & AI Visibility Articles | Technavia"
+        description="Plain-English guides and articles on SEO and AI visibility, Answer Engine Optimization (AEO), GEO, core web vitals, and workflow automation."
+        pageType="CollectionPage"
+      />
       {/* Hero Header with Background Photography & Visual Parity */}
       <SubpageHero
         pageName="INSIGHTS"
@@ -57,7 +65,7 @@ export default function BlogsPage() {
         wireframeNumber="04"
         badgeText="PRACTICAL GUIDES"
         statusPills={[
-          { text: "8 GUIDES PUBLISHED", variant: "brass" },
+          { text: `${ARTICLES.length} GUIDES PUBLISHED`, variant: "brass" },
           { text: "SEO · AEO · GEO", variant: "ghost" },
         ]}
         primaryCta={{ label: "Discuss Your Growth Goals", href: "/book" }}

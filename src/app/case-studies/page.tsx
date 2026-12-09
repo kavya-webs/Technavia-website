@@ -6,9 +6,11 @@ import { BookSection } from "@/components/sections/BookSection";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Case Studies — SEO & Website Development Results",
+  title: {
+    absolute: "Case Studies: SEO & Web Development | Technavia",
+  },
   description:
-    "Inspect Technavia Technology's SEO and Website Development case studies across Seravolve (Web + SEO), TGmedia (Web + SEO), and CosmoSolar (Website Development).",
+    "Inspect Technavia SEO and Website Development case studies across Seravolve (Web + SEO), TGmedia (Web + SEO), and CosmoSolar.",
   alternates: {
     canonical: "https://technaviatechnology.com/case-studies",
   },

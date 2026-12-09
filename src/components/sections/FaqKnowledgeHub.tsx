@@ -10,8 +10,8 @@ export interface FaqKnowledgeHubProps {
   clusters: FaqCluster[];
 }
 
-const FILTER_TABS: Array<{ id: "all" | FaqCategoryId; label: string }> = [
-  { id: "all", label: "All (55)" },
+const BASE_FILTER_TABS: Array<{ id: "all" | FaqCategoryId; label: string }> = [
+  { id: "all", label: "All" },
   { id: "about-technavia", label: "About Technavia" },
   { id: "web-design-ecommerce", label: "Websites & Storefronts" },
   { id: "google-seo", label: "Google SEO" },
@@ -19,11 +19,11 @@ const FILTER_TABS: Array<{ id: "all" | FaqCategoryId; label: string }> = [
   { id: "b2b-ai-automations", label: "AI & Workflow Automation" },
 ];
 
-const MARKDOWN_LINK_REGEX = /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g;
+const MARKDOWN_LINK_REGEX = /\[([^\]]+)\]\(((?:https?:\/\/|\/)[^\s)]+)\)/g;
 
 /**
- * Renders inline Markdown citation links (`[Label](https://...)`) inside answers
- * as clean accessible external anchor links without altering the dark-tech theme.
+ * Renders inline Markdown links (`[Label](https://...)` and `[Label](/path)`) inside answers
+ * as clean accessible external anchors or Next.js internal links without altering the dark-tech theme.
  */
 function renderAnswerWithLinks(answer: string): React.ReactNode {
   const parts: React.ReactNode[] = [];
@@ -37,17 +37,29 @@ function renderAnswerWithLinks(answer: string): React.ReactNode {
 
     const label = match[1];
     const href = match[2];
-    parts.push(
-      <a
-        key={`${href}-${matchIndex}`}
-        href={href}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="text-[#D4F542] underline decoration-[#D4F542]/45 underline-offset-4 hover:decoration-[#D4F542] transition-colors"
-      >
-        {label}
-      </a>
-    );
+    if (href.startsWith("/")) {
+      parts.push(
+        <Link
+          key={`${href}-${matchIndex}`}
+          href={href}
+          className="text-[#D4F542] underline decoration-[#D4F542]/45 underline-offset-4 hover:decoration-[#D4F542] transition-colors"
+        >
+          {label}
+        </Link>
+      );
+    } else {
+      parts.push(
+        <a
+          key={`${href}-${matchIndex}`}
+          href={href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-[#D4F542] underline decoration-[#D4F542]/45 underline-offset-4 hover:decoration-[#D4F542] transition-colors"
+        >
+          {label}
+        </a>
+      );
+    }
 
     lastIndex = matchIndex + match[0].length;
   }
@@ -127,7 +139,7 @@ export function FaqKnowledgeHub({ clusters }: FaqKnowledgeHubProps) {
               type="search"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search 55 answers by keyword (e.g. Search Growth, AEO, GEO, website speed, CRM)..."
+              placeholder={`Search ${totalQuestions} answers by keyword (e.g. Search Growth, AEO, GEO, AI visibility, CRM)...`}
               aria-label="Filter frequently asked questions by keyword"
               className="w-full bg-[#0B0D10] border border-white/[0.1] focus:border-[#D4F542]/60 rounded-2xl pl-11 pr-11 py-3.5 text-sm sm:text-base text-[#F8F8F5] placeholder:text-[#A8B0BC]/70 outline-none transition-colors"
             />
@@ -149,8 +161,9 @@ export function FaqKnowledgeHub({ clusters }: FaqKnowledgeHubProps) {
             aria-label="Filter FAQs by topic category"
             className="flex flex-wrap items-center gap-2.5"
           >
-            {FILTER_TABS.map((tab) => {
+            {BASE_FILTER_TABS.map((tab) => {
               const isActive = selectedCategory === tab.id;
+              const label = tab.id === "all" ? `All (${totalQuestions})` : tab.label;
               return (
                 <button
                   key={tab.id}
@@ -163,7 +176,7 @@ export function FaqKnowledgeHub({ clusters }: FaqKnowledgeHubProps) {
                       : "bg-white/[0.03] text-[#A8B0BC] border-white/[0.1] hover:text-[#F8F8F5] hover:border-white/[0.22]"
                   }`}
                 >
-                  {tab.label}
+                  {label}
                 </button>
               );
             })}

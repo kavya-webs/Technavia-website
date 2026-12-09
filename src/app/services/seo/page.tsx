@@ -11,9 +11,11 @@ import { ServiceRelatedStrip } from "@/components/sections/ServiceRelatedStrip";
 import { AdHeaderBar } from "@/components/ui/AdHeaderBar";
 
 export const metadata: Metadata = {
-  title: "Search Growth Partnership — Monthly SEO, AEO & GEO Services",
+  title: {
+    absolute: "Professional SEO & AI Visibility Services | Technavia",
+  },
   description:
-    "Technavia Technology's flagship monthly Search Growth Partnership combining SEO, AEO, and GEO tailored to your competition, website, market, and commercial goals.",
+    "Professional SEO, AEO & GEO agency services helping websites rank on Google, clarify entities, and improve AI search visibility.",
   alternates: {
     canonical: "https://technaviatechnology.com/services/seo",
   },
@@ -112,6 +114,16 @@ const SEO_FAQS = [
     answer:
       "Yes. All content updates, page structures, schema markup, and improvements published on your domain belong to your business.",
   },
+  {
+    question: "What does Technavia's SEO and AI visibility audit cover?",
+    answer:
+      "Our baseline audit inspects indexation hygiene, robots.txt and AI crawler permissions, heading and metadata pixel limits, Schema.org entity graphs, search-intent gaps on core service pages, off-site entity consistency, and a repeatable benchmark across buyer prompts in ChatGPT, Gemini, and Perplexity.",
+  },
+  {
+    question: "Why work with an integrated SEO and AI visibility agency instead of separate vendors?",
+    answer:
+      "Google AI Overviews and standalone AI search engines rely heavily on crawlable site architecture, topical depth, and entity consistency that overlap directly with traditional technical SEO. Running them inside one monthly Search Growth Partnership prevents duplicated content work and conflicting site changes.",
+  },
 ];
 
 export default function SeoServicePage() {
@@ -202,7 +214,15 @@ export default function SeoServicePage() {
             </h1>
 
             <p className="text-sm sm:text-lg text-[#F2F3EE]/80 leading-relaxed font-sans max-w-2xl">
-              Our monthly Search Growth Partnership helps your business become easier to find on Google and easier to understand and cite inside ChatGPT, Gemini, and Perplexity—scoped honestly around your market, competition, and website.
+              As a focused SEO and AI visibility agency, Technavia delivers professional SEO &amp; AI visibility services that strengthen Google organic performance and SEO and AI engine visibility for websites across ChatGPT, Gemini, and Perplexity. Compare{" "}
+              <Link href="/pricing" className="text-[#D4F542] underline decoration-[#D4F542]/45 underline-offset-4 hover:text-white transition-colors">
+                monthly plans starting at ₹25,000/month
+              </Link>{" "}
+              or explore our{" "}
+              <Link href="/tools" className="text-[#D4F542] underline decoration-[#D4F542]/45 underline-offset-4 hover:text-white transition-colors">
+                audit &amp; telemetry stack
+              </Link>
+              .
             </p>
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-1">
@@ -359,6 +379,20 @@ export default function SeoServicePage() {
             >
               View Our Work →
             </Link>
+          </div>
+          <div className="flex flex-wrap items-center justify-between gap-4 pt-2 text-xs font-mono text-[#A8B0BC]">
+            <span>Looking for plain-English methodology or pricing?</span>
+            <div className="flex flex-wrap items-center gap-4">
+              <Link href="/pricing" className="text-[#D4F542] hover:underline">
+                Compare Monthly Pricing →
+              </Link>
+              <Link href="/blogs/brand-tracking-chatgpt-perplexity-gemini" className="hover:text-[#D4F542] transition-colors">
+                AI Brand Tracking Guide →
+              </Link>
+              <Link href="/faq" className="hover:text-[#D4F542] transition-colors">
+                Browse 63 FAQs →
+              </Link>
+            </div>
           </div>
         </div>
       </section>

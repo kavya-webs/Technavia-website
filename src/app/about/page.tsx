@@ -5,12 +5,14 @@ import { SubpageHero } from "@/components/sections/SubpageHero";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { ReviewsSection } from "@/components/sections/ReviewsSection";
 import { BookSection } from "@/components/sections/BookSection";
-import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
+import { BreadcrumbJsonLd, WebPageJsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
-  title: "About Technavia Technology — Surat Search Growth & Web Partner",
+  title: {
+    absolute: "About Technavia Technology | Surat Search & Web",
+  },
   description:
-    "Technavia Technology is a Surat, Gujarat, India-based digital growth partner helping Indian and international businesses grow through Search Growth Partnerships, Website Development, and AI Automation.",
+    "Technavia Technology is a Surat, India digital partner helping businesses improve Google SEO, AI visibility, website conversion, and workflows.",
   alternates: {
     canonical: "https://technaviatechnology.com/about",
   },
@@ -46,6 +48,12 @@ export default function AboutPage() {
           { name: "Home", item: "/" },
           { name: "About", item: "/about" },
         ]}
+      />
+      <WebPageJsonLd
+        url="https://technaviatechnology.com/about"
+        name="About Technavia Technology | Surat Search & Web"
+        description="Technavia Technology is a Surat, India digital partner helping businesses improve Google SEO, AI visibility, website conversion, and workflows."
+        pageType="AboutPage"
       />
       {/* Hero */}
       <SubpageHero

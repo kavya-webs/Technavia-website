@@ -6,7 +6,9 @@ import { BookSection } from "@/components/sections/BookSection";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Portfolio — Production Websites & Concept Demonstrations",
+  title: {
+    absolute: "Portfolio: Live Websites & Builds | Technavia",
+  },
   description:
     "Browse live production websites and concept demonstrations built by Technavia Technology for search clarity, speed, and customer enquiries.",
   alternates: {

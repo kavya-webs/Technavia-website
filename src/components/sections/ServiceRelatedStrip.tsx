@@ -16,19 +16,19 @@ interface RelatedLinkItem {
 const SERVICE_RELATED_LINKS: Record<ServiceGuideKey, RelatedLinkItem[]> = {
   seo: [
     {
-      tag: "AEO & GEO GUIDE",
-      label: "How AEO & GEO help buyers find and trust your brand in AI search",
-      href: "/blogs/ranking-in-chatgpt-perplexity",
+      tag: "SEO VS AI VISIBILITY",
+      label: "Compare traditional SEO and AI visibility side by side",
+      href: "/blogs/seo-vs-ai-visibility",
     },
     {
       tag: "ENTITY CLARITY",
-      label: "Entity SEO & Structured Data: Making Your Brand Clear to Search & AI",
+      label: "Entity SEO: Increase Brand Visibility With Connected Schema",
       href: "/blogs/entity-graph-optimization-geo",
     },
     {
-      tag: "SELECTED WORK",
-      label: "Explore Client Breakdowns & Live Website Examples",
-      href: "/case-studies",
+      tag: "AUDIT CHECKLIST",
+      label: "Run Our 7-Point SEO & AI Visibility Audit Checklist",
+      href: "/blogs/seo-and-ai-visibility-strategy-checklist",
     },
   ],
   "web-development": [

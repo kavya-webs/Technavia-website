@@ -5,9 +5,11 @@ import { BookForm } from "./BookForm";
 import { CheckCircle2, ShieldCheck, Clock, Code2 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Discuss Your Growth Goals — Consultation & Project Brief",
+  title: {
+    absolute: "Discuss Your Growth Goals | Technavia Consultation",
+  },
   description:
-    "Schedule an initial growth conversation with Technavia Technology. Review your Google search visibility, AI answer presence (AEO/GEO), website conversion, and workflow needs.",
+    "Book a growth consultation with Technavia to review Google SEO, AI answer visibility (AEO/GEO), website conversion, and workflows.",
   alternates: {
     canonical: "https://technaviatechnology.com/book",
   },

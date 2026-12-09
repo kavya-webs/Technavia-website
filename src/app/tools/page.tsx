@@ -9,9 +9,11 @@ import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { TOOLS } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Technology & Measurement Stack — Search, Web & Automation Tools",
+  title: {
+    absolute: "SEO Audit & AI Visibility Tool Stack | Technavia",
+  },
   description:
-    "The web frameworks, search consoles, structured data workflows, and automation tooling Technavia selects based on each client engagement.",
+    "Inspect the search consoles, web frameworks, structured data formats, and AI visibility audit workflows Technavia selects per engagement.",
   alternates: {
     canonical: "https://technaviatechnology.com/tools",
   },
@@ -123,6 +125,32 @@ export default function ToolsPage() {
               </div>
             </div>
           ))}
+        </div>
+
+        {/* Contextual Bridge to SEO/AI Visibility Services & Guides */}
+        <div className="p-6 sm:p-8 rounded-3xl bg-[#14161A] border border-white/[0.1] flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div className="flex flex-col gap-2 max-w-2xl">
+            <span className="text-[11px] font-mono uppercase tracking-[0.16em] text-[#D4F542] font-semibold">
+              AUDIT &amp; VISIBILITY METHODOLOGY
+            </span>
+            <p className="text-sm sm:text-base text-[#A8B0BC] font-sans leading-relaxed">
+              We use these diagnostic tools to run baseline SEO &amp; AI visibility audits, verify structured data, and benchmark buyer prompts across ChatGPT, Perplexity, and Gemini without guessing.
+            </p>
+          </div>
+          <div className="flex flex-wrap items-center gap-3 shrink-0">
+            <Link
+              href="/services/seo"
+              className="px-5 py-2.5 rounded-xl bg-[#D4F542] text-[#0B0D10] font-mono text-xs font-semibold uppercase tracking-wider hover:bg-[#e1fa6c] transition-colors"
+            >
+              SEO &amp; AI Visibility Services →
+            </Link>
+            <Link
+              href="/blogs/brand-tracking-chatgpt-perplexity-gemini"
+              className="px-5 py-2.5 rounded-xl bg-white/[0.06] border border-white/[0.12] text-[#F8F8F5] hover:border-[#D4F542] font-mono text-xs uppercase tracking-wider transition-colors"
+            >
+              Brand Tracking Guide →
+            </Link>
+          </div>
         </div>
       </section>
 

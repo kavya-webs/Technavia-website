@@ -2,13 +2,15 @@ import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
 import { SubpageHero } from "@/components/sections/SubpageHero";
-import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
+import { BreadcrumbJsonLd, WebPageJsonLd } from "@/components/seo/JsonLd";
 import { ContactForm } from "./ContactForm";
 
 export const metadata: Metadata = {
-  title: "Contact Technavia Technology — Discuss Your Growth Goals",
+  title: {
+    absolute: "Contact Technavia Technology | Discuss Growth",
+  },
   description:
-    "Write directly to Technavia Technology in Surat, Gujarat, India. Discuss monthly Search Growth Partnerships (SEO, AEO & GEO), Website Development, or AI Automation.",
+    "Write to Technavia in Surat, India to discuss Search Growth (SEO, AEO & GEO), Website Development, or workflow automation.",
   alternates: {
     canonical: "https://technaviatechnology.com/contact",
   },
@@ -44,6 +46,12 @@ export default function ContactPage() {
           { name: "Home", item: "/" },
           { name: "Contact", item: "/contact" },
         ]}
+      />
+      <WebPageJsonLd
+        url="https://technaviatechnology.com/contact"
+        name="Contact Technavia Technology | Discuss Growth"
+        description="Write directly to Technavia Technology in Surat, India to discuss Search Growth Partnerships (SEO, AEO & GEO), Website Development, or automation."
+        pageType="ContactPage"
       />
       {/* Subpage Hero with Photographic Background & Split-Line Animation */}
       <SubpageHero

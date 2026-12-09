@@ -9,9 +9,11 @@ import { SeoBeforeAfterProof } from "@/components/sections/SeoBeforeAfterProof";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Selected Work & Case Studies — SEO, AEO, GEO & Websites",
+  title: {
+    absolute: "Selected Work & Case Studies | Technavia Technology",
+  },
   description:
-    "Inspect selected work from Technavia Technology across Search Growth (SEO, AEO & GEO), Website Development, and live builds like Seravolve, TGmedia, and CosmoSolar.",
+    "Inspect selected SEO, AEO, GEO, and Website Development case studies across Seravolve, TGmedia, and CosmoSolar.",
   alternates: {
     canonical: "https://technaviatechnology.com/results",
   },

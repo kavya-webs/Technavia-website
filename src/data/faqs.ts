@@ -300,7 +300,7 @@ export const FAQ_CLUSTERS: FaqCluster[] = [
     clusterNum: "04",
     title: "Answer Engine Optimization (AEO) & GEO",
     shortLabel: "AEO & GEO (AI Search)",
-    rangeLabel: "Q35–Q44",
+    rangeLabel: "Q35–Q52",
     relatedServiceHref: "/services/seo",
     relatedServiceLabel: "Learn About Search Growth (SEO, AEO & GEO) →",
     items: [
@@ -330,7 +330,7 @@ export const FAQ_CLUSTERS: FaqCluster[] = [
         num: 38,
         question: "How does Technavia test and measure AI search visibility honestly?",
         answer:
-          "As part of our Search Growth Partnership, we run recurring visibility checks using a consistent, buyer-relevant prompt set tailored to your services and markets. Tracking that same prompt set over time shows how accurately AI engines describe your business, which competitors appear, and what clarity gaps still exist.",
+          "As part of our [Search Growth Partnership](/services/seo), we run recurring visibility checks using a consistent, buyer-relevant prompt set tailored to your services and markets. Tracking that same prompt set over time shows how accurately AI engines describe your business, which competitors appear, and what clarity gaps still exist. You can read our methodology in [our AI brand-tracking guide](/blogs/brand-tracking-chatgpt-perplexity-gemini).",
       },
       {
         id: "q39",
@@ -351,7 +351,7 @@ export const FAQ_CLUSTERS: FaqCluster[] = [
         num: 41,
         question: "What role do Schema markup and structured data play in AEO and GEO?",
         answer:
-          "Structured data (such as Organization, Service, Article, and FAQ schema) provides explicit machine-readable context about your company name, location, services, and question-answer pairs. While schema alone does not force rankings, clean accurate markup removes ambiguity for crawlers and automated systems.",
+          "Structured data (such as Organization, Service, Article, and FAQ schema) provides explicit machine-readable context about your company name, location, services, and question-answer pairs. Google notes that structured data alone does not guarantee AI citations, so it works best alongside clear visible page copy.",
       },
       {
         id: "q42",
@@ -374,6 +374,62 @@ export const FAQ_CLUSTERS: FaqCluster[] = [
         answer:
           "Not at all. Buyers in clinics, legal and advisory firms, real estate, B2B services, manufacturing, and e-commerce increasingly ask conversational comparison questions in Google AI search and chat assistants before ever shortlisting providers.",
       },
+      {
+        id: "q45",
+        num: 45,
+        question: "How can I make my website visible in ChatGPT and other AI search engines?",
+        answer:
+          "Make sure search and AI crawlers (such as OAI-SearchBot and PerplexityBot) are not blocked unintentionally in robots.txt, serve key content in readable server-rendered HTML, structure your service pages around plain-English questions buyers actually ask, and keep your brand profile consistent across LinkedIn, directories, and industry mentions. Explore our [AI search guide](/blogs/ranking-in-chatgpt-perplexity) for details.",
+      },
+      {
+        id: "q46",
+        num: 46,
+        question: "Can a website rank on Google but remain invisible in AI-generated answers?",
+        answer:
+          "Yes. High rankings for isolated Google keywords do not automatically translate into AI answer citations. Generative systems often break a broad prompt into several hidden sub-questions and prefer sources with direct definitions, clear entity attribution, visible proof or citations, and third-party corroboration outside your own domain.",
+      },
+      {
+        id: "q47",
+        num: 47,
+        question: "How can I check whether ChatGPT or Perplexity mentions my business?",
+        answer:
+          "Use an objective, unbranded prompt set representing how buyers actually look for vendors—for instance comparing categories, service regions, or specific problems rather than typing your own brand name. Test regularly across ChatGPT Search, Perplexity, Gemini, and Google AI Overviews and log mentions, citations, and accuracy.",
+      },
+      {
+        id: "q48",
+        num: 48,
+        question: "What is the difference between AI visibility tracking tools and traditional SEO tracking tools?",
+        answer:
+          "Traditional SEO tools measure search engine ranking positions, impressions, clicks, backlinks, and crawl issues in Google. AI visibility trackers focus on running scheduled prompts across models like ChatGPT, Perplexity, and Gemini to log brand share of voice, sentiment, and cited source URLs.",
+      },
+      {
+        id: "q49",
+        num: 49,
+        question: "How does entity SEO help AI platforms understand a business?",
+        answer:
+          "Entity SEO defines your company as an unambiguous organization—connecting your exact name, location, core services, and verified third-party profiles through clear copy and linked Schema.org identifiers. That prevents AI models from confusing similarly named companies or fabricating inaccurate details. See our [Entity SEO guide](/blogs/entity-graph-optimization-geo).",
+      },
+      {
+        id: "q50",
+        num: 50,
+        question: "What should an SEO and AI visibility audit include?",
+        answer:
+          "A thorough audit evaluates technical crawlability and Core Web Vitals, crawler access in robots.txt and CDNs, sitemap and canonical hygiene, search-intent gaps on key service pages, Schema.org `@id` connectivity, entity consistency across external directories, and baseline checks against buyer prompts.",
+      },
+      {
+        id: "q51",
+        num: 51,
+        question: "How often should businesses audit their SEO and AI visibility?",
+        answer:
+          "Run a comprehensive technical, content, and entity audit quarterly or before major site updates, alongside lighter monthly checks on Search Console trends, newly published pages, and consistent AI prompt benchmarks.",
+      },
+      {
+        id: "q52",
+        num: 52,
+        question: "How can a small business improve its visibility in AI search without a large enterprise budget?",
+        answer:
+          "Start by fixing foundational crawl blocks, writing crystal-clear service pages that name who you serve and where you operate, answering real customer pricing and process questions plainly, and updating core directories like Google Business Profile, LinkedIn, and Clutch before investing in specialized enterprise tracking software. Review our [monthly pricing plans](/pricing) to see structured small-to-mid-market options.",
+      },
     ],
   },
   {
@@ -381,83 +437,83 @@ export const FAQ_CLUSTERS: FaqCluster[] = [
     clusterNum: "05",
     title: "AI & Workflow Automation",
     shortLabel: "AI & Workflow Automation",
-    rangeLabel: "Q45–Q55",
+    rangeLabel: "Q53–Q63",
     relatedServiceHref: "/services/ai-automations",
     relatedServiceLabel: "Explore AI & Workflow Automation →",
     items: [
       {
-        id: "q45",
-        num: 45,
+        id: "q53",
+        num: 53,
         question: "What does Technavia build under AI & Workflow Automation?",
         answer:
           "We design practical lead-handling and operational workflows that remove repetitive manual tasks—such as routing website enquiries cleanly into your CRM, sending structured internal team notifications, preparing prompt follow-up responses, assisting with qualification steps, and keeping scheduling and reporting synchronized.",
       },
       {
-        id: "q46",
-        num: 46,
+        id: "q54",
+        num: 54,
         question: "How does AI automation connect with our SEO and website enquiries?",
         answer:
           "Search visibility and better websites bring more enquiries into your business; AI & Workflow Automation ensures those enquiries are acknowledged promptly, logged accurately into your CRM, and routed to the right person without sitting unseen in an inbox.",
       },
       {
-        id: "q47",
-        num: 47,
+        id: "q55",
+        num: 55,
         question: "Is AI & Workflow Automation included in Search Growth or scoped separately?",
         answer:
           "AI & Workflow Automation is scoped separately as a project based on the tools you use, the steps in your sales or operations flow, and your reliability requirements—with optional light ongoing maintenance support available if needed.",
       },
       {
-        id: "q48",
-        num: 48,
+        id: "q56",
+        num: 56,
         question: "Can automated workflows integrate with HubSpot, Zoho, Pipedrive, Google Workspace, or WhatsApp?",
         answer:
           "Yes. Workflows can integrate with common CRM systems, email providers, calendar scheduling tools, spreadsheets, Slack or Microsoft Teams notifications, and supported business messaging platforms via APIs and webhooks depending on each platform's account tier.",
       },
       {
-        id: "q49",
-        num: 49,
+        id: "q57",
+        num: 57,
         question: "What do you mean by optional ongoing workflow maintenance?",
         answer:
           "Once an automation project is built and tested, you own the configuration cleanly. Because third-party APIs, CRM fields, and internal processes occasionally evolve, optional maintenance support is available when your team wants periodic updates, monitoring, or new workflow additions.",
       },
       {
-        id: "q50",
-        num: 50,
+        id: "q58",
+        num: 58,
         question: "Will automated responses replace our human sales or client team?",
         answer:
           "No. Practical automation handles fast acknowledgement, data hygiene, internal routing, and initial scheduling logistics so your human team can spend more time having thoughtful conversations with qualified prospects.",
       },
       {
-        id: "q51",
-        num: 51,
+        id: "q59",
+        num: 59,
         question: "Can workflows include human approval before sending client-facing messages?",
         answer:
           "Yes. Many businesses prefer draft-for-approval or rule-based routing—for example, drafting a personalized summary in Slack or CRM for one-click review on complex deals while keeping routine acknowledgements and internal logging automatic.",
       },
       {
-        id: "q52",
-        num: 52,
+        id: "q60",
+        num: 60,
         question: "How do you handle data security and access credentials for automations?",
         answer:
           "Automations run inside environments and accounts your business controls, using scoped API keys and access permissions you govern rather than mingling client records in shared multi-tenant scripts.",
       },
       {
-        id: "q53",
-        num: 53,
+        id: "q61",
+        num: 61,
         question: "What happens if an external app API updates or a webhook step fails?",
         answer:
           "Well-built workflows include validation checks, retry logic, fallback logging, and immediate team notifications so an unexpected third-party error is surfaced clearly rather than losing an incoming enquiry silently.",
       },
       {
-        id: "q54",
-        num: 54,
+        id: "q62",
+        num: 62,
         question: "Can small teams benefit from workflow automation, or is it only for large enterprises?",
         answer:
           "Small and growing teams often feel the benefit immediately because fewer people are juggling lead replies, scheduling, spreadsheet updates, and client follow-up alongside core delivery work.",
       },
       {
-        id: "q55",
-        num: 55,
+        id: "q63",
+        num: 63,
         question: "How do we figure out whether we need Search Growth, a Website update, or Automation first?",
         answer:
           "Use our enquiry page to share your main goal and current situation. If finding qualified buyers online is your biggest bottleneck, we typically recommend starting with Search Growth; if visitors struggle to convert on your current site or enquiries slip through the cracks, we will explain honestly where to focus first.",
@@ -469,8 +525,10 @@ export const FAQ_CLUSTERS: FaqCluster[] = [
 export const ALL_FAQS: FaqQuestionItem[] = FAQ_CLUSTERS.flatMap((c) => c.items);
 
 /**
- * Strips Markdown link syntax [Label](https://...) into clean readable plain text for JSON-LD schema.
+ * Strips Markdown link syntax [Label](url) into clean readable plain text for JSON-LD schema.
  */
 export function faqAnswerToPlainText(answer: string): string {
-  return answer.replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, "$1 ($2)");
+  return answer
+    .replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, "$1 ($2)")
+    .replace(/\[([^\]]+)\]\((\/[a-zA-Z0-9\-\/#]+)\)/g, "$1");
 }

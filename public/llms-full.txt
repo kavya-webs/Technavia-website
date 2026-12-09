@@ -35,12 +35,16 @@ We prioritize sustainable search visibility and clear, conversion-focused web ex
 
 ## Insights & Guides
 
+- [SEO vs AI Visibility: Differences & Overlap](https://technaviatechnology.com/blogs/seo-vs-ai-visibility): How Google SEO, AI Overviews, ChatGPT Search, and Perplexity intersect around technical crawlability, extractable answers, and off-site citations.
+- [What Is SEO Visibility vs Keyword Rankings?](https://technaviatechnology.com/blogs/what-is-seo-visibility): Measuring broad organic category visibility and Google Search Console impressions rather than isolated keyword rank checks.
+- [SEO & AI Visibility Strategy & Checklist](https://technaviatechnology.com/blogs/seo-and-ai-visibility-strategy-checklist): Seven-point technical, editorial, Schema.org `@id`, and prompt-benchmarking checklist for sustainable visibility.
+- [AI SEO Tools & Visibility Trackers Compared](https://technaviatechnology.com/blogs/ai-seo-tools-visibility-comparison): Objective tier comparison covering Search Console, Otterly.AI, Geoptie, Peec AI, Semrush AI Toolkit, Ahrefs Brand Radar, and Profound.
 - [Brand Tracking in ChatGPT, Perplexity & Gemini](https://technaviatechnology.com/blogs/brand-tracking-chatgpt-perplexity-gemini): How to measure unaided AI visibility, share of voice, prominence position, and citations across ChatGPT, Perplexity, and Gemini accurately.
 - [Perplexity AI Ranking Factors: What Matters Most](https://technaviatechnology.com/blogs/perplexity-ai-ranking-factors): PerplexityBot vs Perplexity-User crawl access, answer-first extraction, freshness timestamps, and off-site corroboration.
-- [How AEO & GEO Help Businesses Earn Visibility in AI Answers](https://technaviatechnology.com/blogs/ranking-in-chatgpt-perplexity): Structuring clear facts, FAQs, and entity consistency for AI search evaluation.
+- [SEO for AI Search: ChatGPT & Perplexity Guide](https://technaviatechnology.com/blogs/ranking-in-chatgpt-perplexity): Practical four-step strategy for improving website discoverability across AI answer engines without spam or unverified claims.
 - [Why Website Speed & Core Web Vitals Still Matter for Conversion & SEO](https://technaviatechnology.com/blogs/core-web-vitals-100-guide): Understanding Core Web Vitals in plain English alongside conversion usability.
 - [Practical Lead Handling & Workflow Automation for Growing Teams](https://technaviatechnology.com/blogs/automating-b2b-lead-pipeline): Capturing, organizing, and routing enquiries cleanly so warm leads are handled faster.
-- [Entity SEO & Schema Markup in Plain English](https://technaviatechnology.com/blogs/entity-graph-optimization-geo): Connecting on-site Schema.org markup with consistent external brand profiles.
+- [Entity SEO: Increase Brand Visibility With SEO](https://technaviatechnology.com/blogs/entity-graph-optimization-geo): Connecting on-site Schema.org `@id` graphs with Knowledge Graph disambiguation and verified external profiles.
 - [Why Clean HTML & Site Structure Help Both Users and Search Crawlers](https://technaviatechnology.com/blogs/nextjs-15-server-components-seo): Crawlability, semantic structure, and fast content access.
 - [Connecting Website Enquiries to Your CRM Without Fragile Hacks](https://technaviatechnology.com/blogs/autonomous-crm-sync-agents): Reliable webhook validation, logging, and CRM synchronization practices.
 
@@ -54,5 +58,5 @@ We prioritize sustainable search visibility and clear, conversion-focused web ex
 - [About Technavia Technology](https://technaviatechnology.com/about): Studio background, Surat India headquarters, and practical operating principles.
 - [Discuss Your Growth Goals](https://technaviatechnology.com/book): Consultation and project brief intake form.
 - [Contact Technavia Technology](https://technaviatechnology.com/contact): Direct enquiries to inquiry@technaviatechnology.com or +91 7048617190.
-- [Frequently Asked Questions](https://technaviatechnology.com/faq): 55 plain-English answers covering Technavia, Search Growth (SEO/AEO/GEO), Website Development, and AI Automation.
+- [Frequently Asked Questions](https://technaviatechnology.com/faq): 63 plain-English answers covering Technavia, Search Growth (SEO/AEO/GEO), AI visibility audits, Website Development, and AI Automation.
 - [XML Sitemap](https://technaviatechnology.com/sitemap.xml): Machine-readable index of canonical site pages.

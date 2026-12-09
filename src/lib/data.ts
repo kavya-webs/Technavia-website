@@ -1,3 +1,9 @@
+import {
+  NEW_PUBLISHED_CLUSTER_ARTICLES,
+  UPGRADED_RANKING_IN_CHATGPT_PERPLEXITY,
+  UPGRADED_ENTITY_GRAPH_OPTIMIZATION_GEO,
+} from "@/data/seo-cluster-drafts";
+
 export interface WorkflowItem {
   id: string;
   num: string;
@@ -1295,6 +1301,7 @@ export const FAQS: FaqItem[] = [
 // ARTICLES & INSIGHTS
 // -------------------------------------------------------------
 export const ARTICLES: ArticleItem[] = [
+  ...NEW_PUBLISHED_CLUSTER_ARTICLES,
   {
     slug: "brand-tracking-chatgpt-perplexity-gemini",
     status: "published",
@@ -1737,31 +1744,7 @@ export const ARTICLES: ArticleItem[] = [
       },
     ],
   },
-  {
-    slug: "ranking-in-chatgpt-perplexity",
-    type: "Guide",
-    category: "AI Visibility",
-    date: "November 2025",
-    readTime: "6 min read",
-    title: "How AEO & GEO Help Businesses Earn Visibility in AI Answers",
-    excerpt:
-      "How clear service explanations, entity consistency, and structured content help ChatGPT, Gemini, and Perplexity understand your business without chasing hype.",
-    coverImage: "/images/office/seo-studio.webp",
-    tags: ["AEO", "GEO", "Entity Clarity", "AI Search", "Perplexity"],
-    featured: true,
-    author: {
-      name: "Technavia Technology",
-      role: "Search & Growth Strategy",
-    },
-    content: [
-      "More business buyers now ask ChatGPT, Gemini, and Perplexity to summarize categories, compare options, and explain who handles specific services before they ever click a website link.",
-      "Unlike classic search rankings, AI answers vary by platform, user prompt phrasing, location, browsing context, and time. Nobody can truthfully promise fixed placement inside generative answers.",
-      "What does consistently improve your odds is Answer Engine Optimization (AEO) paired with Generative Engine Optimization (GEO)—three grounded habits rather than technical tricks.",
-      "First: plain-English service clarity. State who you serve, what problems you solve, where you operate, and how your commercial offer works without hiding behind vague jargon.",
-      "Second: brand and entity consistency. Your website copy, Schema.org markup, LinkedIn, Crunchbase, Clutch, and directory profiles should all tell the exact same factual story.",
-      "Third: consistent benchmark testing. Instead of guessing month to month, track how core buyer prompts mention or describe your business over time alongside real search console impressions and enquiries.",
-    ],
-  },
+  UPGRADED_RANKING_IN_CHATGPT_PERPLEXITY,
   {
     slug: "core-web-vitals-100-guide",
     type: "Guide",
@@ -1807,28 +1790,7 @@ export const ARTICLES: ArticleItem[] = [
       "Rather than promising unrealistic sub-second SLAs regardless of external API latency, reliable workflows prioritize validation, clear logging, and straightforward human handoff when a prospect is ready to talk.",
     ],
   },
-  {
-    slug: "entity-graph-optimization-geo",
-    type: "Guide",
-    category: "AI Visibility",
-    date: "August 2025",
-    readTime: "7 min read",
-    title: "Entity SEO & Schema Markup in Plain English",
-    excerpt:
-      "How consistent business identity, Schema.org markup, and reputable profiles prevent search engines and AI tools from confusing your brand.",
-    coverImage: "/images/case-studies/night_pipeline.webp",
-    tags: ["Entity SEO", "Schema.org", "Brand Clarity", "GEO"],
-    author: {
-      name: "Technavia Technology",
-      role: "Search & Entity Strategy",
-    },
-    content: [
-      "When two companies share similar names or vague website descriptions, both Google and AI search tools hesitate—or cite the wrong organization entirely.",
-      "Entity SEO is simply making sure your company is unmistakable as one real business: consistent name, headquarters location, core services, and verified third-party profiles connected via clean Schema.org markup.",
-      "Good JSON-LD schema never compensates for weak copy on the visible page, and it is never a magic ranking switch. Think of it as clean machine-readable labels confirming what your page already explains clearly.",
-      "When your homepage, About page, service descriptions, and LinkedIn/Clutch/directory entries align seamlessly, both buyers and automated search systems interpret your expertise with far less ambiguity.",
-    ],
-  },
+  UPGRADED_ENTITY_GRAPH_OPTIMIZATION_GEO,
   {
     slug: "nextjs-15-server-components-seo",
     type: "Guide",

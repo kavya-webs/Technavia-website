@@ -9,9 +9,11 @@ import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { PROCESS_STEPS } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "How We Work — Discovery, Foundations, Monthly Growth & Review",
+  title: {
+    absolute: "How We Work: SEO & Web Delivery Process | Technavia",
+  },
   description:
-    "How Technavia Technology works with clients across recurring Search Growth Partnerships (SEO, AEO & GEO) and separately scoped Website Development or AI Automation projects.",
+    "How Technavia pairs monthly Search Growth Partnerships (SEO, AEO & GEO) with separately scoped Website Development and automation.",
   alternates: {
     canonical: "https://technaviatechnology.com/process",
   },

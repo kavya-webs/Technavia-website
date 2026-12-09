@@ -6,13 +6,14 @@ import { WhyTechnavia } from "@/components/sections/WhyTechnavia";
 import { WorksWithStrip } from "@/components/sections/WorksWithStrip";
 import { WorkflowsAccordion } from "@/components/sections/WorkflowsAccordion";
 import { ProcessSection } from "@/components/sections/ProcessSection";
+import { WebPageJsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Technavia Technology | Search Growth, Websites & AI Automation",
+    absolute: "Technavia Technology | SEO, AEO, GEO & Websites",
   },
   description:
-    "Technavia Technology helps businesses get found in Google search, earn trust in AI answers (AEO & GEO), improve website conversion, and streamline lead workflows.",
+    "Technavia helps businesses rank on Google, clarify AI answers (AEO & GEO), improve website conversion, and automate lead workflows.",
   alternates: {
     canonical: "https://technaviatechnology.com",
   },
@@ -55,6 +56,11 @@ const BookSection = dynamic(() => import("@/components/sections/BookSection").th
 export default function Home() {
   return (
     <div className="flex flex-col w-full">
+      <WebPageJsonLd
+        url="https://technaviatechnology.com"
+        name="Technavia Technology | Search Growth, Websites & AI Automation"
+        description="Technavia Technology helps businesses get found in Google search, earn trust in AI answers (AEO & GEO), improve website conversion, and streamline lead workflows."
+      />
       <Hero />
       <WhyTechnavia />
       <WorksWithStrip />

@@ -10,9 +10,11 @@ import { ServiceRelatedStrip } from "@/components/sections/ServiceRelatedStrip";
 import { AdHeaderBar } from "@/components/ui/AdHeaderBar";
 
 export const metadata: Metadata = {
-  title: "Website Development & Optimization — Built for Conversion & Search",
+  title: {
+    absolute: "Website Development & UX Optimization | Technavia",
+  },
   description:
-    "Separately scoped website development and optimization by Technavia Technology: fast, mobile-usable sites structured clearly to support SEO and convert visitors into enquiries.",
+    "Fast, mobile-usable websites and storefronts built by Technavia to clarify your value, support technical SEO, and drive qualified enquiries.",
   alternates: {
     canonical: "https://technaviatechnology.com/services/web-development",
   },

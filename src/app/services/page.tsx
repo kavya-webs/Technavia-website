@@ -7,9 +7,11 @@ import { BookSection } from "@/components/sections/BookSection";
 import { ServiceJsonLd, BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Services — Search Growth Partnership, Websites & AI Automation",
+  title: {
+    absolute: "SEO, Website & AI Automation Services | Technavia",
+  },
   description:
-    "Explore Technavia Technology's flagship monthly Search Growth Partnership (SEO, AEO & GEO), plus separately scoped Website Development & Optimization and AI & Workflow Automation.",
+    "Explore Technavia services: monthly Search Growth Partnerships (SEO, AEO & GEO), conversion-focused websites, and practical AI automation.",
   alternates: {
     canonical: "https://technaviatechnology.com/services",
   },
@@ -117,7 +119,7 @@ export default function ServicesPage() {
         titleLine2="Built to convert."
         highlightLine2={true}
         subtitle="Technavia leads with an ongoing Search Growth Partnership combining SEO, AEO, and GEO. When a stronger website or cleaner lead workflow makes sense, we scope Website Development and AI Automation separately to support your goals."
-        primaryCta={{ label: "Discuss Your Growth Goals", href: "/book" }}
+        primaryCta={{ label: "Compare Pricing Plans", href: "/pricing" }}
         secondaryCta={{ label: "See Search Growth Details", href: "/services/seo" }}
         backgroundImage="/images/office/hero-office.webp"
         wireframeNumber="03"

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     absolute: "SEO, AI Visibility & Website Optimization Pricing | Technavia",
   },
   description:
-    "Explore Technavia's SEO and AI visibility plans starting at ₹25,000/month, growth and conversion optimization at ₹35,000/month, and custom AI automation solutions.",
+    "Explore Technavia SEO & AI visibility plans from ₹25,000/month, conversion optimization at ₹35,000/month, and custom growth systems.",
   alternates: {
     canonical: "https://technaviatechnology.com/pricing",
   },
@@ -382,89 +382,32 @@ export default function PricingPage() {
                   </p>
                 </div>
 
-                {/* Inclusions */}
-                <div className="flex flex-col gap-5 text-xs sm:text-sm font-sans">
-                  <div className="flex flex-col gap-2.5">
-                    <h4 className="text-[11px] font-mono uppercase tracking-wider text-[#D4F542] font-semibold">
-                      SEO
-                    </h4>
-                    <ul className="flex flex-col gap-2 text-[#F8F8F5]/85">
-                      {[
-                        "Website SEO audit and baseline review",
-                        "Keyword and search-intent research",
-                        "Competitor analysis",
-                        "Technical SEO review and prioritisation",
-                        "On-page SEO improvements",
-                        "Content optimization",
-                        "Internal linking improvements",
-                        "Backlink and authority development strategy",
-                        "Organic search performance monitoring",
-                      ].map((item) => (
-                        <li key={item} className="flex items-start gap-2.5 leading-snug">
-                          <CheckCircle2 className="w-4 h-4 text-[#D4F542] shrink-0 mt-0.5" aria-hidden="true" />
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  <div className="flex flex-col gap-2.5 pt-3 border-t border-white/[0.06]">
-                    <h4 className="text-[11px] font-mono uppercase tracking-wider text-[#D4F542] font-semibold">
-                      AEO — Answer Engine Optimization
-                    </h4>
-                    <ul className="flex flex-col gap-2 text-[#F8F8F5]/85">
-                      {[
-                        "Research relevant customer questions",
-                        "Improve content structure for direct answers",
-                        "Optimize relevant FAQs and question-led content",
-                        "Implement appropriate structured data where relevant",
-                      ].map((item) => (
-                        <li key={item} className="flex items-start gap-2.5 leading-snug">
-                          <CheckCircle2 className="w-4 h-4 text-[#D4F542] shrink-0 mt-0.5" aria-hidden="true" />
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  <div className="flex flex-col gap-2.5 pt-3 border-t border-white/[0.06]">
-                    <h4 className="text-[11px] font-mono uppercase tracking-wider text-[#D4F542] font-semibold">
-                      GEO — Generative Engine Optimization
-                    </h4>
-                    <ul className="flex flex-col gap-2 text-[#F8F8F5]/85">
-                      {[
-                        "Improve brand and entity information consistency",
-                        "Improve content clarity and factual structure",
-                        "Identify relevant AI-search visibility opportunities",
-                        "Perform repeatable AI visibility checks using a defined prompt set",
-                        "Monitor observable brand mentions and citations where available",
-                      ].map((item) => (
-                        <li key={item} className="flex items-start gap-2.5 leading-snug">
-                          <CheckCircle2 className="w-4 h-4 text-[#D4F542] shrink-0 mt-0.5" aria-hidden="true" />
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  <div className="flex flex-col gap-2.5 pt-3 border-t border-white/[0.06]">
-                    <h4 className="text-[11px] font-mono uppercase tracking-wider text-[#D4F542] font-semibold">
-                      Reporting
-                    </h4>
-                    <ul className="flex flex-col gap-2 text-[#F8F8F5]/85">
-                      {[
-                        "Monthly performance report",
-                        "Work completed and important changes",
-                        "Search visibility observations",
-                        "Prioritised recommendations for the next month",
-                      ].map((item) => (
-                        <li key={item} className="flex items-start gap-2.5 leading-snug">
-                          <CheckCircle2 className="w-4 h-4 text-[#D4F542] shrink-0 mt-0.5" aria-hidden="true" />
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
+                {/* High-Impact Buyer Outcomes */}
+                <div className="flex flex-col gap-4 text-xs sm:text-sm font-sans">
+                  <h4 className="text-[11px] font-mono uppercase tracking-wider text-[#D4F542] font-semibold">
+                    What Buyers Get
+                  </h4>
+                  <ul className="flex flex-col gap-2.5 text-[#F8F8F5]/85">
+                    {[
+                      "Baseline SEO & AI visibility audit",
+                      "Buyer keyword, search-intent & competitor strategy",
+                      "Technical SEO, on-page fixes & internal linking",
+                      "Direct-answer AEO content & Schema.org markup",
+                      "Brand entity clarity & prompt-set AI checks (GEO)",
+                      "Monthly search progress report & next-month plan",
+                    ].map((item) => (
+                      <li key={item} className="flex items-start gap-2.5 leading-snug">
+                        <CheckCircle2 className="w-4 h-4 text-[#D4F542] shrink-0 mt-0.5" aria-hidden="true" />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <a
+                    href="#compare-plans"
+                    className="text-xs font-mono text-[#A8B0BC] hover:text-[#D4F542] transition-colors pt-1"
+                  >
+                    See full 16-point breakdown ↓
+                  </a>
                 </div>
               </div>
 
@@ -510,101 +453,31 @@ export default function PricingPage() {
                   </p>
                 </div>
 
-                {/* Inclusions */}
-                <div className="flex flex-col gap-5 text-xs sm:text-sm font-sans">
+                {/* High-Impact Buyer Outcomes */}
+                <div className="flex flex-col gap-4 text-xs sm:text-sm font-sans">
                   <div className="p-3 rounded-xl bg-[#0B0D10]/85 border border-[#D4F542]/25 text-xs font-mono text-[#D4F542]">
                     Everything in Search Visibility, PLUS:
                   </div>
 
-                  <div className="flex flex-col gap-2.5">
-                    <h4 className="text-[11px] font-mono uppercase tracking-wider text-[#D4F542] font-semibold">
-                      Advanced SEO and Content Optimization
-                    </h4>
-                    <ul className="flex flex-col gap-2 text-[#F8F8F5]/90">
-                      {[
-                        "Greater monthly execution capacity based on agreed scope",
-                        "Deeper commercial keyword and competitor analysis",
-                        "Priority landing-page and service-page optimization",
-                        "Content strategy and topical coverage improvements",
-                        "Advanced technical SEO prioritisation",
-                        "Ongoing website search-performance review",
-                      ].map((item) => (
-                        <li key={item} className="flex items-start gap-2.5 leading-snug">
-                          <CheckCircle2 className="w-4 h-4 text-[#D4F542] shrink-0 mt-0.5" aria-hidden="true" />
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
+                  <ul className="flex flex-col gap-2.5 text-[#F8F8F5]/90">
+                    {[
+                      "Higher monthly execution & content capacity",
+                      "Priority landing-page & service-page CRO",
+                      "CTA, mobile UX & enquiry-form usability fixes",
+                      "Deeper AEO/GEO entity & prompt-set testing",
+                      "Analytics & conversion-path tracking reviews",
+                      "Agreed minor website updates & monthly CRO plan",
+                    ].map((item) => (
+                      <li key={item} className="flex items-start gap-2.5 leading-snug">
+                        <CheckCircle2 className="w-4 h-4 text-[#D4F542] shrink-0 mt-0.5" aria-hidden="true" />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
 
-                  <div className="flex flex-col gap-2.5 pt-3 border-t border-white/[0.06]">
-                    <h4 className="text-[11px] font-mono uppercase tracking-wider text-[#D4F542] font-semibold">
-                      Website Optimization and Conversion Improvement
-                    </h4>
-                    <ul className="flex flex-col gap-2 text-[#F8F8F5]/90">
-                      {[
-                        "Conversion-focused website review",
-                        "Landing-page optimization",
-                        "Service-page improvement",
-                        "CTA placement and messaging improvements",
-                        "Enquiry-form usability improvements",
-                        "Mobile user-experience review",
-                        "Navigation and conversion-path improvements",
-                        "Analytics and conversion tracking review",
-                        "Monthly CRO recommendations",
-                        "Implementation of agreed minor website changes",
-                      ].map((item) => (
-                        <li key={item} className="flex items-start gap-2.5 leading-snug">
-                          <CheckCircle2 className="w-4 h-4 text-[#D4F542] shrink-0 mt-0.5" aria-hidden="true" />
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  <div className="flex flex-col gap-2.5 pt-3 border-t border-white/[0.06]">
-                    <h4 className="text-[11px] font-mono uppercase tracking-wider text-[#D4F542] font-semibold">
-                      AEO and GEO
-                    </h4>
-                    <ul className="flex flex-col gap-2 text-[#F8F8F5]/90">
-                      {[
-                        "Everything in Search Visibility",
-                        "Deeper question and answer content optimization",
-                        "Entity and brand information improvements",
-                        "AI visibility testing and review",
-                        "Structured data improvements where appropriate",
-                      ].map((item) => (
-                        <li key={item} className="flex items-start gap-2.5 leading-snug">
-                          <CheckCircle2 className="w-4 h-4 text-[#D4F542] shrink-0 mt-0.5" aria-hidden="true" />
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  <div className="flex flex-col gap-2.5 pt-3 border-t border-white/[0.06]">
-                    <h4 className="text-[11px] font-mono uppercase tracking-wider text-[#D4F542] font-semibold">
-                      Reporting
-                    </h4>
-                    <ul className="flex flex-col gap-2 text-[#F8F8F5]/90">
-                      {[
-                        "Monthly search visibility report",
-                        "Conversion-path observations",
-                        "Website improvement log",
-                        "Priority recommendations and next-month action plan",
-                      ].map((item) => (
-                        <li key={item} className="flex items-start gap-2.5 leading-snug">
-                          <CheckCircle2 className="w-4 h-4 text-[#D4F542] shrink-0 mt-0.5" aria-hidden="true" />
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  <div className="p-3.5 rounded-xl bg-[#0B0D10]/90 border border-white/[0.1] text-xs text-[#A8B0BC] leading-relaxed">
-                    <strong className="text-[#F8F8F5] font-semibold">Scope clarity: </strong>
-                    Covers ongoing optimization and agreed minor updates based on agreed capacity—not unlimited website development. Major redesigns, new website builds, extensive custom development, large-scale content production, and advanced integrations are scoped and quoted separately.
-                  </div>
+                  <p className="text-[11.5px] text-[#A8B0BC] leading-relaxed pt-1 border-t border-white/[0.06]">
+                    Covers ongoing conversion optimization &amp; agreed minor updates (full website builds or major redesigns are scoped separately).
+                  </p>
                 </div>
               </div>
 
@@ -644,40 +517,29 @@ export default function PricingPage() {
                 </div>
 
                 {/* Potential Services */}
-                <div className="flex flex-col gap-5 text-xs sm:text-sm font-sans">
-                  <div className="flex flex-col gap-2.5">
-                    <h4 className="text-[11px] font-mono uppercase tracking-wider text-[#D4F542] font-semibold">
-                      Potential Capabilities &amp; Combinations
-                    </h4>
-                    <ul className="flex flex-col gap-2 text-[#F8F8F5]/85">
-                      {[
-                        "Everything from the Search Visibility package",
-                        "Everything from the Growth & Conversion package",
-                        "Custom website development",
-                        "Advanced website optimization",
-                        "AI agent development",
-                        "AI-powered lead qualification",
-                        "Automated lead capture and routing",
-                        "CRM integrations",
-                        "Email workflow automation",
-                        "WhatsApp integrations where permitted",
-                        "API and webhook integrations",
-                        "Internal business process automation",
-                        "Custom dashboards and reporting",
-                        "Ongoing automation maintenance and support",
-                      ].map((item) => (
-                        <li key={item} className="flex items-start gap-2.5 leading-snug">
-                          <CheckCircle2 className="w-4 h-4 text-[#D4F542] shrink-0 mt-0.5" aria-hidden="true" />
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
+                <div className="flex flex-col gap-4 text-xs sm:text-sm font-sans">
+                  <h4 className="text-[11px] font-mono uppercase tracking-wider text-[#D4F542] font-semibold">
+                    Custom Scope Capabilities
+                  </h4>
+                  <ul className="flex flex-col gap-2.5 text-[#F8F8F5]/85">
+                    {[
+                      "SEO, AEO & GEO retainers bundled with dev work",
+                      "Custom Next.js or Shopify website builds & redesigns",
+                      "AI lead qualification & automated enquiry routing",
+                      "CRM, email, webhook & WhatsApp integrations",
+                      "Internal business process automation & dashboards",
+                      "Dedicated roadmap with optional ongoing support",
+                    ].map((item) => (
+                      <li key={item} className="flex items-start gap-2.5 leading-snug">
+                        <CheckCircle2 className="w-4 h-4 text-[#D4F542] shrink-0 mt-0.5" aria-hidden="true" />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
 
-                  <div className="p-3.5 rounded-xl bg-[#0B0D10]/90 border border-white/[0.1] text-xs text-[#A8B0BC] leading-relaxed">
-                    <strong className="text-[#F8F8F5] font-semibold">Flexible scoping: </strong>
-                    Include one or multiple service categories based on what your business needs. Pricing reflects project requirements, complexity, implementation effort, external service costs, and optional ongoing support.
-                  </div>
+                  <p className="text-[11.5px] text-[#A8B0BC] leading-relaxed pt-1 border-t border-white/[0.06]">
+                    Scoped to project complexity, third-party API/platform costs, and optional ongoing maintenance.
+                  </p>
                 </div>
               </div>
 
@@ -696,7 +558,10 @@ export default function PricingPage() {
       {/* ================================================================
           SECTION 3: PACKAGE COMPARISON TABLE
           ================================================================ */}
-      <section className="py-20 md:py-28 px-6 md:px-10 lg:px-16 border-b border-white/[0.08] bg-[#0E1014]">
+      <section
+        id="compare-plans"
+        className="py-20 md:py-28 px-6 md:px-10 lg:px-16 border-b border-white/[0.08] bg-[#0E1014] scroll-mt-20"
+      >
         <div className="max-w-[1280px] mx-auto flex flex-col gap-10">
           <div className="flex flex-col gap-3 max-w-3xl">
             <span className="text-[11px] font-mono uppercase tracking-[0.16em] text-[#D4F542] font-semibold">

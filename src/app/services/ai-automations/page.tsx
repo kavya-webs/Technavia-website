@@ -11,9 +11,11 @@ import Link from "next/link";
 import { Sparkles } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "AI & Workflow Automation — Practical Lead Routing & CRM Systems",
+  title: {
+    absolute: "AI & Workflow Automation Services | Technavia",
+  },
   description:
-    "Separately scoped workflow automation by Technavia Technology connecting website enquiries, WhatsApp or email alerts, CRM records, and follow-up—with optional ongoing support.",
+    "Project-scoped lead routing, CRM syncing, and team notification workflows by Technavia, built with validation and optional support.",
   alternates: {
     canonical: "https://technaviatechnology.com/services/ai-automations",
   },

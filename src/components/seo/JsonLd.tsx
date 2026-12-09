@@ -380,6 +380,41 @@ export function FaqJsonLd({
   );
 }
 
+export function WebPageJsonLd({
+  url,
+  name,
+  description,
+  pageType = "WebPage",
+}: {
+  url: string;
+  name: string;
+  description: string;
+  pageType?: "WebPage" | "AboutPage" | "ContactPage" | "CollectionPage";
+}) {
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": pageType,
+    "@id": `${url}#webpage`,
+    "url": url,
+    "name": name,
+    "description": description,
+    "inLanguage": "en",
+    "isPartOf": {
+      "@id": "https://technaviatechnology.com/#website",
+    },
+    "about": {
+      "@id": "https://technaviatechnology.com/#organization",
+    },
+  };
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+    />
+  );
+}
+
 export function ServiceJsonLd({
   name,
   description,

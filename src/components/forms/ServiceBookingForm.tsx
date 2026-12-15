@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowRight, ArrowLeft, CheckCircle2, Loader2, AlertCircle } from "lucide-react";
+import { trackGenerateLead } from "@/lib/analytics";
 
 export type ServicePageType = "seo" | "web-development" | "ai-automations";
 
@@ -166,6 +167,11 @@ export function ServiceBookingForm({ serviceType, preselectedOption }: ServiceBo
       }
 
       setIsSuccess(true);
+      trackGenerateLead({
+        formName: "ServiceBookingForm",
+        service: `${config.serviceName} (${pill1})`,
+        sourcePage: `/services/${serviceType}`,
+      });
     } catch (err: unknown) {
       const msg = err instanceof Error ? err.message : "An unexpected error occurred. Please try again.";
       setErrorMessage(msg);
@@ -227,7 +233,7 @@ export function ServiceBookingForm({ serviceType, preselectedOption }: ServiceBo
           </div>
         </motion.div>
       ) : (
-        <form onSubmit={handleSubmit} className="flex flex-col gap-6">
+        <form onSubmit={handleSubmit} data-clarity-mask="true" className="flex flex-col gap-6">
           {/* Honeypot field for bot suppression */}
           <div className="hidden" aria-hidden="true">
             <input

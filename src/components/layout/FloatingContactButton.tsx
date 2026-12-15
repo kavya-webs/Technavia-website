@@ -3,6 +3,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Phone, X, Instagram } from "lucide-react";
+import { trackContactChannel } from "@/lib/analytics";
 
 const WHATSAPP_URL =
   "https://wa.me/917048617190?text=Hi%20Technavia%20Technology%2C%20I%27d%20like%20to%20discuss%20our%20search%20visibility%20and%20website%20growth%20goals.";
@@ -73,7 +74,10 @@ export function FloatingContactButton() {
           >
             <a
               href="tel:+917048617190"
-              onClick={() => setIsOpen(false)}
+              onClick={() => {
+                trackContactChannel({ channel: "phone", location: "floating_button" });
+                setIsOpen(false);
+              }}
               className="min-h-[48px] px-4 py-2.5 rounded-full bg-[#14161A] border border-[#D4F542]/40 hover:border-[#D4F542] text-[#F8F8F5] shadow-[0_12px_30px_rgba(0,0,0,0.75)] flex items-center gap-3 text-sm font-tight font-medium transition-colors whitespace-nowrap"
             >
               <Phone className="w-4 h-4 text-[#D4F542]" aria-hidden="true" />
@@ -84,7 +88,10 @@ export function FloatingContactButton() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => setIsOpen(false)}
+              onClick={() => {
+                trackContactChannel({ channel: "whatsapp", location: "floating_button" });
+                setIsOpen(false);
+              }}
               className="min-h-[48px] px-4 py-2.5 rounded-full bg-[#14161A] border border-[#D4F542]/40 hover:border-[#D4F542] text-[#F8F8F5] shadow-[0_12px_30px_rgba(0,0,0,0.75)] flex items-center gap-3 text-sm font-tight font-medium transition-colors whitespace-nowrap"
             >
               <WhatsAppIcon className="w-4 h-4 text-[#D4F542]" />
@@ -95,7 +102,10 @@ export function FloatingContactButton() {
               href="https://www.instagram.com/technavia/"
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => setIsOpen(false)}
+              onClick={() => {
+                trackContactChannel({ channel: "instagram", location: "floating_button" });
+                setIsOpen(false);
+              }}
               className="min-h-[48px] px-4 py-2.5 rounded-full bg-[#14161A] border border-[#D4F542]/40 hover:border-[#D4F542] text-[#F8F8F5] shadow-[0_12px_30px_rgba(0,0,0,0.75)] flex items-center gap-3 text-sm font-tight font-medium transition-colors whitespace-nowrap"
             >
               <Instagram className="w-4 h-4 text-[#D4F542]" aria-hidden="true" />

@@ -7,6 +7,8 @@ import { SmoothScroll } from "@/components/layout/SmoothScroll";
 import { PageTransition } from "@/components/layout/PageTransition";
 import { OrganizationJsonLd } from "@/components/seo/JsonLd";
 import { MetaPixel } from "@/components/analytics/MetaPixel";
+import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics";
+import { MicrosoftClarity } from "@/components/analytics/MicrosoftClarity";
 import { FloatingContactButton } from "@/components/layout/FloatingContactButton";
 
 const inter = Inter({
@@ -106,10 +108,18 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const enableAnalytics = !isStaging && process.env.NODE_ENV === "production";
+
   return (
     <html lang="en" className={`scroll-smooth ${inter.variable} ${interTight.variable} ${jetbrainsMono.variable}`}>
       <body className="bg-[#0B0D10] text-[#F8F8F5] min-h-screen flex flex-col font-sans selection:bg-[#D4F542] selection:text-black">
         <MetaPixel />
+        {enableAnalytics && (
+          <>
+            <GoogleAnalytics />
+            <MicrosoftClarity />
+          </>
+        )}
         <OrganizationJsonLd />
         <SmoothScroll />
         <PageTransition />

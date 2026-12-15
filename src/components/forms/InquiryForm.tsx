@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import { useSearchParams } from "next/navigation";
+import { trackGenerateLead } from "@/lib/analytics";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowRight, CheckCircle2, AlertCircle, Loader2, ArrowLeft } from "lucide-react";
 
@@ -140,6 +141,11 @@ export function InquiryForm({
       }
 
       setIsSuccess(true);
+      trackGenerateLead({
+        formName: "InquiryForm",
+        service: selectedService,
+        sourcePage,
+      });
     } catch (err: any) {
       setErrorMessage(err.message || "An unexpected error occurred. Please try again.");
     } finally {
@@ -195,7 +201,7 @@ export function InquiryForm({
           </div>
         </motion.div>
       ) : (
-        <form onSubmit={handleSubmit} className="flex flex-col gap-5 sm:gap-6">
+        <form onSubmit={handleSubmit} data-clarity-mask="true" className="flex flex-col gap-5 sm:gap-6">
           {/* Honeypot field for bot detection */}
           <div className="hidden" aria-hidden="true">
             <label htmlFor="inquiry_hp_website">Leave this field blank</label>

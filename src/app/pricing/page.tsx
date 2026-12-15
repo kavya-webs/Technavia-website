@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, Sparkles, ShieldCheck } from "lucide-react";
 import { BreadcrumbJsonLd, FaqJsonLd } from "@/components/seo/JsonLd";
+import { TrackedPlanLink } from "@/components/analytics/TrackedLink";
 
 export const metadata: Metadata = {
   title: {
@@ -411,13 +412,15 @@ export default function PricingPage() {
                 </div>
               </div>
 
-              <Link
+              <TrackedPlanLink
                 href="/contact?service=seo&plan=search-visibility"
+                planId="search-visibility"
+                planName="Search Visibility"
                 className="w-full min-h-[48px] px-5 py-3.5 rounded-xl bg-white/[0.07] hover:bg-[#D4F542] text-[#F8F8F5] hover:text-[#0B0D10] border border-white/[0.15] hover:border-[#D4F542] font-mono font-semibold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition-colors"
               >
                 <span>Get Started</span>
                 <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
-              </Link>
+              </TrackedPlanLink>
             </article>
 
             {/* PACKAGE 2: GROWTH & CONVERSION (HIGHLIGHTED RECOMMENDED) */}
@@ -481,13 +484,15 @@ export default function PricingPage() {
                 </div>
               </div>
 
-              <Link
+              <TrackedPlanLink
                 href="/contact?service=seo&plan=growth-conversion"
+                planId="growth-conversion"
+                planName="Growth & Conversion"
                 className="w-full min-h-[48px] px-5 py-3.5 rounded-xl bg-[#D4F542] hover:bg-[#e1fa6c] text-[#0B0D10] font-mono font-semibold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition-colors shadow-[0_0_24px_rgba(212,245,66,0.28)]"
               >
                 <span>Choose Growth &amp; Conversion</span>
                 <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
-              </Link>
+              </TrackedPlanLink>
             </article>
 
             {/* PACKAGE 3: CUSTOM GROWTH SYSTEMS */}
@@ -543,13 +548,15 @@ export default function PricingPage() {
                 </div>
               </div>
 
-              <Link
+              <TrackedPlanLink
                 href="/contact?service=custom&plan=custom-growth"
+                planId="custom-growth"
+                planName="Custom Growth Systems"
                 className="w-full min-h-[48px] px-5 py-3.5 rounded-xl bg-white/[0.07] hover:bg-[#D4F542] text-[#F8F8F5] hover:text-[#0B0D10] border border-white/[0.15] hover:border-[#D4F542] font-mono font-semibold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition-colors"
               >
                 <span>Let&apos;s Discuss Your Requirements</span>
                 <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
-              </Link>
+              </TrackedPlanLink>
             </article>
           </div>
         </div>

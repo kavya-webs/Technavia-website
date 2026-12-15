@@ -34,7 +34,7 @@ export default function CookiesPage() {
         <h1 className="text-4xl sm:text-6xl font-tight font-semibold text-[#F8F8F5] tracking-tight">
           Cookies Policy
         </h1>
-        <p className="mt-4 text-xs font-mono text-white/50">LAST UPDATED: 26 NOVEMBER 2026</p>
+        <p className="mt-4 text-xs font-mono text-white/50">LAST UPDATED: 15 DECEMBER 2026</p>
       </section>
 
       <article className="py-16 px-6 md:px-14 max-w-[900px] mx-auto w-full flex flex-col gap-6 text-sm text-white/70 leading-relaxed font-sans">
@@ -44,18 +44,51 @@ export default function CookiesPage() {
           remember your navigation state, booking form selections, and smooth-scrolling behavior.
         </p>
 
-        <h2 className="text-xl font-tight font-semibold text-white">2. Analytics &amp; Advertising Measurement (Meta Pixel)</h2>
+        <h2 className="text-xl font-tight font-semibold text-white">2. Analytics, Behavioral Telemetry &amp; Advertising (GA4, Microsoft Clarity &amp; Meta Pixel)</h2>
         <p>
-          We use Meta Pixel (by Meta Platforms, Inc.) and privacy-respecting site telemetry to
-          measure page views, evaluate campaign effectiveness, and improve the relevance of our
-          announcements across Meta services. Meta may use cookies and similar identifiers to log
-          session visits on our pages.
+          We use three analytics and measurement tools on production pages to understand visitor
+          navigation, improve usability, and evaluate marketing performance:
         </p>
+        <ul className="list-disc pl-5 flex flex-col gap-2 text-white/70">
+          <li>
+            <strong className="text-white font-medium">Google Analytics 4 (by Google LLC):</strong>{" "}
+            Measures aggregate page views, referral sources, device categories, and key conversion
+            events (such as consultation enquiry submissions and contact channel clicks).
+          </li>
+          <li>
+            <strong className="text-white font-medium">Microsoft Clarity (by Microsoft Corporation):</strong>{" "}
+            Provides aggregated heatmaps, scroll depth, and session usability telemetry so we can spot
+            layout friction. Form inputs (names, phone numbers, emails, and URLs) are masked on the
+            page so sensitive contact details are excluded from visual session replays.
+          </li>
+          <li>
+            <strong className="text-white font-medium">Meta Pixel (by Meta Platforms, Inc.):</strong>{" "}
+            Measures page views and evaluates the effectiveness of announcements across Meta services.
+          </li>
+        </ul>
 
         <h2 className="text-xl font-tight font-semibold text-white">3. Managing Your Preferences &amp; Opt-Out</h2>
         <p>
           You can block, clear, or restrict third-party cookies anytime through your browser
-          settings, manage personalized ad preferences directly in your{" "}
+          settings. You can also opt out of Google Analytics via the{" "}
+          <a
+            href="https://tools.google.com/dlpage/gaoptout"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[#D4F542] hover:underline"
+          >
+            Google Analytics Opt-Out Add-On
+          </a>
+          , manage personalized Microsoft privacy controls in the{" "}
+          <a
+            href="https://privacy.microsoft.com/en-us/privacystatement"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[#D4F542] hover:underline"
+          >
+            Microsoft Privacy Statement
+          </a>
+          , review ad settings directly in{" "}
           <a
             href="https://www.facebook.com/adpreferences/ad_settings"
             target="_blank"

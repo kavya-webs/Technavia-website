@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { ArrowRight, CheckCircle2, AlertCircle, Loader2, Sparkles } from "lucide-react";
+import { trackGenerateLead } from "@/lib/analytics";
 
 export interface TopAuditMicroFormProps {
   headline?: string;
@@ -75,6 +76,11 @@ export function TopAuditMicroForm({
       }
 
       setIsSuccess(true);
+      trackGenerateLead({
+        formName: "TopAuditMicroForm",
+        service: serviceName,
+        sourcePage,
+      });
     } catch (err: unknown) {
       const msg = err instanceof Error ? err.message : "Something went wrong. Please try again.";
       setErrorMessage(msg);
@@ -118,7 +124,7 @@ export function TopAuditMicroForm({
           </button>
         </div>
       ) : (
-        <form onSubmit={handleSubmit} className="flex flex-col gap-3.5">
+        <form onSubmit={handleSubmit} data-clarity-mask="true" className="flex flex-col gap-3.5">
           {/* Honeypot */}
           <div className="hidden" aria-hidden="true">
             <input

@@ -426,6 +426,12 @@ export default function WebDevelopmentPage() {
               <Link href="/pricing" className="text-[#D4F542] hover:underline font-semibold">
                 View Pricing →
               </Link>
+              <Link href="/blogs/ecommerce-seo-guide" className="text-white/80 hover:text-[#D4F542]">
+                Ecommerce SEO →
+              </Link>
+              <Link href="/blogs/shopify-seo-guide" className="text-white/80 hover:text-[#D4F542]">
+                Shopify SEO →
+              </Link>
               <Link href="/services/seo" className="text-white/80 hover:text-[#D4F542]">
                 Search Growth →
               </Link>

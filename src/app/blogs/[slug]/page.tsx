@@ -18,20 +18,22 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     ? post.coverImage
     : `https://technaviatechnology.com${post.coverImage}`;
 
+  const resolvedTitle =
+    post.seoTitle ||
+    (post.title.length <= 44 ? `${post.title} | Technavia` : post.title);
+  const resolvedDescription = post.seoDescription || post.excerpt;
+
   return {
     title: {
-      absolute:
-        post.title.length <= 44
-          ? `${post.title} | Technavia`
-          : post.title,
+      absolute: resolvedTitle,
     },
-    description: post.excerpt,
+    description: resolvedDescription,
     alternates: {
       canonical: `https://technaviatechnology.com/blogs/${slug}`,
     },
     openGraph: {
-      title: `${post.title} | Technavia Technology Insights`,
-      description: post.excerpt,
+      title: post.seoTitle || `${post.title} | Technavia Technology Insights`,
+      description: resolvedDescription,
       url: `https://technaviatechnology.com/blogs/${slug}`,
       type: "article",
       images: [
@@ -43,8 +45,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     },
     twitter: {
       card: "summary_large_image",
-      title: `${post.title} | Technavia Technology Insights`,
-      description: post.excerpt,
+      title: post.seoTitle || `${post.title} | Technavia Technology Insights`,
+      description: resolvedDescription,
       images: [fullImageUrl],
     },
   };
@@ -84,7 +86,7 @@ export default async function BlogDetailPage({
       />
       <ArticleJsonLd
         title={post.title}
-        excerpt={post.excerpt}
+        excerpt={post.seoDescription || post.excerpt}
         datePublished={post.publishedIso || post.date}
         dateModified={post.updatedIso}
         slug={post.slug}

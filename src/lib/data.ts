@@ -3,6 +3,8 @@ import {
   UPGRADED_RANKING_IN_CHATGPT_PERPLEXITY,
   UPGRADED_ENTITY_GRAPH_OPTIMIZATION_GEO,
 } from "@/data/seo-cluster-drafts";
+import { NEW_SEO_DRAFT_ARTICLES_BATCH_1 } from "@/data/new-seo-draft-articles";
+import { NEW_SEO_DRAFT_ARTICLES_BATCH_2 } from "@/data/new-ecom-seo-draft-articles";
 
 export interface WorkflowItem {
   id: string;
@@ -143,10 +145,36 @@ export interface ArticleSectionBlock {
   heading: string;
   paragraphs: string[];
   bullets?: string[];
+  steps?: {
+    step: string;
+    title: string;
+    detail: string;
+  }[];
   subheadings?: {
     heading: string;
     paragraphs: string[];
+    bullets?: string[];
   }[];
+  image?: {
+    src: string;
+    alt: string;
+    caption?: string;
+  };
+  comparisonImages?: {
+    caption?: string;
+    before: {
+      src: string;
+      alt: string;
+      label: string;
+      metrics?: string;
+    };
+    after: {
+      src: string;
+      alt: string;
+      label: string;
+      metrics?: string;
+    };
+  };
   callout?: {
     title: string;
     body: string;
@@ -184,8 +212,10 @@ export interface ArticleItem {
   updatedIso?: string;
   readTime: string;
   title: string;
+  seoTitle?: string;
   subtitle?: string;
   excerpt: string;
+  seoDescription?: string;
   coverImage: string;
   coverImageAlt?: string;
   tags: string[];
@@ -1301,6 +1331,8 @@ export const FAQS: FaqItem[] = [
 // ARTICLES & INSIGHTS
 // -------------------------------------------------------------
 export const ARTICLES: ArticleItem[] = [
+  ...NEW_SEO_DRAFT_ARTICLES_BATCH_1,
+  ...NEW_SEO_DRAFT_ARTICLES_BATCH_2,
   ...NEW_PUBLISHED_CLUSTER_ARTICLES,
   {
     slug: "brand-tracking-chatgpt-perplexity-gemini",

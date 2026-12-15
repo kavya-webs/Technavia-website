@@ -31,20 +31,54 @@ const CATEGORY_SERVICE_MAP: Record<
   },
 };
 
-function renderTextWithInternalLinks(text: string) {
-  const parts = text.split(/(\[[^\]]+\]\(\/[a-zA-Z0-9\-\/#]+\))/g);
+function renderRichInlineText(text: string, allowOuterFormat = true): React.ReactNode {
+  const tokenRegex = allowOuterFormat
+    ? /(\[[^\]]+\]\(\/[a-zA-Z0-9\-\/#?=&]+\)|\*\*[^*]+\*\*|\*[^*\s][^*]*\*|`[^`]+`)/g
+    : /(\[[^\]]+\]\(\/[a-zA-Z0-9\-\/#?=&]+\)|`[^`]+`)/g;
+  const parts = text.split(tokenRegex);
   return parts.map((part, idx) => {
-    const match = /^\[([^\]]+)\]\((\/[a-zA-Z0-9\-\/#]+)\)$/.exec(part);
-    if (!match) return <React.Fragment key={idx}>{part}</React.Fragment>;
-    return (
-      <Link
-        key={idx}
-        href={match[2]}
-        className="text-[#D4F542] underline decoration-[#D4F542]/40 underline-offset-4 hover:text-white transition-colors"
-      >
-        {match[1]}
-      </Link>
-    );
+    const linkMatch = /^\[([^\]]+)\]\((\/[a-zA-Z0-9\-\/#?=&]+)\)$/.exec(part);
+    if (linkMatch) {
+      return (
+        <Link
+          key={idx}
+          href={linkMatch[2]}
+          className="text-[#D4F542] underline decoration-[#D4F542]/40 underline-offset-4 hover:text-white transition-colors"
+        >
+          {linkMatch[1]}
+        </Link>
+      );
+    }
+    if (allowOuterFormat) {
+      const boldMatch = /^\*\*([^*]+)\*\*$/.exec(part);
+      if (boldMatch) {
+        return (
+          <strong key={idx} className="font-semibold text-[#F8F8F5]">
+            {renderRichInlineText(boldMatch[1], false)}
+          </strong>
+        );
+      }
+      const italicMatch = /^\*([^*\s][^*]*)\*$/.exec(part);
+      if (italicMatch) {
+        return (
+          <em key={idx} className="italic text-white/75">
+            {renderRichInlineText(italicMatch[1], false)}
+          </em>
+        );
+      }
+    }
+    const codeMatch = /^`([^`]+)`$/.exec(part);
+    if (codeMatch) {
+      return (
+        <code
+          key={idx}
+          className="px-1.5 py-0.5 rounded bg-white/[0.08] text-[#D4F542] font-mono text-[0.88em] [overflow-wrap:anywhere] break-words"
+        >
+          {codeMatch[1]}
+        </code>
+      );
+    }
+    return <React.Fragment key={idx}>{part}</React.Fragment>;
   });
 }
 
@@ -195,7 +229,7 @@ export function RichArticleRenderer({
                     className="w-4 h-4 text-[#D4F542] shrink-0 mt-1"
                     aria-hidden="true"
                   />
-                  <span>{point}</span>
+                  <span className="min-w-0">{renderRichInlineText(point)}</span>
                 </li>
               ))}
             </ul>
@@ -259,9 +293,32 @@ export function RichArticleRenderer({
 
               {sec.paragraphs.map((p, idx) => (
                 <p key={idx} className="text-white/85 leading-relaxed">
-                  {renderTextWithInternalLinks(p)}
+                  {renderRichInlineText(p)}
                 </p>
               ))}
+
+              {sec.steps && sec.steps.length > 0 && (
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-1">
+                  {sec.steps.map((st, sIdx) => (
+                    <div
+                      key={sIdx}
+                      className="p-4 sm:p-5 rounded-2xl bg-[#14161A] border border-white/[0.09] flex flex-col gap-2"
+                    >
+                      <div className="flex items-center gap-2 text-xs font-mono text-[#D4F542] uppercase tracking-wider font-semibold">
+                        <span className="px-2 py-0.5 rounded-md bg-[#D4F542]/15 border border-[#D4F542]/30">
+                          {st.step}
+                        </span>
+                      </div>
+                      <div className="font-tight font-semibold text-base sm:text-lg text-[#F8F8F5]">
+                        {st.title}
+                      </div>
+                      <p className="text-sm text-white/75 leading-relaxed">
+                        {renderRichInlineText(st.detail)}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              )}
 
               {sec.bullets && sec.bullets.length > 0 && (
                 <ul className="flex flex-col gap-2.5 pl-1">
@@ -271,7 +328,7 @@ export function RichArticleRenderer({
                       className="flex items-start gap-2.5 text-sm sm:text-base text-white/85 leading-relaxed"
                     >
                       <span className="w-1.5 h-1.5 rounded-full bg-[#D4F542] shrink-0 mt-2.5" />
-                      <span>{renderTextWithInternalLinks(b)}</span>
+                      <span className="min-w-0">{renderRichInlineText(b)}</span>
                     </li>
                   ))}
                 </ul>
@@ -284,11 +341,86 @@ export function RichArticleRenderer({
                   </h3>
                   {sub.paragraphs.map((sp, spIdx) => (
                     <p key={spIdx} className="text-white/80 leading-relaxed">
-                      {renderTextWithInternalLinks(sp)}
+                      {renderRichInlineText(sp)}
                     </p>
                   ))}
+                  {sub.bullets && sub.bullets.length > 0 && (
+                    <ul className="flex flex-col gap-2 pl-1 pt-1">
+                      {sub.bullets.map((sb, sbIdx) => (
+                        <li
+                          key={sbIdx}
+                          className="flex items-start gap-2.5 text-sm sm:text-base text-white/80 leading-relaxed"
+                        >
+                          <span className="w-1.5 h-1.5 rounded-full bg-[#38BDF8] shrink-0 mt-2.5" />
+                          <span>{renderRichInlineText(sb)}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
               ))}
+
+              {sec.image && (
+                <figure className="rounded-2xl bg-[#14161A] border border-white/[0.1] overflow-hidden shadow-xl">
+                  <div className="w-full overflow-hidden bg-[#0E1116]">
+                    <img
+                      src={sec.image.src}
+                      alt={sec.image.alt}
+                      loading="lazy"
+                      className="w-full h-auto max-h-[480px] object-cover"
+                    />
+                  </div>
+                  {sec.image.caption && (
+                    <figcaption className="px-4 sm:px-5 py-3 text-xs font-mono text-[#A8B0BC] border-t border-white/[0.08]">
+                      {renderRichInlineText(sec.image.caption)}
+                    </figcaption>
+                  )}
+                </figure>
+              )}
+
+              {sec.comparisonImages && (
+                <figure className="p-4 sm:p-5 rounded-2xl bg-[#14161A] border border-white/[0.1] flex flex-col gap-4 shadow-xl">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div className="rounded-xl bg-[#0B0D10] border border-white/[0.08] overflow-hidden flex flex-col">
+                      <div className="px-3 py-2 border-b border-white/[0.08] flex items-center justify-between gap-2 text-[11px] font-mono">
+                        <span className="text-white/70 uppercase tracking-wider font-semibold">
+                          {sec.comparisonImages.before.label}
+                        </span>
+                        {sec.comparisonImages.before.metrics && (
+                          <span className="text-white/55">{sec.comparisonImages.before.metrics}</span>
+                        )}
+                      </div>
+                      <img
+                        src={sec.comparisonImages.before.src}
+                        alt={sec.comparisonImages.before.alt}
+                        loading="lazy"
+                        className="w-full h-auto object-cover"
+                      />
+                    </div>
+                    <div className="rounded-xl bg-[#0B0D10] border border-[#D4F542]/40 overflow-hidden flex flex-col">
+                      <div className="px-3 py-2 border-b border-[#D4F542]/20 flex items-center justify-between gap-2 text-[11px] font-mono">
+                        <span className="text-[#D4F542] uppercase tracking-wider font-semibold">
+                          {sec.comparisonImages.after.label}
+                        </span>
+                        {sec.comparisonImages.after.metrics && (
+                          <span className="text-[#D4F542]/90">{sec.comparisonImages.after.metrics}</span>
+                        )}
+                      </div>
+                      <img
+                        src={sec.comparisonImages.after.src}
+                        alt={sec.comparisonImages.after.alt}
+                        loading="lazy"
+                        className="w-full h-auto object-cover"
+                      />
+                    </div>
+                  </div>
+                  {sec.comparisonImages.caption && (
+                    <figcaption className="text-xs font-mono text-[#A8B0BC] border-t border-white/[0.06] pt-2.5">
+                      {renderRichInlineText(sec.comparisonImages.caption)}
+                    </figcaption>
+                  )}
+                </figure>
+              )}
 
               {sec.callout && (
                 <div
@@ -313,11 +445,11 @@ export function RichArticleRenderer({
                       aria-hidden="true"
                     />
                   )}
-                  <div className="flex flex-col gap-1 text-sm sm:text-base">
+                  <div className="flex flex-col gap-1 text-sm sm:text-base min-w-0">
                     <strong className="font-tight font-semibold text-[#F8F8F5]">
                       {sec.callout.title}
                     </strong>
-                    <p className="text-white/85 leading-relaxed">{sec.callout.body}</p>
+                    <p className="text-white/85 leading-relaxed">{renderRichInlineText(sec.callout.body)}</p>
                   </div>
                 </div>
               )}
@@ -358,7 +490,7 @@ export function RichArticleRenderer({
                                     : "text-[#A8B0BC]"
                                 }`}
                               >
-                                {cell}
+                                {renderRichInlineText(cell)}
                               </td>
                             ))}
                           </tr>
@@ -379,7 +511,7 @@ export function RichArticleRenderer({
                     dangerouslySetInnerHTML={{ __html: sec.chartSvg.svgMarkup }}
                   />
                   <figcaption className="text-xs font-mono text-[#A8B0BC] border-t border-white/[0.06] pt-2.5">
-                    {sec.chartSvg.caption} · Source: {sec.chartSvg.source}
+                    {renderRichInlineText(sec.chartSvg.caption)} · Source: {sec.chartSvg.source}
                   </figcaption>
                 </figure>
               )}
@@ -404,7 +536,7 @@ export function RichArticleRenderer({
                     <span className="text-xs font-mono text-[#D4F542] shrink-0">+</span>
                   </summary>
                   <p className="mt-3 text-sm sm:text-base text-white/80 leading-relaxed font-sans">
-                    {faq.answer}
+                    {renderRichInlineText(faq.answer)}
                   </p>
                 </details>
               ))}

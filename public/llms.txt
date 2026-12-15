@@ -24,6 +24,12 @@ We help businesses improve online search visibility, AI answer clarity, website 
 
 ## Insights & Guides
 
+- [How to Do SEO for a Website Step-by-Step](https://technaviatechnology.com/blogs/how-to-do-seo): Five-phase step-by-step website SEO blueprint covering crawlability, Search Console indexing, buyer search intent, on-page anatomy, off-page authority, and measurement.
+- [How to Increase Website Traffic: 12 Prioritized Strategies](https://technaviatechnology.com/blogs/how-to-increase-website-traffic): Actionable organic search quick wins, intent landing pages, internal linking, and multi-channel content distribution to bring qualified traffic consistently.
+- [How to Do SEO for Google Business Profile (GMB Guide)](https://technaviatechnology.com/blogs/google-business-profile-seo-guide): Step-by-step Google Business Profile SEO covering verification hygiene, primary categories, services, reviews, Q&A API changes, LocalBusiness schema, and GA4 UTM tracking.
+- [How to Do Off-Page SEO Step-by-Step](https://technaviatechnology.com/blogs/how-to-do-off-page-seo): White-hat authority building via backlink audits, competitor link gaps, citable assets, unlinked brand mentions, digital PR, and review signals.
+- [How to Do Ecommerce Website SEO: Architecture, Speed & AI Search](https://technaviatechnology.com/blogs/ecommerce-seo-guide): Platform-agnostic store SEO guide covering 3-click category architecture, faceted filter indexation rules, out-of-stock SKUs, Core Web Vitals, and Product schema.
+- [How to Do SEO for a Shopify Website Beyond Default Settings](https://technaviatechnology.com/blogs/shopify-seo-guide): Actionable Shopify SEO guide covering collection hubs, theme Liquid duplicate links (`within: collection`), `robots.txt.liquid`, app bloat cleanup, and Seravolve proof.
 - [SEO vs AI Visibility: Differences & Overlap](https://technaviatechnology.com/blogs/seo-vs-ai-visibility): Comparing traditional Google SEO, AI Overviews, ChatGPT Search, and Perplexity—plus Google Search Central's official guidance.
 - [What Is SEO Visibility vs Keyword Rankings?](https://technaviatechnology.com/blogs/what-is-seo-visibility): Explaining search engine visibility scores, single-keyword rank blind spots, and Google Search Console measurement.
 - [SEO & AI Visibility Strategy & Checklist](https://technaviatechnology.com/blogs/seo-and-ai-visibility-strategy-checklist): Four-layer signal stack covering crawler permissions, SSR HTML, direct-answer formatting, Schema.org `@id` graphs, and external corroboration.

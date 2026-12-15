@@ -386,6 +386,18 @@ export default function SeoServicePage() {
               <Link href="/pricing" className="text-[#D4F542] hover:underline">
                 Compare Monthly Pricing →
               </Link>
+              <Link href="/blogs/how-to-do-seo" className="hover:text-[#D4F542] transition-colors">
+                How to Do SEO Guide →
+              </Link>
+              <Link href="/blogs/how-to-increase-website-traffic" className="hover:text-[#D4F542] transition-colors">
+                Increase Website Traffic →
+              </Link>
+              <Link href="/blogs/how-to-do-off-page-seo" className="hover:text-[#D4F542] transition-colors">
+                Off-Page SEO Playbook →
+              </Link>
+              <Link href="/blogs/google-business-profile-seo-guide" className="hover:text-[#D4F542] transition-colors">
+                Google Business Profile SEO →
+              </Link>
               <Link href="/blogs/brand-tracking-chatgpt-perplexity-gemini" className="hover:text-[#D4F542] transition-colors">
                 AI Brand Tracking Guide →
               </Link>

@@ -66,3 +66,18 @@ Every keyword supplied in Phase 2 is mapped below after deduplicating exact repe
    - `/blogs/what-is-seo-visibility` *(new)* = **Traditional search visibility vs raw keyword rankings**
    - `/blogs/seo-and-ai-visibility-strategy-checklist` *(new)* = **Unified execution strategy, signals & audit checklist**
    - `/blogs/entity-graph-optimization-geo` *(upgraded)* = **Entity SEO, Schema.org `@id` graph & Knowledge Graph alignment**
+
+---
+
+## December 15, 2026 Expansion — 16 Practical SEO Keywords (Clusters C1–C8)
+
+| Cluster | Primary Intent Covered | Target Page / Destination | Action | Status |
+|---|---|---|---|---|
+| **C1** | `How to do SEO`, `how to do seo for website step-by-step` | `/blogs/how-to-do-seo` | CREATE | Published Live |
+| **C2** | `how to bring/increase/get website traffic` (5 variants) + `how to get more organic traffic to your website` | `/blogs/how-to-increase-website-traffic` | CREATE | Published Live |
+| **C3** | `how to do seo for google my business profile` | `/blogs/google-business-profile-seo-guide` | CREATE | Published Live |
+| **C4** | `how to do off page seo step by step` | `/blogs/how-to-do-off-page-seo` | CREATE | Published Live |
+| **C5** | `how to do/improve seo for/of ecommerce website` (3 variants) | `/blogs/ecommerce-seo-guide` | CREATE | Published Live |
+| **C6** | `how to do seo for shopify website` | `/blogs/shopify-seo-guide` | CREATE | Published Live |
+| **C7** | `ecommerce seo agency` | `/services/ecommerce-seo` | Planned Commercial | Pending User Go-Ahead |
+| **C8** | `seo company in surat` | `/seo-company-in-surat` | Planned Local Commercial | Pending User Go-Ahead |

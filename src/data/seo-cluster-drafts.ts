@@ -141,7 +141,7 @@ export const NEW_PUBLISHED_CLUSTER_ARTICLES: ArticleItem[] = [
         bullets: [
           "Confirm indexability and bot access first: verify canonical tags, sitemaps, and ensure robots.txt and CDN firewalls do not unintentionally block Googlebot, OAI-SearchBot, or PerplexityBot.",
           "Lead important pages with plain-English definitions: state what you offer, who you help, where you operate, and transparent boundaries (such as Technavia's public [monthly pricing structure](/pricing)).",
-          "Replace thin blog posts with focused cluster guides covering definitions, comparisons, [Perplexity retrieval signals](/blogs/perplexity-ai-ranking-factors), and implementation steps.",
+          "Replace thin blog posts with focused cluster guides covering [step-by-step website SEO](/blogs/how-to-do-seo), [Perplexity retrieval signals](/blogs/perplexity-ai-ranking-factors), and implementation checklists.",
           "Measure realistically: review Search Console alongside [disciplined AI brand tracking](/blogs/brand-tracking-chatgpt-perplexity-gemini) rather than chasing single-prompt screenshots.",
         ],
       },
@@ -272,7 +272,7 @@ export const NEW_PUBLISHED_CLUSTER_ARTICLES: ArticleItem[] = [
         id: "real-baseline-progression",
         heading: "What Zero-to-Traction Visibility Looks Like in Practice",
         paragraphs: [
-          "Expanding visibility in SEO rarely happens overnight through one isolated blog post. When Technavia starts from zero with a new domain, technical crawl cleanliness, clear page hierarchy, and intent-matched content grow ranked keywords and impressions together:",
+          "Expanding visibility in SEO rarely happens overnight through one isolated blog post. When Technavia starts from zero with a new domain, pairing our [12 prioritized ways to increase website traffic](/blogs/how-to-increase-website-traffic) with clean page hierarchy and category-intent content grows ranked keywords and impressions together:",
         ],
         bullets: [
           "In the [Seravolve SEO case study](/results/seravolve-seo) (June–Oct 2026), moving from a fresh domain (`1` ranked keyword, `0` organic visits) to `1.2K` ranked keywords and `1.5K` estimated monthly organic visits came from pairing clean Shopify structure with category-intent content and steady authority growth.",
@@ -370,7 +370,7 @@ export const NEW_PUBLISHED_CLUSTER_ARTICLES: ArticleItem[] = [
         heading: "How to Build a Durable SEO and AI Visibility Strategy",
         paragraphs: [
           "Most teams fail at AI visibility SEO strategy for one of two opposite reasons: either they treat AI search as pure copywriting—publishing dozens of repetitive Q&A posts on an uncrawlable or confusing site—or they chase gimmicks like hiding machine prompts inside pages.",
-          "A durable visibility SEO strategy aligns four connected layers: (1) friction-free crawler access, (2) commercial and educational intent architecture, (3) machine-readable entity graphs, and (4) off-site credibility corroborated outside your domain. You can inspect the exact diagnostic tools Technavia uses on our [technology and measurement stack page](/tools).",
+          "A durable visibility SEO strategy aligns four connected layers: (1) friction-free crawler access from our [step-by-step SEO guide](/blogs/how-to-do-seo), (2) commercial and educational intent architecture, (3) machine-readable entity graphs, and (4) off-site credibility built via [white-hat off-page SEO](/blogs/how-to-do-off-page-seo). You can inspect the exact diagnostic tools Technavia uses on our [technology and measurement stack page](/tools).",
         ],
         chartSvg: {
           title: "Four-Layer AI Visibility Signal Stack",
@@ -879,7 +879,7 @@ export const UPGRADED_ENTITY_GRAPH_OPTIMIZATION_GEO: ArticleItem = {
           "Use disambiguating context where names collide: for example, Technavia Technology explicitly clarifies its location (Surat, Gujarat, India) and service scope (SEO, AEO, GEO, Websites & AI Automation) so search engines never confuse it with unrelated similarly named entities.",
           "Connect an interconnected Schema.org `@id` graph: link `#website`, `#organization`, `Service`, `OfferCatalog`, `Article`/`BlogPosting`, and `BreadcrumbList` nodes via stable URIs instead of emitting orphan JSON blocks.",
           "Verify `sameAs` profile parity: ensure LinkedIn, Crunchbase, Clutch, GoodFirms, and official social handles display matching domain links, company names, and service descriptions.",
-          "Reinforce topic authority internally: link supporting guides (such as [how Search Growth integrates with website engineering](/services/web-development)) back to core hubs with natural descriptive anchors.",
+          "Reinforce topic authority internally: link supporting guides (such as [how Search Growth integrates with website engineering](/services/web-development), [off-page SEO citations](/blogs/how-to-do-off-page-seo), and [Google Business Profile optimization](/blogs/google-business-profile-seo-guide)) back to core hubs with natural descriptive anchors.",
         ],
         chartSvg: {
           title: "Connected Schema.org @id Entity Graph Pattern",

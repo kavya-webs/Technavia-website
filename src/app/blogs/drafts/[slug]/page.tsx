@@ -14,8 +14,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!post) return { title: "Draft Not Found", robots: { index: false, follow: false } };
 
   return {
-    title: `[Draft] ${post.title}`,
-    description: post.excerpt,
+    title: `[Draft] ${post.seoTitle || post.title}`,
+    description: post.seoDescription || post.excerpt,
     robots: {
       index: false,
       follow: false,
@@ -36,7 +36,9 @@ export default async function BlogDraftPreviewPage({
     notFound();
   }
 
-  const related = ARTICLES.filter((a) => a.category === post.category).slice(0, 2);
+  const sameCategory = ARTICLES.filter((a) => a.category === post.category);
+  const fallbackOthers = ARTICLES.filter((a) => a.category !== post.category);
+  const related = [...sameCategory, ...fallbackOthers].slice(0, 2);
 
   return (
     <div className="flex flex-col w-full bg-[#0B0D10] text-[#F8F8F5] pt-[92px]">

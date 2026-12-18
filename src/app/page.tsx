@@ -61,11 +61,11 @@ export default function Home() {
       />
       <Hero />
       <ResultsSection />
+      <WorksWithStrip />
       <SeoBeforeAfterProof />
       <WorkflowsAccordion />
       <IndustriesSection />
       <ToolsStack />
-      <WorksWithStrip />
       <NightLog />
       <ReviewsSection />
       <InsightsGrid />

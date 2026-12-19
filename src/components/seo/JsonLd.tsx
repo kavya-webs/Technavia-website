@@ -446,3 +446,69 @@ export function ServiceJsonLd({
     />
   );
 }
+
+export function PortfolioItemListJsonLd({
+  pageUrl,
+  name,
+  description,
+  items,
+}: {
+  pageUrl: string;
+  name: string;
+  description: string;
+  items: Array<{
+    name: string;
+    description: string;
+    url: string;
+    image?: string;
+    genre?: string;
+  }>;
+}) {
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": `${pageUrl}#webpage`,
+    "url": pageUrl,
+    "name": name,
+    "description": description,
+    "inLanguage": "en",
+    "isPartOf": {
+      "@id": "https://technaviatechnology.com/#website",
+    },
+    "about": {
+      "@id": "https://technaviatechnology.com/#organization",
+    },
+    "mainEntity": {
+      "@type": "ItemList",
+      "numberOfItems": items.length,
+      "itemListElement": items.map((entry, idx) => ({
+        "@type": "ListItem",
+        "position": idx + 1,
+        "item": {
+          "@type": "CreativeWork",
+          "name": entry.name,
+          "description": entry.description,
+          "url": entry.url,
+          ...(entry.image
+            ? {
+                "image": entry.image.startsWith("http")
+                  ? entry.image
+                  : `https://technaviatechnology.com${entry.image}`,
+              }
+            : {}),
+          ...(entry.genre ? { "genre": entry.genre } : {}),
+          "creator": {
+            "@id": "https://technaviatechnology.com/#organization",
+          },
+        },
+      })),
+    },
+  };
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+    />
+  );
+}

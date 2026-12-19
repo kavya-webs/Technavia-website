@@ -38,7 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
     {
       url: `${baseUrl}/`,
-      lastModified: new Date("2026-12-15T00:00:00.000Z"),
+      lastModified: new Date("2026-12-19T00:00:00.000Z"),
       changeFrequency: "weekly",
       priority: 1.0,
     },
@@ -62,7 +62,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/services/web-development`,
-      lastModified: new Date("2026-12-15T00:00:00.000Z"),
+      lastModified: new Date("2026-12-19T00:00:00.000Z"),
       changeFrequency: "weekly",
       priority: 0.9,
     },
@@ -74,7 +74,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/results`,
-      lastModified: new Date("2026-12-08T00:00:00.000Z"),
+      lastModified: new Date("2026-12-19T00:00:00.000Z"),
       changeFrequency: "weekly",
       priority: 0.9,
     },
@@ -86,7 +86,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/portfolio`,
-      lastModified: new Date("2026-12-08T00:00:00.000Z"),
+      lastModified: new Date("2026-12-19T00:00:00.000Z"),
       changeFrequency: "weekly",
       priority: 0.85,
     },

@@ -6,21 +6,21 @@ import { ReviewsSection } from "@/components/sections/ReviewsSection";
 import { BookSection } from "@/components/sections/BookSection";
 import { ResultsGridWithPreview } from "@/components/results/ResultsGridWithPreview";
 import { SeoBeforeAfterProof } from "@/components/sections/SeoBeforeAfterProof";
-import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
+import { BreadcrumbJsonLd, PortfolioItemListJsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
   title: {
     absolute: "Selected Work & Case Studies | Technavia Technology",
   },
   description:
-    "Inspect selected SEO, AEO, GEO, and Website Development case studies across Seravolve, TGmedia, and CosmoSolar.",
+    "Inspect SEO & Website Development case studies (Seravolve, TGmedia, CosmoSolar) plus live builds including Express Glow Car Wash.",
   alternates: {
     canonical: "https://technaviatechnology.com/results",
   },
   openGraph: {
     title: "Selected Work & Case Studies — SEO & Website Development | Technavia Technology",
     description:
-      "Inspect June–Oct 2026 Before/After Ahrefs SEO proof alongside live website builds (Seravolve, TGmedia, and CosmoSolar).",
+      "Inspect June–Oct 2026 Before/After Ahrefs SEO proof alongside live website builds (Seravolve, TGmedia, CosmoSolar, and Express Glow Car Wash).",
     url: "https://technaviatechnology.com/results",
     type: "website",
     images: [
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Selected Work & Case Studies | Technavia Technology",
     description:
-      "Inspect June–Oct 2026 Ahrefs SEO trajectories and live Website Development builds across Seravolve, TGmedia, and CosmoSolar.",
+      "Inspect June–Oct 2026 Ahrefs SEO trajectories and live Website Development builds across Seravolve, TGmedia, CosmoSolar, and Express Glow Car Wash.",
     images: ["https://technaviatechnology.com/images/technavia/Banner-1.png"],
   },
 };
@@ -48,6 +48,41 @@ export default function ResultsPage() {
         items={[
           { name: "Home", item: "/" },
           { name: "Results", item: "/results" },
+        ]}
+      />
+      <PortfolioItemListJsonLd
+        pageUrl="https://technaviatechnology.com/results"
+        name="Selected Work & Case Studies | Technavia Technology"
+        description="Selected SEO and Website Development case studies plus additional live website builds by Technavia Technology."
+        items={[
+          {
+            name: "Seravolve",
+            description: "Production Shopify D2C skincare store featuring a 3-step skin chemistry quiz and June–Oct 2026 SEO growth.",
+            url: "https://technaviatechnology.com/results/seravolve",
+            image: "/images/results/seravolve.webp",
+            genre: "Website Development, SEO",
+          },
+          {
+            name: "TGmedia",
+            description: "Authorized self-hosted Next.js marketing agency website paired with SEO growth from zero.",
+            url: "https://technaviatechnology.com/results/tg-media",
+            image: "/images/results/tg_media.webp",
+            genre: "Website Development, SEO",
+          },
+          {
+            name: "CosmoSolar",
+            description: "July 2026 Next.js renewable energy website build (authorized hosted mirror).",
+            url: "https://technaviatechnology.com/results/cosmo-solor",
+            image: "/images/results/cosmo_solor.webp",
+            genre: "Website Development",
+          },
+          {
+            name: "Express Glow Car Wash",
+            description: "Live website build for a UAE eco-friendly car wash and valet service featuring service breakdowns and contact enquiries.",
+            url: "https://glow-car-wash.vercel.app/",
+            image: "/images/results/express_glow_car_wash.webp",
+            genre: "Website Development",
+          },
         ]}
       />
       {/* Page Hero */}

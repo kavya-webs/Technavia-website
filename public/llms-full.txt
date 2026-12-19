@@ -26,12 +26,13 @@ We prioritize sustainable search visibility and clear, conversion-focused web ex
 
 - [Selected Work Overview](https://technaviatechnology.com/results): Overview of production websites and interactive demonstration builds from Technavia Technology.
 - [Case Studies](https://technaviatechnology.com/case-studies): Filterable SEO and Website Development case studies for Seravolve (Web + SEO), TGmedia (Web + SEO), and CosmoSolar (Website Development).
-- [Live Portfolio](https://technaviatechnology.com/portfolio): Inspectable Obsidian-framed web previews including Seravolve (production storefront), TGmedia (authorized hosted build), and CosmoSolar (authorized hosted build).
+- [Live Portfolio](https://technaviatechnology.com/portfolio): Inspectable Obsidian-framed web previews including Seravolve (production storefront), TGmedia (authorized hosted build), CosmoSolar (authorized hosted build), and Express Glow Car Wash (additional live website build).
 - [Seravolve SEO](https://technaviatechnology.com/results/seravolve-seo): June–Oct 2026 SEO growth from zero (DR 4.3 to DR 32, 1 to 1.2K keywords, 0 to 1.5K monthly visits, $1.2K traffic value).
 - [Seravolve Website Development](https://technaviatechnology.com/results/seravolve): Production Shopify D2C skincare store featuring a structured 3-step skincare routine quiz (184 ms TTFB, 1.96 s FCP).
 - [TGmedia SEO](https://technaviatechnology.com/results/tg-media-seo): Zero-baseline SEO progression from DR 0 and 0 keywords to DR 29, 1.3K keywords (39 Top 3), and 13.4K monthly visits (client domain protected).
 - [TGmedia Website Development](https://technaviatechnology.com/results/tg-media): Authorized self-hosted Next.js agency build (30 ms edge TTFB, 2.94 s load, 0 runtime console errors).
 - [CosmoSolar Website Development](https://technaviatechnology.com/results/cosmo-solor): July 2026 Next.js renewable energy website build (30 ms edge TTFB, 2.48 s load, 26 requests; authorized hosted mirror, Website Development scope only).
+- [Express Glow Car Wash (Website Build)](https://glow-car-wash.vercel.app/): Additional live website build for a UAE-based eco-friendly car wash and valet service featuring parking car wash services, before/after showcase, and contact enquiry flow (160 ms TTFB, 660 ms load, 21 requests; no case study page).
 
 ## Insights & Guides
 

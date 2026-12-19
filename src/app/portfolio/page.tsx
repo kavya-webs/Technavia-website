@@ -3,7 +3,7 @@ import { Metadata } from "next";
 import { SubpageHero } from "@/components/sections/SubpageHero";
 import { PortfolioShowcase } from "@/components/results/PortfolioShowcase";
 import { BookSection } from "@/components/sections/BookSection";
-import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
+import { BreadcrumbJsonLd, PortfolioItemListJsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
   title: {
@@ -45,6 +45,41 @@ export default function PortfolioPage() {
           { name: "Home", item: "/" },
           { name: "Results", item: "/results" },
           { name: "Portfolio", item: "/portfolio" },
+        ]}
+      />
+      <PortfolioItemListJsonLd
+        pageUrl="https://technaviatechnology.com/portfolio"
+        name="Portfolio — Live Websites & Builds | Technavia Technology"
+        description="Live production websites, authorized hosted builds, and additional website development work by Technavia Technology."
+        items={[
+          {
+            name: "Seravolve",
+            description: "Production Shopify D2C skincare store featuring a 3-step skin chemistry quiz and June–Oct 2026 SEO growth.",
+            url: "https://technaviatechnology.com/results/seravolve",
+            image: "/images/results/seravolve.webp",
+            genre: "Website Development, SEO",
+          },
+          {
+            name: "TGmedia",
+            description: "Authorized self-hosted Next.js marketing agency website paired with SEO growth from zero.",
+            url: "https://technaviatechnology.com/results/tg-media",
+            image: "/images/results/tg_media.webp",
+            genre: "Website Development, SEO",
+          },
+          {
+            name: "CosmoSolar",
+            description: "July 2026 Next.js renewable energy website build (authorized hosted mirror).",
+            url: "https://technaviatechnology.com/results/cosmo-solor",
+            image: "/images/results/cosmo_solor.webp",
+            genre: "Website Development",
+          },
+          {
+            name: "Express Glow Car Wash",
+            description: "Live website build for a UAE eco-friendly car wash and valet service featuring service breakdowns and contact enquiries.",
+            url: "https://glow-car-wash.vercel.app/",
+            image: "/images/results/express_glow_car_wash.webp",
+            genre: "Website Development",
+          },
         ]}
       />
 

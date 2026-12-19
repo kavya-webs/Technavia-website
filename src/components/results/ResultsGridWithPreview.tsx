@@ -176,6 +176,70 @@ export function ResultsGridWithPreview() {
         ))}
       </div>
 
+      {/* Additional Small Website Build (No Case Study — Kept Last) */}
+      <div className="rounded-3xl bg-[#0E1116] border border-[#2A2F38] hover:border-[#D4F542]/60 transition-colors p-6 sm:p-7 grid grid-cols-1 md:grid-cols-12 gap-6 items-center shadow-[0_20px_50px_rgba(0,0,0,0.6)]">
+        <div className="md:col-span-5 rounded-2xl overflow-hidden bg-[#14161A] border border-[#2A2F38]">
+          <div className="flex items-center justify-between px-3.5 py-2 bg-[#0B0D10] border-b border-[#2A2F38]">
+            <div className="flex items-center gap-1.5">
+              <span className="w-2 h-2 rounded-full bg-[#FF5F56]/80" />
+              <span className="w-2 h-2 rounded-full bg-[#FFBD2E]/80" />
+              <span className="w-2 h-2 rounded-full bg-[#27C93F]/80" />
+            </div>
+            <span className="text-[10px] font-mono text-white/70 truncate max-w-[190px]">
+              glow-car-wash.vercel.app
+            </span>
+            <span className="text-[9px] font-mono font-bold text-[#D4F542] px-1.5 py-0.5 rounded bg-[#D4F542]/10 border border-[#D4F542]/20">
+              LIVE
+            </span>
+          </div>
+          <a
+            href="https://glow-car-wash.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="relative aspect-[16/10] w-full block overflow-hidden bg-black/40 group"
+          >
+            <Image
+              src="/images/results/express_glow_car_wash.webp"
+              alt="Express Glow Car Wash Live Interface"
+              fill
+              sizes="(max-width: 768px) 100vw, 460px"
+              loading="lazy"
+              className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
+            />
+          </a>
+        </div>
+
+        <div className="md:col-span-7 flex flex-col gap-3">
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="px-2.5 py-0.5 rounded-full bg-[#38BDF8]/15 text-[#7DD3FC] border border-[#38BDF8]/40 text-[10px] font-mono uppercase tracking-wider font-semibold">
+              Website Development
+            </span>
+            <span className="text-[10.5px] font-mono uppercase tracking-wider text-[#A8B0BC]">
+              Live Build · Car Care (UAE)
+            </span>
+          </div>
+          <h3 className="text-2xl font-tight font-semibold text-white">
+            Express Glow Car Wash
+          </h3>
+          <p className="text-sm text-white/70 font-sans leading-relaxed">
+            Eco-friendly car wash and valet service website in the UAE featuring parking wash services, a before/after showcase, and contact enquiry flow.
+          </p>
+          <div className="flex flex-wrap items-center justify-between gap-4 pt-2 border-t border-white/[0.08]">
+            <span className="text-xs font-mono text-[#F8F8F5]/85 bg-black/50 px-3 py-1.5 rounded-lg border border-white/[0.08]">
+              160 ms TTFB · 660 ms Load · 21 Requests
+            </span>
+            <a
+              href="https://glow-car-wash.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-xs font-mono text-[#D4F542] hover:underline font-semibold uppercase tracking-wider"
+            >
+              Open Live Site ↗
+            </a>
+          </div>
+        </div>
+      </div>
+
       {/* Footnote */}
       <div className="p-4 rounded-2xl bg-black/40 border border-white/[0.08] text-xs font-mono text-white/50 text-center sm:text-left leading-relaxed">
         Interactive previews let you inspect layout, structure, and responsiveness across live production builds and clearly labelled demonstration concepts.

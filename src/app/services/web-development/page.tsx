@@ -75,8 +75,18 @@ const WHO_FOR = [
   },
 ];
 
-const LIVE_BUILDS = [
+const LIVE_BUILDS: {
+  id: string;
+  slug?: string;
+  client: string;
+  category: string;
+  metric: string;
+  summary: string;
+  previewImg: string;
+  liveUrl: string;
+}[] = [
   {
+    id: "seravolve",
     slug: "seravolve",
     client: "Seravolve",
     category: "D2C SKINCARE · SHOPIFY BUILD",
@@ -86,6 +96,7 @@ const LIVE_BUILDS = [
     liveUrl: "https://seravolve.com/",
   },
   {
+    id: "tg-media",
     slug: "tg-media",
     client: "TGmedia",
     category: "MARKETING AGENCY · NEXT.JS MIRROR",
@@ -95,6 +106,7 @@ const LIVE_BUILDS = [
     liveUrl: "https://marketing-agency-neon.vercel.app/",
   },
   {
+    id: "cosmo-solor",
     slug: "cosmo-solor",
     client: "CosmoSolar",
     category: "RENEWABLE ENERGY · NEXT.JS MIRROR",
@@ -102,6 +114,15 @@ const LIVE_BUILDS = [
     summary: "July 2026 clean-energy platform built in Next.js with structured solar solution hubs (client-authorized hosted mirror).",
     previewImg: "/images/results/cosmo_solor.webp",
     liveUrl: "https://concept-cosmoenergy.vercel.app/",
+  },
+  {
+    id: "express-glow-car-wash",
+    client: "Express Glow Car Wash",
+    category: "CAR CARE (UAE) · WEBSITE BUILD",
+    metric: "160 ms TTFB · 660 ms Load · 21 Requests",
+    summary: "Eco-friendly car wash and valet service website in the UAE with clear service sections, before/after showcase, and contact intake.",
+    previewImg: "/images/results/express_glow_car_wash.webp",
+    liveUrl: "https://glow-car-wash.vercel.app/",
   },
 ];
 
@@ -306,10 +327,10 @@ export default function WebDevelopmentPage() {
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {LIVE_BUILDS.map((site) => (
               <div
-                key={site.slug}
+                key={site.id}
                 className="rounded-3xl bg-[#14161A] border border-white/[0.1] overflow-hidden flex flex-col justify-between group hover:border-[#D4F542]/45 transition-all"
               >
                 <div className="flex flex-col">
@@ -336,12 +357,16 @@ export default function WebDevelopmentPage() {
                 </div>
 
                 <div className="px-6 py-4 border-t border-white/[0.08] flex items-center justify-between text-xs font-mono">
-                  <Link
-                    href={`/results/${site.slug}`}
-                    className="text-[#D4F542] hover:underline font-semibold"
-                  >
-                    Read Case Study →
-                  </Link>
+                  {site.slug ? (
+                    <Link
+                      href={`/results/${site.slug}`}
+                      className="text-[#D4F542] hover:underline font-semibold"
+                    >
+                      Read Case Study →
+                    </Link>
+                  ) : (
+                    <span className="text-[#A8B0BC]">Website Build</span>
+                  )}
                   <a
                     href={site.liveUrl}
                     target="_blank"

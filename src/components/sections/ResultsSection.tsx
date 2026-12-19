@@ -562,6 +562,79 @@ export function ResultsSection() {
           })}
         </div>
 
+        {/* Additional Live Website Build (No Case Study — Kept Last) */}
+        <div className="rounded-3xl bg-[#0E1116] border border-[#2A2F38] hover:border-[#D4F542]/50 transition-colors p-5 sm:p-7 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center shadow-[0_18px_40px_rgba(0,0,0,0.55)]">
+          <div className="lg:col-span-5 rounded-2xl overflow-hidden bg-[#14161A] border border-[#2A2F38]">
+            <div className="flex items-center justify-between px-3.5 py-2 bg-[#0B0D10]/95 border-b border-[#2A2F38]">
+              <div className="flex items-center gap-1.5">
+                <span className="w-2 h-2 rounded-full bg-[#FF5F56]/80" />
+                <span className="w-2 h-2 rounded-full bg-[#FFBD2E]/80" />
+                <span className="w-2 h-2 rounded-full bg-[#27C93F]/80" />
+              </div>
+              <span className="text-[10px] font-mono text-white/75 truncate max-w-[190px]">
+                glow-car-wash.vercel.app
+              </span>
+              <span className="text-[9px] font-mono uppercase text-[#D4F542] font-semibold px-1.5 py-0.5 rounded bg-[#D4F542]/10 border border-[#D4F542]/30">
+                LIVE
+              </span>
+            </div>
+            <a
+              href="https://glow-car-wash.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="relative aspect-[16/10] w-full overflow-hidden bg-black/60 block group/frame"
+            >
+              <Image
+                src="/images/results/express_glow_car_wash.webp"
+                alt="Express Glow Car Wash Live Interface"
+                fill
+                sizes="(max-width: 1024px) 100vw, 480px"
+                loading="lazy"
+                decoding="async"
+                className="object-cover object-top group-hover/frame:scale-[1.03] transition-transform duration-500 ease-out"
+              />
+            </a>
+          </div>
+
+          <div className="lg:col-span-7 flex flex-col gap-3.5">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="px-2.5 py-0.5 rounded-full bg-[#38BDF8]/15 text-[#7DD3FC] border border-[#38BDF8]/40 text-[10px] font-mono uppercase tracking-wider font-semibold">
+                Website Development
+              </span>
+              <span className="text-[10.5px] font-mono uppercase tracking-wider text-[#A8B0BC]">
+                Additional Live Build · Car Care (UAE)
+              </span>
+            </div>
+            <h3 className="text-2xl sm:text-3xl font-tight font-semibold text-white tracking-tight">
+              Express Glow Car Wash
+            </h3>
+            <p className="text-sm text-white/70 font-sans leading-relaxed">
+              Eco-friendly car wash and valet service website in the UAE with parking car wash services, a before/after showcase, and streamlined contact enquiries.
+            </p>
+            <div className="flex flex-wrap items-center justify-between gap-4 pt-3 border-t border-white/[0.08]">
+              <div className="flex flex-wrap gap-2 text-[11px] font-mono text-white/80">
+                <span className="px-2.5 py-1 rounded-full bg-[#14161A] border border-[#2A2F38]">
+                  160 ms TTFB
+                </span>
+                <span className="px-2.5 py-1 rounded-full bg-[#14161A] border border-[#2A2F38]">
+                  660 ms Load
+                </span>
+                <span className="px-2.5 py-1 rounded-full bg-[#14161A] border border-[#2A2F38]">
+                  21 Requests · 0 Errors
+                </span>
+              </div>
+              <a
+                href="https://glow-car-wash.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#D4F542] hover:bg-[#c3e634] text-black font-tight font-semibold text-xs tracking-wider uppercase transition-all whitespace-nowrap"
+              >
+                <span>Open Live Site ↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
         {/* Footnote & Sub-Bar */}
         <div className="flex flex-col gap-6 pt-6 border-t border-white/[0.08]">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-6">
@@ -576,7 +649,7 @@ export function ResultsSection() {
           </div>
 
           <p className="text-xs font-mono text-[#A8B0BC] text-center sm:text-left leading-relaxed">
-            Live previews include production client work (Seravolve) alongside authorized self-hosted client mirrors (TGmedia, CosmoSolar).
+            Live previews include production client work (Seravolve), additional website builds (Express Glow Car Wash), and authorized self-hosted client mirrors (TGmedia, CosmoSolar).
           </p>
         </div>
       </div>

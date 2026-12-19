@@ -64,6 +64,18 @@ const PORTFOLIO_ITEMS: PortfolioItem[] = [
     liveUrl: "https://concept-cosmoenergy.vercel.app/",
     caseStudyHref: "/results/cosmo-solor",
   },
+  {
+    id: "express-glow-car-wash",
+    title: "Express Glow Car Wash",
+    category: "Website Development",
+    tags: ["Website Development"],
+    industry: "LIVE BUILD · CAR CARE (UAE)",
+    metric: "160 ms TTFB · 660 ms Load · 21 Requests",
+    summary:
+      "Eco-friendly car wash and valet service website in the UAE with parking wash service breakdowns, before/after showcase, and contact enquiry flow.",
+    previewImg: "/images/results/express_glow_car_wash.webp",
+    liveUrl: "https://glow-car-wash.vercel.app/",
+  },
 ];
 
 const FILTERS: PortfolioCategory[] = ["All", "Website Development", "SEO"];
@@ -101,7 +113,7 @@ export function PortfolioShowcase() {
       </div>
 
       {/* Obsidian HUD Browser Showcase Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
         {visibleItems.map((item) => (
           <div
             key={item.id}
@@ -190,6 +202,9 @@ export function PortfolioShowcase() {
                       >
                         SEO Proof →
                       </Link>
+                    )}
+                    {!item.caseStudyHref && !item.seoStudyHref && (
+                      <span className="text-[#A8B0BC]">Website Build</span>
                     )}
                   </div>
                   {item.liveUrl && (

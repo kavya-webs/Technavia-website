@@ -8,6 +8,57 @@ import { SectionLabel } from "../ui/SectionLabel";
 import { Button } from "../ui/Button";
 import { WEB_DEVELOPMENT_RESULTS as RESULTS } from "@/lib/data";
 
+interface ShowcaseProject {
+  id: string;
+  client: string;
+  badge: string;
+  year: string;
+  industry: string;
+  workflowUsed: string;
+  headline: string;
+  highlights: string[];
+  url: string;
+  previewImg: string;
+  ctaText: string;
+  metric: string;
+  metricSub: string;
+  before: string;
+  summary: string;
+  after: string;
+  hasCaseStudy: boolean;
+  cardLabels: [string, string, string];
+}
+
+const DISPLAY_PROJECTS: ShowcaseProject[] = [
+  ...RESULTS.map((res) => ({
+    ...res,
+    highlights: res.highlights || [],
+    hasCaseStudy: true,
+    cardLabels: ["01 · PROBLEM", "02 · SYSTEM BUILT", "03 · RESULT"] as [string, string, string],
+  })),
+  {
+    id: "express-glow-car-wash",
+    client: "Express Glow Car Wash",
+    badge: "WEBSITE DEVELOPMENT",
+    year: "2026",
+    industry: "CAR CARE (UAE)",
+    workflowUsed: "LIVE WEBSITE BUILD",
+    headline:
+      "Eco-friendly car wash and valet service website in the UAE with clear service sections, before/after showcase, and contact intake.",
+    highlights: ["Parking Wash & Valet", "Before / After Showcase", "Responsive Layout"],
+    url: "https://glow-car-wash.vercel.app/",
+    previewImg: "/images/results/express_glow_car_wash.webp",
+    ctaText: "Open Live Site ↗",
+    metric: "660 ms",
+    metricSub: "FULL LOAD",
+    before: "Car care and valet service website built for UAE & GCC drivers seeking eco-friendly parking washes.",
+    summary: "Dedicated sections for Parking Car Wash, Parking Management, Car Wash Stations, Valet Parking, and contact enquiries.",
+    after: "160 ms TTFB · 262 ms DOMContentLoaded · 660 ms full load across 21 requests with 0 console errors.",
+    hasCaseStudy: false,
+    cardLabels: ["01 · PROJECT SCOPE", "02 · KEY SECTIONS", "03 · MEASURED LOAD"] as [string, string, string],
+  },
+];
+
 export function ResultsSection() {
   const sectionRef = useRef<HTMLDivElement>(null);
   const carouselRef = useRef<HTMLDivElement>(null);
@@ -40,13 +91,13 @@ export function ResultsSection() {
     const scrollLeft = carouselRef.current.scrollLeft;
     const cardWidth = carouselRef.current.offsetWidth * 0.88;
     const newIndex = Math.round(scrollLeft / cardWidth);
-    if (newIndex >= 0 && newIndex < RESULTS.length && newIndex !== activeMobileIdx) {
+    if (newIndex >= 0 && newIndex < DISPLAY_PROJECTS.length && newIndex !== activeMobileIdx) {
       setActiveMobileIdx(newIndex);
     }
   };
 
   // Exact desktop vertical offsets per user spec
-  const DESKTOP_TOP_OFFSETS = [92, 140, 188];
+  const DESKTOP_TOP_OFFSETS = [92, 140, 188, 236];
 
   return (
     <section
@@ -78,10 +129,10 @@ export function ResultsSection() {
         {/* 1. MOBILE CAROUSEL (< 768px): Horizontal Scroll-Snap */}
         {/* ======================================================== */}
         <div className="block md:hidden">
-          {/* Mobile Controls: 01 / 02 / 03 Tabs + Arrow Buttons */}
+          {/* Mobile Controls: 01 / 02 / 03 / 04 Tabs + Arrow Buttons */}
           <div className="flex items-center justify-between pb-4">
             <div className="flex items-center gap-2">
-              {RESULTS.map((res, i) => {
+              {DISPLAY_PROJECTS.map((res, i) => {
                 const isActive = activeMobileIdx === i;
                 return (
                   <button
@@ -103,7 +154,7 @@ export function ResultsSection() {
             <div className="flex items-center gap-2">
               <button
                 onClick={() =>
-                  scrollToMobileCard((activeMobileIdx - 1 + RESULTS.length) % RESULTS.length)
+                  scrollToMobileCard((activeMobileIdx - 1 + DISPLAY_PROJECTS.length) % DISPLAY_PROJECTS.length)
                 }
                 className="w-11 h-11 min-w-[44px] min-h-[44px] rounded-full bg-[#14161A] border border-white/[0.12] hover:border-[#D4F542] text-white flex items-center justify-center text-base transition-colors cursor-pointer"
                 aria-label="Previous project"
@@ -112,7 +163,7 @@ export function ResultsSection() {
               </button>
               <button
                 onClick={() =>
-                  scrollToMobileCard((activeMobileIdx + 1) % RESULTS.length)
+                  scrollToMobileCard((activeMobileIdx + 1) % DISPLAY_PROJECTS.length)
                 }
                 className="w-11 h-11 min-w-[44px] min-h-[44px] rounded-full bg-[#14161A] border border-white/[0.12] hover:border-[#D4F542] text-white flex items-center justify-center text-base transition-colors cursor-pointer"
                 aria-label="Next project"
@@ -128,7 +179,7 @@ export function ResultsSection() {
             onScroll={handleMobileScroll}
             className="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-4 -mx-5 px-5 scrollbar-none"
           >
-            {RESULTS.map((res, idx) => (
+            {DISPLAY_PROJECTS.map((res, idx) => (
               <div
                 key={`mobile-${res.id}`}
                 className="w-[88vw] max-w-[400px] shrink-0 snap-center rounded-3xl overflow-hidden border border-[#2A2F38] bg-[#0E1116] p-5 flex flex-col gap-5 shadow-2xl"
@@ -173,7 +224,7 @@ export function ResultsSection() {
                     <span className="text-[#D4F542] font-semibold tracking-wider uppercase text-[10px]">
                       {res.badge}
                     </span>
-                    <span className="text-[#A8B0BC]">RESULT 0{idx + 1}/03</span>
+                    <span className="text-[#A8B0BC]">RESULT 0{idx + 1}/0{DISPLAY_PROJECTS.length}</span>
                   </div>
                   <h3 className="text-2xl font-tight font-semibold text-white tracking-tight">
                     {res.client}
@@ -199,7 +250,7 @@ export function ResultsSection() {
                 <div className="flex flex-col gap-2 text-xs font-sans">
                   <div className="p-2.5 rounded-xl bg-black/60 border border-white/[0.08] flex flex-col gap-0.5">
                     <span className="font-mono text-[9.5px] uppercase text-red-400 font-semibold tracking-wider">
-                      01 · PROBLEM
+                      {res.cardLabels[0]}
                     </span>
                     <p className="text-white/70 leading-snug text-[11px]">
                       {res.before}
@@ -207,7 +258,7 @@ export function ResultsSection() {
                   </div>
                   <div className="p-2.5 rounded-xl bg-black/60 border border-white/[0.08] flex flex-col gap-0.5">
                     <span className="font-mono text-[9.5px] uppercase text-[#D4F542] font-semibold tracking-wider">
-                      02 · SYSTEM BUILT
+                      {res.cardLabels[1]}
                     </span>
                     <p className="text-white/70 leading-snug text-[11px]">
                       {res.summary}
@@ -215,7 +266,7 @@ export function ResultsSection() {
                   </div>
                   <div className="p-2.5 rounded-xl bg-black/60 border border-white/[0.08] flex flex-col gap-0.5">
                     <span className="font-mono text-[9.5px] uppercase text-emerald-400 font-semibold tracking-wider">
-                      03 · RESULT
+                      {res.cardLabels[2]}
                     </span>
                     <p className="text-white/70 leading-snug text-[11px]">
                       {res.after}
@@ -243,12 +294,18 @@ export function ResultsSection() {
                     <span>{res.ctaText}</span>
                   </a>
 
-                  <Link
-                    href={`/results/${res.id}`}
-                    className="text-center text-xs font-mono text-white/50 hover:text-white uppercase tracking-wider py-1"
-                  >
-                    {res.client} Case Study →
-                  </Link>
+                  {res.hasCaseStudy ? (
+                    <Link
+                      href={`/results/${res.id}`}
+                      className="text-center text-xs font-mono text-white/50 hover:text-white uppercase tracking-wider py-1"
+                    >
+                      {res.client} Case Study →
+                    </Link>
+                  ) : (
+                    <span className="text-center text-xs font-mono text-white/40 uppercase tracking-wider py-1">
+                      Website Build · Live Preview
+                    </span>
+                  )}
                 </div>
               </div>
             ))}
@@ -259,7 +316,7 @@ export function ResultsSection() {
         {/* 2. TABLET (768px–1023px): Vertical Cards (No Sticky)     */}
         {/* ======================================================== */}
         <div className="hidden md:flex lg:hidden flex-col gap-8 pb-10">
-          {RESULTS.map((res, idx) => (
+          {DISPLAY_PROJECTS.map((res, idx) => (
             <div
               key={`tablet-${res.id}`}
               className="relative rounded-3xl overflow-hidden border border-[#2A2F38] bg-[#0E1116] p-8 shadow-2xl flex flex-col gap-6"
@@ -273,7 +330,7 @@ export function ResultsSection() {
                   </span>
                 </div>
                 <div className="flex items-center gap-3 text-white/50">
-                  <span className="text-white/90 font-medium">RESULT 0{idx + 1} / 03</span>
+                  <span className="text-white/90 font-medium">RESULT 0{idx + 1} / 0{DISPLAY_PROJECTS.length}</span>
                   <span>·</span>
                   <span className="text-[#D4F542] uppercase">{res.industry}</span>
                 </div>
@@ -306,7 +363,7 @@ export function ResultsSection() {
                   <div className="flex flex-col gap-2 text-xs font-sans">
                     <div className="p-2.5 rounded-xl bg-black/60 border border-white/[0.08]">
                       <span className="font-mono text-[9.5px] uppercase text-red-400 font-semibold tracking-wider block mb-0.5">
-                        01 · PROBLEM
+                        {res.cardLabels[0]}
                       </span>
                       <p className="text-white/70 leading-snug text-[11px]">
                         {res.before}
@@ -314,7 +371,7 @@ export function ResultsSection() {
                     </div>
                     <div className="p-2.5 rounded-xl bg-black/60 border border-white/[0.08]">
                       <span className="font-mono text-[9.5px] uppercase text-[#D4F542] font-semibold tracking-wider block mb-0.5">
-                        02 · SYSTEM BUILT
+                        {res.cardLabels[1]}
                       </span>
                       <p className="text-white/70 leading-snug text-[11px]">
                         {res.summary}
@@ -322,7 +379,7 @@ export function ResultsSection() {
                     </div>
                     <div className="p-2.5 rounded-xl bg-black/60 border border-white/[0.08]">
                       <span className="font-mono text-[9.5px] uppercase text-emerald-400 font-semibold tracking-wider block mb-0.5">
-                        03 · RESULT
+                        {res.cardLabels[2]}
                       </span>
                       <p className="text-white/70 leading-snug text-[11px]">
                         {res.after}
@@ -390,7 +447,7 @@ export function ResultsSection() {
         {/* 3. DESKTOP (>= 1024px): Sticky-Stacking Deck               */}
         {/* ======================================================== */}
         <div className="hidden lg:flex flex-col gap-12 pb-16">
-          {RESULTS.map((res, idx) => {
+          {DISPLAY_PROJECTS.map((res, idx) => {
             const topOffset = DESKTOP_TOP_OFFSETS[idx] || 92 + idx * 48;
 
             return (
@@ -411,7 +468,7 @@ export function ResultsSection() {
                   </div>
 
                   <div className="flex items-center gap-3 text-xs font-mono text-white/50 whitespace-nowrap">
-                    <span className="text-white/90 font-medium whitespace-nowrap">RESULT 0{idx + 1} / 03</span>
+                    <span className="text-white/90 font-medium whitespace-nowrap">RESULT 0{idx + 1} / 0{DISPLAY_PROJECTS.length}</span>
                     <span>·</span>
                     <span className="whitespace-nowrap">{res.year}</span>
                     <span>·</span>
@@ -424,8 +481,8 @@ export function ResultsSection() {
                   {/* Left Column: Narrative, Spec Pills, Problem/System/Result */}
                   <div className="col-span-6 flex flex-col gap-5">
                     <div className="flex flex-col gap-2">
-                      <div className="flex items-baseline gap-3">
-                        <h3 className="text-3xl lg:text-4xl font-tight font-semibold text-white tracking-tight group-hover:text-[#D4F542] transition-colors whitespace-nowrap">
+                      <div className="flex flex-wrap items-baseline gap-3">
+                        <h3 className="text-3xl lg:text-4xl font-tight font-semibold text-white tracking-tight group-hover:text-[#D4F542] transition-colors">
                           {res.client}
                         </h3>
                         <span className="text-xs font-mono text-white/50 uppercase whitespace-nowrap">
@@ -453,7 +510,7 @@ export function ResultsSection() {
                     <div className="grid grid-cols-3 gap-2.5 text-xs font-sans pt-1">
                       <div className="p-3 rounded-xl bg-black/60 border border-white/[0.08] flex flex-col gap-1">
                         <span className="font-mono text-[10px] uppercase text-red-400 font-semibold tracking-wider">
-                          01 · PROBLEM
+                          {res.cardLabels[0]}
                         </span>
                         <p className="text-white/70 leading-snug text-[11.5px]">
                           {res.before}
@@ -461,7 +518,7 @@ export function ResultsSection() {
                       </div>
                       <div className="p-3 rounded-xl bg-black/60 border border-white/[0.08] flex flex-col gap-1">
                         <span className="font-mono text-[10px] uppercase text-[#D4F542] font-semibold tracking-wider">
-                          02 · SYSTEM BUILT
+                          {res.cardLabels[1]}
                         </span>
                         <p className="text-white/70 leading-snug text-[11.5px]">
                           {res.summary}
@@ -469,7 +526,7 @@ export function ResultsSection() {
                       </div>
                       <div className="p-3 rounded-xl bg-black/60 border border-white/[0.08] flex flex-col gap-1">
                         <span className="font-mono text-[10px] uppercase text-emerald-400 font-semibold tracking-wider">
-                          03 · RESULT
+                          {res.cardLabels[2]}
                         </span>
                         <p className="text-white/70 leading-snug text-[11.5px]">
                           {res.after}
@@ -498,12 +555,18 @@ export function ResultsSection() {
                           <span>{res.ctaText}</span>
                         </a>
 
-                        <Link
-                          href={`/results/${res.id}`}
-                          className="inline-flex items-center gap-1.5 text-xs font-mono text-white/60 hover:text-white uppercase tracking-wider px-3 py-2 transition-colors whitespace-nowrap"
-                        >
-                          {res.client} Case Study →
-                        </Link>
+                        {res.hasCaseStudy ? (
+                          <Link
+                            href={`/results/${res.id}`}
+                            className="inline-flex items-center gap-1.5 text-xs font-mono text-white/60 hover:text-white uppercase tracking-wider px-3 py-2 transition-colors whitespace-nowrap"
+                          >
+                            {res.client} Case Study →
+                          </Link>
+                        ) : (
+                          <span className="inline-flex items-center gap-1.5 text-xs font-mono text-white/45 uppercase tracking-wider px-3 py-2 whitespace-nowrap">
+                            Website Build · Live Preview
+                          </span>
+                        )}
                       </div>
                     </div>
                   </div>
@@ -560,79 +623,6 @@ export function ResultsSection() {
               </div>
             );
           })}
-        </div>
-
-        {/* Additional Live Website Build (No Case Study — Kept Last) */}
-        <div className="rounded-3xl bg-[#0E1116] border border-[#2A2F38] hover:border-[#D4F542]/50 transition-colors p-5 sm:p-7 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center shadow-[0_18px_40px_rgba(0,0,0,0.55)]">
-          <div className="lg:col-span-5 rounded-2xl overflow-hidden bg-[#14161A] border border-[#2A2F38]">
-            <div className="flex items-center justify-between px-3.5 py-2 bg-[#0B0D10]/95 border-b border-[#2A2F38]">
-              <div className="flex items-center gap-1.5">
-                <span className="w-2 h-2 rounded-full bg-[#FF5F56]/80" />
-                <span className="w-2 h-2 rounded-full bg-[#FFBD2E]/80" />
-                <span className="w-2 h-2 rounded-full bg-[#27C93F]/80" />
-              </div>
-              <span className="text-[10px] font-mono text-white/75 truncate max-w-[190px]">
-                glow-car-wash.vercel.app
-              </span>
-              <span className="text-[9px] font-mono uppercase text-[#D4F542] font-semibold px-1.5 py-0.5 rounded bg-[#D4F542]/10 border border-[#D4F542]/30">
-                LIVE
-              </span>
-            </div>
-            <a
-              href="https://glow-car-wash.vercel.app/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="relative aspect-[16/10] w-full overflow-hidden bg-black/60 block group/frame"
-            >
-              <Image
-                src="/images/results/express_glow_car_wash.webp"
-                alt="Express Glow Car Wash Live Interface"
-                fill
-                sizes="(max-width: 1024px) 100vw, 480px"
-                loading="lazy"
-                decoding="async"
-                className="object-cover object-top group-hover/frame:scale-[1.03] transition-transform duration-500 ease-out"
-              />
-            </a>
-          </div>
-
-          <div className="lg:col-span-7 flex flex-col gap-3.5">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="px-2.5 py-0.5 rounded-full bg-[#38BDF8]/15 text-[#7DD3FC] border border-[#38BDF8]/40 text-[10px] font-mono uppercase tracking-wider font-semibold">
-                Website Development
-              </span>
-              <span className="text-[10.5px] font-mono uppercase tracking-wider text-[#A8B0BC]">
-                Additional Live Build · Car Care (UAE)
-              </span>
-            </div>
-            <h3 className="text-2xl sm:text-3xl font-tight font-semibold text-white tracking-tight">
-              Express Glow Car Wash
-            </h3>
-            <p className="text-sm text-white/70 font-sans leading-relaxed">
-              Eco-friendly car wash and valet service website in the UAE with parking car wash services, a before/after showcase, and streamlined contact enquiries.
-            </p>
-            <div className="flex flex-wrap items-center justify-between gap-4 pt-3 border-t border-white/[0.08]">
-              <div className="flex flex-wrap gap-2 text-[11px] font-mono text-white/80">
-                <span className="px-2.5 py-1 rounded-full bg-[#14161A] border border-[#2A2F38]">
-                  160 ms TTFB
-                </span>
-                <span className="px-2.5 py-1 rounded-full bg-[#14161A] border border-[#2A2F38]">
-                  660 ms Load
-                </span>
-                <span className="px-2.5 py-1 rounded-full bg-[#14161A] border border-[#2A2F38]">
-                  21 Requests · 0 Errors
-                </span>
-              </div>
-              <a
-                href="https://glow-car-wash.vercel.app/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#D4F542] hover:bg-[#c3e634] text-black font-tight font-semibold text-xs tracking-wider uppercase transition-all whitespace-nowrap"
-              >
-                <span>Open Live Site ↗</span>
-              </a>
-            </div>
-          </div>
         </div>
 
         {/* Footnote & Sub-Bar */}
